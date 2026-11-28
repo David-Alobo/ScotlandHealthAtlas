@@ -86,6 +86,7 @@ strong.p { color: #b69af9; }
 .eyebrow { font: 500 0.75rem var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--violet); display: flex; align-items: center; gap: 0.55rem; }
 .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 12px var(--cyan); }
 .lede { font-size: 1.12rem; color: var(--ink-2); }
+.audience { font-size: 0.92rem; color: var(--ink-3, #8d94a6); max-width: 28rem; margin-top: 0.2rem; }
 .day { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.4rem; margin: 1.4rem 0 1rem; }
 .day > p { grid-column: 1 / -1; margin: 0; font: 500 0.75rem var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); }
 .day b {
