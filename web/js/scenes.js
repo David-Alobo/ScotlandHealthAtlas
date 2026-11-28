@@ -221,6 +221,64 @@ export function gpWhatIfChart(story, mean, colours = { set: COLOURS.quintile[0],
   };
 }
 
+const PRESSURE_ROWS = {
+  levels: "Level, 2011-2026",
+  changes: "Month to month, 2011-2026",
+  before: "Month to month, to Feb 2020",
+  since: "Month to month, from Mar 2020",
+};
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+/**
+ * A&E pressure: of each emergency department's ups and downs in the share seen within 4 hours, the
+ * median part shared with Scotland, with its health board, its own, and (month to month) chance.
+ * The medians of the parts need not add to 100%; the bars show them as they are.
+ */
+export function pressureChart(story, colours) {
+  const p = story.pressure;
+  return {
+    rows: p.rows.map((r) => ({
+      label: PRESSURE_ROWS[r.key],
+      parts: [
+        { key: "national", value: r.national },
+        { key: "board", value: r.board },
+        { key: "own", value: r.chance === null ? r.own : r.own - r.chance },
+        { key: "chance", value: r.chance ?? 0 },
+      ],
+    })),
+    legend: [
+      { key: "national", label: "Shared with Scotland", colour: colours.national, ink: colours.nationalInk },
+      { key: "board", label: "Shared with its health board", colour: colours.board, ink: colours.boardInk },
+      { key: "own", label: "Its own", colour: colours.own, ink: colours.ownInk },
+      { key: "chance", label: "Chance (small numbers)", colour: colours.chance, ink: colours.chanceInk },
+    ],
+    label:
+      `Share of each emergency department's variation in waits shared with Scotland, with its health ` +
+      `board, or its own: medians over ${p.departments} departments, ${p.period}`,
+  };
+}
+
+/** The children's winter: share seen within 4 hours against each department's average, by month. */
+export function seasonsChart(story, colours) {
+  const s = story.pressure.seasons;
+  // ticks and tooltips: the unit (points) is in the axis title, so the ticks stay short
+  const signed = (v) => `${v > 0 ? "+" : v < 0 ? "−" : ""}${formatNum(Math.abs(v), 1)}`;
+  return {
+    years: s.months.map((m) => MONTHS[m - 1]),
+    series: [
+      { label: `Children's (${s.children_departments})`, values: s.children, colour: colours.children },
+      { label: `Others (${s.other_departments})`, values: s.others, colour: colours.others },
+      { label: "Own average", values: s.months.map(() => 0), colour: colours.zero, marks: false },
+    ],
+    yLabel: "Seen within 4 hours, against average (points)",
+    fmt: signed,
+    yMin: -3,
+    label:
+      "Share of attendances seen within 4 hours by calendar month, July to June, against each " +
+      "department's own average: children's emergency departments and the others, 2011-2026",
+  };
+}
+
 /** An HTML table: head is a list of column names, rows a list of lists of cell text. */
 export function table(head, rows) {
   const th = head.map((h) => `<th scope="col">${esc(h)}</th>`).join("");
@@ -283,6 +341,25 @@ export function tables(story) {
         formatNum(r.wte_per_10000, 1),
         formatNum(r.patients / r.gp_headcount),
         formatNum(r.patients / r.gp_wte),
+      ]),
+    ),
+    pressure: table(
+      ["Emergency departments' waits", "Shared with Scotland", "With its health board", "Its own",
+        "of which chance"],
+      story.pressure.rows.map((r) => [
+        PRESSURE_ROWS[r.key],
+        pct(r.national, 0),
+        pct(r.board, 0),
+        pct(r.own, 0),
+        r.chance === null ? "-" : pct(r.chance, 0),
+      ]),
+    ),
+    seasons: table(
+      ["Month", "Children's departments", "Other departments"],
+      story.pressure.seasons.months.map((m, i) => [
+        MONTHS[m - 1],
+        formatNum(story.pressure.seasons.children[i], 1),
+        formatNum(story.pressure.seasons.others[i], 1),
       ]),
     ),
   };

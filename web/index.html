@@ -131,6 +131,40 @@
         </div>
       </section>
 
+      <section class="step" data-state="pressure">
+        <div class="card">
+          <h2>Shared or local?</h2>
+          <p>One national problem, or many local ones? Over the years,
+            <span data-fact="pressureLevelNational"></span> of each emergency department's slide is
+            shared with the rest of Scotland. Month to month, only
+            <span data-fact="pressureNational"></span> is, and <span data-fact="pressureBoard"></span>
+            more with its health board; about <span data-fact="pressureOwn"></span> is the
+            department's own, beyond chance.</p>
+          <p class="small">Medians over <span data-fact="pressureDepartments"></span> departments,
+            <span data-fact="pressurePeriod"></span> (national month-to-month share
+            <span data-fact="pressureNationalLow"></span> to
+            <span data-fact="pressureNationalHigh"></span>, 95% interval; medians of parts, so a bar
+            need not reach 100%). Neighbours in different boards do not share bad months
+            (correlation <span data-fact="pressureNearOther"></span> under 50 km apart;
+            <span data-fact="pressureNearSame"></span> within a board).</p>
+        </div>
+      </section>
+
+      <section class="step" data-state="seasons">
+        <div class="card">
+          <h2>The children's winter</h2>
+          <p>Few departments have their bad months together: <span data-fact="pressureLinks"></span>
+            of <span data-fact="pressurePairs"></span> pairs. The clearest are the children's
+            departments in Glasgow, Edinburgh and Aberdeen, in three health boards. Their worst
+            months are November and December; other departments' are December to February.</p>
+          <p class="small">Correlation <span data-fact="childrenR"></span>,
+            <span data-fact="childrenKmMin"></span> to <span data-fact="childrenKmMax"></span> km
+            apart, once Scotland's shared movement is removed. Found while exploring, not tested
+            beforehand; a season of childhood infections would fit, but the data has no diagnoses.
+            Points against each department's own average, 2011-2026.</p>
+        </div>
+      </section>
+
       <section class="step" data-state="gp">
         <div class="card">
           <h2>Before A&amp;E: the GP</h2>
@@ -337,6 +371,10 @@
       <div id="table-medicines" class="table-box"></div>
       <h3>Waiting in emergency departments (Type 1 sites)</h3>
       <div id="table-waits" class="table-box"></div>
+      <h3>Emergency departments' waits: shared with Scotland, with the health board, or their own (medians over 29 departments, July 2011 to June 2026)</h3>
+      <div id="table-pressure" class="table-box"></div>
+      <h3>Seen within 4 hours by calendar month, against each department's own average (points)</h3>
+      <div id="table-seasons" class="table-box"></div>
       <h3>GPs per 10,000 registered patients, by deprivation fifth of the practice's area, 31 March 2025</h3>
       <div id="table-gp" class="table-box"></div>
     </details>

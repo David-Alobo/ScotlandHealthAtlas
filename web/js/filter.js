@@ -75,6 +75,8 @@ export function localNotes(story, geo, filter) {
   // waits are by hospital and GPs by the practice's area: national figures, said so while pinned
   notes.waits = "A&E waits are shown for all of Scotland's emergency departments, not by council.";
   notes["waits-12"] = notes.waits;
+  notes.pressure = notes.waits;
+  notes.seasons = notes.waits;
   const gpLevel = "GP figures are by the deprivation fifth of the practice's area, for all of Scotland.";
   if (z) {
     const g = story.access.gp.quintiles[z[2] - 1];

@@ -99,6 +99,33 @@ export function accessFacts(access) {
   };
 }
 
+/** A&E pressure: national, board or each department's own; and the children's departments. */
+export function pressureFacts(p) {
+  const row = (key) => p.rows.find((r) => r.key === key);
+  const [levels, changes] = [row("levels"), row("changes")];
+  const r2 = (v) => (v < 0 ? "−" : "") + formatNum(Math.abs(v), 2);
+  return {
+    pressureDepartments: String(p.departments),
+    pressurePeriod: p.period,
+    pressureLevelNational: pct(levels.national, 0),
+    pressureNational: pct(changes.national, 0),
+    pressureNationalLow: pct(p.national_interval[0], 0),
+    pressureNationalHigh: pct(p.national_interval[1], 0),
+    pressureBoard: pct(changes.board, 0),
+    pressureOwn: pct(p.own_beyond_chance, 0),
+    pressureChance: pct(changes.chance, 0),
+    pressureNearSame: r2(p.near_same_board_r),
+    pressureNearOther: r2(p.near_other_board_r),
+    pressureLinks: String(p.links),
+    pressurePairs: formatInt(p.pairs),
+    childrenR: formatNum(p.children.r, 2),
+    childrenKmMin: formatInt(p.children.km_min),
+    childrenKmMax: formatInt(p.children.km_max),
+    childrenExtraMin: pct(p.children.extra_min, 0),
+    childrenExtraMax: pct(p.children.extra_max, 0),
+  };
+}
+
 /** Every fact the text needs, as display strings keyed by name. */
 export function facts(story) {
   const { hero, ae, injury_ages: ages, councils, medicines } = story;
@@ -180,6 +207,7 @@ export function facts(story) {
 
     // waiting in A&E and GPs per patient
     ...accessFacts(story.access),
+    ...pressureFacts(story.pressure),
     cnsQ1: cns ? pct(cns.q1) : "",
     cnsQ5: cns ? pct(cns.q5) : "",
     medicinesPeriod: medicines.period,

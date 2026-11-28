@@ -1861,5 +1861,104 @@
    "board_check_max_difference": 0.25
   }
  },
+ "pressure": {
+  "period": "July 2011 to June 2026",
+  "departments": 29,
+  "rows": [
+   {
+    "key": "levels",
+    "national": 0.912,
+    "board": 0.007,
+    "own": 0.08,
+    "chance": null
+   },
+   {
+    "key": "changes",
+    "national": 0.187,
+    "board": 0.021,
+    "own": 0.735,
+    "chance": 0.065
+   },
+   {
+    "key": "before",
+    "national": 0.164,
+    "board": 0.027,
+    "own": 0.801,
+    "chance": 0.076
+   },
+   {
+    "key": "since",
+    "national": 0.157,
+    "board": 0.023,
+    "own": 0.765,
+    "chance": 0.087
+   }
+  ],
+  "national_interval": [
+   0.105,
+   0.258
+  ],
+  "own_beyond_chance": 0.667,
+  "board_p": 0.0011,
+  "distance_p": 0.28587,
+  "near_same_board_r": 0.0672,
+  "near_other_board_r": -0.0349,
+  "links": 9,
+  "pairs": 406,
+  "children": {
+   "r": 0.4388,
+   "p": 0.0003,
+   "extra_min": 0.1748,
+   "extra_max": 0.3242,
+   "km_min": 75.7,
+   "km_max": 197.8
+  },
+  "seasons": {
+   "months": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "children": [
+    2.159,
+    1.11,
+    0.44,
+    0.342,
+    -1.907,
+    -2.316,
+    0.429,
+    -0.519,
+    -0.723,
+    -0.124,
+    0.282,
+    0.828
+   ],
+   "others": [
+    2.518,
+    1.476,
+    0.856,
+    0.105,
+    0.191,
+    -1.984,
+    -2.077,
+    -1.215,
+    -0.662,
+    -0.114,
+    0.457,
+    0.451
+   ],
+   "children_departments": 3,
+   "other_departments": 26
+  }
+ },
  "source": "Public Health Scotland (Data Lab competition package, 2026); NRS small area population estimates; SIMD 2020v2. Analysis: Monstrous Data."
 }

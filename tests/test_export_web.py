@@ -55,3 +55,16 @@ def test_councils_have_valid_intervals(story):
 def test_medicine_shares_are_fractions(story):
     for c in story["medicines"]["chapters"]:
         assert 0 < c["q1"] < 1 and 0 < c["q5"] < 1
+
+
+def test_pressure_shares_and_seasons(story):
+    p = story["pressure"]
+    assert [r["key"] for r in p["rows"]] == ["levels", "changes", "before", "since"]
+    for r in p["rows"]:
+        parts = r["national"] + r["board"] + r["own"]
+        assert 0.9 < parts < 1.1  # medians of parts, so near but not exactly 1
+    lo, hi = p["national_interval"]
+    assert lo < p["rows"][1]["national"] < hi
+    assert p["rows"][0]["chance"] is None and p["rows"][1]["chance"] > 0
+    assert len(p["seasons"]["months"]) == 12 and p["seasons"]["months"][0] == 7
+    assert p["children"]["km_min"] < p["children"]["km_max"]

@@ -254,3 +254,50 @@ export function drumChart({ drums, max, fmt = (v) => formatNum(v, 1), label }) {
   });
   return `${out}</svg>`;
 }
+
+/**
+ * Horizontal bars of parts of a whole (0 to 100%), one row each, with a legend above. A part's
+ * value is written inside it when there is room (ink: the text colour on that part).
+ * opts: { rows: [{ label, parts: [{ key, value, colour }] }],
+ *         legend: [{ key, label, colour, ink }], label, height (default 300) }
+ */
+export function stackedBars({ rows, legend, label, height = 300 }) {
+  const H = height;
+  const m = { t: 54, r: 16, b: 16, l: 214 };
+  const x = linear([0, 1], [m.l, W - m.r]);
+  const band = (H - m.t - m.b) / rows.length;
+  const bh = Math.min(34, band * 0.62);
+  const byKey = new Map(legend.map((g) => [g.key, g]));
+  let out = svgOpen(H, label);
+  rows.forEach((r, i) => {
+    const mid = m.t + band * (i + 0.5);
+    out += text(m.l - 10, mid, r.label, 'class="axis-label" text-anchor="end" dominant-baseline="middle"');
+    let left = 0;
+    for (const p of r.parts) {
+      const g = byKey.get(p.key);
+      const w = x(left + p.value) - x(left);
+      if (p.value > 0) {
+        out +=
+          `<rect x="${x(left).toFixed(1)}" y="${(mid - bh / 2).toFixed(1)}" width="${Math.max(w - 1.5, 0).toFixed(1)}" ` +
+          `height="${bh.toFixed(1)}" rx="2" fill="${g.colour}" class="bar g-${p.key}" ` +
+          `data-tip="${esc(`${r.label}: ${g.label.toLowerCase()} ${Math.round(100 * p.value)}%`)}" tabindex="0"/>`;
+      }
+      if (w >= 34) {
+        out += text(x(left) + w / 2, mid, `${Math.round(100 * p.value)}%`,
+          `class="value-label" text-anchor="middle" dominant-baseline="middle" fill="${g.ink ?? "#07080c"}" style="fill:${g.ink ?? "#07080c"}"`);
+      }
+      left += p.value;
+    }
+  });
+  // the legend, wrapped onto two lines of two
+  out += legend
+    .map(
+      (g, j) =>
+        `<g class="legend g-${g.key}" transform="translate(${m.l + (j % 2) * 210},${8 + Math.floor(j / 2) * 20})">` +
+        `<rect width="12" height="12" rx="2" fill="${g.colour}"/>` +
+        text(18, 10, g.label, 'class="legend-label"') +
+        "</g>",
+    )
+    .join("");
+  return `${out}</svg>`;
+}

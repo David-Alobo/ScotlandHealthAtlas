@@ -260,3 +260,46 @@ it("draws the 95% standard as a line with no points to hover", async () => {
   expect(svg).not.toContain("95% standard, 20");
   expect(svg).toContain("Seen within 4 hours, 2008");
 });
+
+describe("A&E pressure: shared or local", async () => {
+  const { pressureFacts } = await import("../js/facts.js");
+  const { pressureChart, seasonsChart } = await import("../js/scenes.js");
+  const { stackedBars } = await import("../js/charts.js");
+  const p = story.pressure;
+  const f = pressureFacts(p);
+  const colours = { national: "#22d3ee", board: "#6a4fd0", own: "#b9a3fc", chance: "#3a3f52" };
+
+  it("quotes the shares as saved in results/2026-11-28-ae-pressure/summary.csv", () => {
+    expect([f.pressureLevelNational, f.pressureNational, f.pressureBoard, f.pressureOwn]).toEqual(["91%", "19%", "2%", "67%"]);
+    expect([f.pressureNationalLow, f.pressureNationalHigh]).toEqual(["11%", "26%"]);
+    expect(f.pressureDepartments).toBe("29");
+  });
+
+  it("says what the text says: levels mostly national, changes mostly own", () => {
+    const [levels, changes] = p.rows;
+    expect(levels.national).toBeGreaterThan(0.85);
+    expect(changes.own - changes.chance).toBeGreaterThan(2 * changes.national);
+    // neighbours across a board boundary do not move together; within a board, a little
+    expect(p.near_other_board_r).toBeLessThan(0);
+    expect(p.near_same_board_r).toBeGreaterThan(p.near_other_board_r);
+  });
+
+  it("describes the children's winter as the data has it", () => {
+    const s = p.seasons;
+    const worst = (xs, n) => [...xs.keys()].sort((a, b) => xs[a] - xs[b]).slice(0, n).map((i) => s.months[i]);
+    expect(worst(s.children, 2).sort((a, b) => a - b)).toEqual([11, 12]); // November and December
+    expect(s.children[s.months.indexOf(1)]).toBeGreaterThan(0); // recovering in January
+    expect(worst(s.others, 3).sort((a, b) => a - b)).toEqual([1, 2, 12]); // December to February
+    expect([f.childrenKmMin, f.childrenKmMax, f.childrenR, f.pressureLinks, f.pressurePairs])
+      .toEqual(["76", "198", "0.44", "9", "406"]);
+  });
+
+  it("draws both charts with every part labelled", () => {
+    const bars = stackedBars(pressureChart(story, colours));
+    for (const t of ["Shared with Scotland", "Its own", "91%", "Month to month, 2011-2026"]) expect(bars).toContain(t);
+    const line = lineChart(seasonsChart(story, { children: "#22d3ee", others: "#b9a3fc", zero: "#3a3f52" }));
+    expect(line).toContain("Children&#39;s (3)"); // escaped in the markup
+    expect(line).toContain("Nov");
+    expect(tables(story).pressure).toContain("Shared with Scotland");
+  });
+});

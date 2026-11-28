@@ -4,7 +4,7 @@
 //   #stage (SVG): charts, the council scatter and labels.
 // Each scroll step sets a state; layouts come from stage.js, text from facts.js (all tested).
 
-import { drumChart, groupedBars, lineChart } from "./charts.js";
+import { drumChart, groupedBars, lineChart, stackedBars } from "./charts.js";
 import { formatNum } from "./format.js";
 import { DotCanvas, typeColours, zoneColours } from "./dots.js";
 import { facts } from "./facts.js";
@@ -19,7 +19,9 @@ import {
   gpDrums,
   gpWhatIf,
   longWaitsChart,
+  pressureChart,
   ratioChart,
+  seasonsChart,
   tables,
   waitsChart,
 } from "./scenes.js";
@@ -153,6 +155,18 @@ function build(story, geo) {
   // access to care: waiting in emergency departments, and GPs per patient
   nest(lineChart({ ...waitsChart(story, { line: C.violet, target: C.grey }), height: fill }), "waits");
   nest(lineChart({ ...longWaitsChart(story, { over8: C.violet, over12: C.cyan }), height: fill }), "waits12");
+  // A&E pressure: national, board or the department's own; and the children's winter
+  nest(
+    stackedBars({
+      ...pressureChart(story, {
+        national: C.cyan, board: C.ramp[3], own: C.violet, chance: C.grey,
+        nationalInk: "#07080c", boardInk: "#ffffff", ownInk: "#07080c", chanceInk: "#ffffff",
+      }),
+      height: fill,
+    }),
+    "pressure",
+  );
+  nest(lineChart({ ...seasonsChart(story, { children: C.cyan, others: C.violet, zero: C.grey }), height: fill }), "seasons");
   nest(groupedBars(gpChart(story, { head: C.grey, wte: C.violet })), "gp");
   // "what if?": redrawn in place as the card's slider moves
   const drumColours = { q1: C.violet, q5: C.cyan };

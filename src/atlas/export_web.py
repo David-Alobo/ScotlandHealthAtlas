@@ -20,6 +20,7 @@ DIST = RESULTS / "2026-11-14-distributions"
 INJ = RESULTS / "2026-11-14-injuries"
 RX = RESULTS / "2026-11-14-prescribing"
 ACCESS = RESULTS / "2026-11-15-access"
+PRESSURE = RESULTS / "2026-11-28-ae-pressure"
 LOOKUP = Path("data/derived/dz_lookup.csv")  # data zone, SIMD quintile, council (atlas.geo)
 AE_YEAR = 2025  # latest whole calendar year of A&E data
 CHAPTERS = 6
@@ -318,6 +319,74 @@ def access() -> dict:
     }
 
 
+def pressure() -> dict:
+    """A&E pressure: how much of emergency departments' waiting is national, board or their own.
+
+    Returns:
+        Median shares (national, board, own, chance) for levels and month-to-month changes by
+        period; the tests on local links; the children's departments; and the calendar-month
+        profile of children's against other departments.
+    """
+    summary = {(r["period"], r["scale"]): r for r in read(PRESSURE / "summary.csv")}
+    tests = {(r["period"], r["test"]): r for r in read(PRESSURE / "tests.csv")}
+
+    def share(period: str, scale: str) -> dict:
+        r = summary[(period, scale)]
+        return {
+            "national": float(r["national"]),
+            "board": float(r["board"]),
+            "own": float(r["own"]),
+            "chance": float(r["chance"]) if r["chance"] else None,
+        }
+
+    def test(name: str, period: str = "all") -> dict:
+        return tests[(period, name)]
+
+    kids_test = next(r for (p, t), r in tests.items() if p == "all" and t.startswith("children's"))
+    extra = [float(r["value"]) for (p, t), r in tests.items()
+             if p == "all" and "extra share explained by the other children's" in t]  # fmt: skip
+    links = [r for r in read(PRESSURE / "pairs.csv") if r["period"] == "all"]
+    both = [r for r in links if "Children" in r["a"] and "Children" in r["b"]]
+    kid_links = [float(r["distance_km"]) for r in both if r["link"] == "True"]
+    seasons = read(PRESSURE / "seasons.csv")
+    order = [*range(7, 13), *range(1, 7)]  # July to June: winter in the middle
+    by_month = {int(r["month"]): r for r in seasons}
+    all_changes = summary[("all", "changes")]
+    return {
+        "period": "July 2011 to June 2026",
+        "departments": int(all_changes["departments"]),
+        "rows": [
+            {"key": "levels", **share("all", "levels")},
+            {"key": "changes", **share("all", "changes")},
+            {"key": "before", **share("before", "changes")},
+            {"key": "since", **share("since", "changes")},
+        ],
+        "national_interval": [float(all_changes["national_lo"]), float(all_changes["national_hi"])],
+        "own_beyond_chance": float(all_changes["own_beyond_chance"]),
+        "board_p": float(test("board: mean r same board minus different boards")["p"]),
+        "distance_p": float(test("distance: Spearman r against km")["p"]),
+        "near_same_board_r": float(test("pairs under 50 km: mean r, same board")["value"]),
+        "near_other_board_r": float(test("pairs under 50 km: mean r, different boards")["value"]),
+        "links": int(test("links (q < 0.05, r > 0)")["value"]),
+        "pairs": int(test("links (q < 0.05, r > 0)")["pairs"]),
+        "children": {
+            "r": float(kids_test["value"]),
+            "p": float(kids_test["p"]),
+            "extra_min": min(extra),
+            "extra_max": max(extra),
+            "km_min": min(kid_links),
+            "km_max": max(kid_links),
+        },
+        "seasons": {
+            "months": order,
+            "children": [float(by_month[m]["children"]) for m in order],
+            "others": [float(by_month[m]["adults"]) for m in order],
+            "children_departments": int(seasons[0]["children_departments"]),
+            "other_departments": int(seasons[0]["other_departments"]),
+        },
+    }
+
+
 def story() -> dict:
     """Everything the page needs.
 
@@ -334,6 +403,7 @@ def story() -> dict:
         "medicines": medicines(),
         "deprived_zones": deprived_zones(),
         "access": access(),
+        "pressure": pressure(),
         "source": "Public Health Scotland (Data Lab competition package, 2026); NRS small area "
         "population estimates; SIMD 2020v2. Analysis: Monstrous Data.",
     }
