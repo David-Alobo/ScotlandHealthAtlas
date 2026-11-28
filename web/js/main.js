@@ -120,11 +120,14 @@ function build(story, geo) {
 
   // charts, built by the tested chart functions and nested in the top layer
   const charts = el("g", { class: "layer charts" }, svg);
-  const nest = (markup, name) => {
+  // top: place the chart at the top of the area instead of centring it (phones, where the card
+  // covers the lower part of the stage)
+  const nest = (markup, name, top = false) => {
     const g = el("g", { class: `chart-layer ${name}` }, charts);
     const vb = /viewBox="0 0 (\d+) (\d+)"/.exec(markup);
     const h = (A.w * Number(vb[2])) / Number(vb[1]);
-    g.innerHTML = markup.replace("<svg ", `<svg x="${A.x}" y="${A.y + (A.h - h) / 2}" width="${A.w}" height="${h}" `);
+    const y0 = top ? A.y : A.y + (A.h - h) / 2;
+    g.innerHTML = markup.replace("<svg ", `<svg x="${A.x}" y="${y0}" width="${A.w}" height="${h}" `);
     return g;
   };
   const ae = aeChart(story, [C.violet, C.grey, C.grey, C.grey, C.cyan]);
@@ -166,7 +169,16 @@ function build(story, geo) {
     }),
     "pressure",
   );
-  nest(lineChart({ ...seasonsChart(story, { children: C.cyan, others: C.violet, zero: C.grey }), height: fill }), "seasons");
+  // on phones the scene's point, the winter dip, is low on the chart: draw it shorter and at the
+  // top, so the card does not cover it
+  nest(
+    lineChart({
+      ...seasonsChart(story, { children: C.cyan, others: C.violet, zero: C.grey }),
+      height: f.wide ? fill : Math.round(fill * 0.62),
+    }),
+    "seasons",
+    !f.wide,
+  );
   nest(groupedBars(gpChart(story, { head: C.grey, wte: C.violet })), "gp");
   // "what if?": redrawn in place as the card's slider moves
   const drumColours = { q1: C.violet, q5: C.cyan };

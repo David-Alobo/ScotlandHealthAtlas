@@ -50,19 +50,21 @@ export function bracket(x, yTop, yBottom, label) {
  * Lines over years, labelled at their ends.
  * opts: { years, series: [{ label, values, colour, marks }], yLabel, fmt, label, height (default 340),
  *         (marks: false draws a reference line with no points to hover)
- *         yMin: where the value axis starts (default 0),
+ *         yMin: where the value axis starts (default 0), yMax: where it ends (default: a round
+ *         number above the data), ticks: about how many ticks (default 5),
  *         note: optional { at, from, to, text }, a bracket between two values at year index at }
  */
 export function lineChart({
-  years, series, yLabel, fmt = (v) => formatNum(v), label, note, height = 340, yMin = 0,
+  years, series, yLabel, fmt = (v) => formatNum(v), label, note, height = 340, yMin = 0, yMax,
+  ticks = 5,
 }) {
   const H = height;
   const m = { t: 18, r: note ? 200 : 150, b: 40, l: 58 }; // a note sits beyond the end labels
-  const top = niceMax(Math.max(...series.flatMap((s) => s.values)));
+  const top = yMax ?? niceMax(Math.max(...series.flatMap((s) => s.values)));
   const x = linear([0, years.length - 1], [m.l + 10, W - m.r]);
   const y = linear([yMin, top], [H - m.b, m.t]);
   let out = svgOpen(H, label);
-  out += yAxis(niceTicks(yMin, top), y, m.l, fmt);
+  out += yAxis(niceTicks(yMin, top, ticks), y, m.l, fmt);
   out += `<line x1="${m.l}" x2="${W - m.r + 10}" y1="${y(yMin)}" y2="${y(yMin)}" class="axis-line"/>`;
   out += years
     .map(

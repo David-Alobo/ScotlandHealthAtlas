@@ -272,7 +272,9 @@ export function seasonsChart(story, colours) {
     ],
     yLabel: "Seen within 4 hours, against average (points)",
     fmt: signed,
-    yMin: -3,
+    yMin: -3, // every month lies between -3 and +3 points: the axis covers all of them
+    yMax: 3,
+    ticks: 6, // one tick per point
     label:
       "Share of attendances seen within 4 hours by calendar month, July to June, against each " +
       "department's own average: children's emergency departments and the others, 2011-2026",
