@@ -42,7 +42,9 @@ poisoning rose from \poisonRateFirst{} to \poisonRatePeak{} per 100{,}000 betwee
 their rate followed the share of people in the most deprived fifth closely (Spearman's
 $\rho = \rhoPoison$), while falls admissions followed it less ($\rho = \rhoFalls$). Falls instead
 follow age: \fallsOldShare\% of deaths after a fall were of people aged 75 or over, while
-\poisonMidShare\% of poisoning deaths were at ages 25 to 64. Our counts reproduce Public Health
+\poisonMidShare\% of poisoning deaths were at ages 25 to 64. In emergency departments,
+\pressLevelNat\% of the variation in the monthly share of attendances completed within 4 hours was
+shared across Scotland, but most month-to-month changes were each department's own. Our counts reproduce Public Health
 Scotland's published figures within \valWorst\%. The analysis is descriptive, and the comparisons
 between council areas describe areas rather than people. The results are also published as a
 scrolling web atlas in which a reader can find their own neighbourhood.
@@ -170,6 +172,31 @@ The survey does not state how it places practices, so this is our assumption. As
 denominator, the list sizes reproduced the survey's own GPs per 10{,}000 patients within 0.05 for
 \gpBoardsClose{} of the 14 health boards, and within \gpBoardWorst{} for the others.
 
+\subsection{National and local variation in waiting}
+
+To see whether waiting in emergency departments changes everywhere at once or in each department on
+its own, we took the monthly share of attendances completed within 4 hours at the \pressDepts{}
+emergency departments with a complete record from July 2011, when Forth Valley Royal Hospital
+opened, to June 2026. For each department we measured how much of the variance of its series was
+explained by the mean of all the other departments (the national part), how much more by the mean
+of the other departments in its health board, once the national part had been taken out of that
+mean (the board part), and the rest (the department's own). The means left the department out, so
+that it never explained itself. We did this on the monthly values with each department's own mean
+removed, which keep the long-term trend and the seasons, and on the month-to-month changes, which
+do not. \pressBoardDepts{} of the departments share a board with at least one other. Intervals for
+the medians of the changes came from a moving-block bootstrap of months (blocks of 12 months, 1{,}000
+resamples). A monthly percentage from a small department varies by chance alone, so we also
+computed the binomial variance expected from its number of attendances and report what is left of
+the department's own part beyond it.
+
+To find which departments move together once the national part is removed, we correlated what was
+left of the month-to-month changes between every pair of departments, allowing for each series'
+autocorrelation, and kept the pairs significant at a false discovery rate of 5\%
+\citep{benjamini1995}. Permutation tests (10{,}000 each) asked whether these correlations were
+higher within a board than between boards, and whether they fell with distance. The children's
+departments were singled out after we had seen the first results, so the test for them is
+exploratory.
+
 \subsection{Sensitivity analysis and validation}
 
 The share of A\&E attendances with unknown deprivation, but known age and sex, rose from
@@ -272,6 +299,61 @@ would fall from \gpWteGap\% to \gpScenGap\% (\gpScenExtra{} more full-time GPs, 
     equivalent) per 10{,}000 registered patients by deprivation quintile of the practice's area,
     31 March 2025 \citep{nesgpws2025,phslistsizes2025}.}
   \label{fig:access}
+\end{figure}
+
+\subsection{Shared and local pressure in emergency departments}
+
+From July 2011 to June 2026, a median \pressLevelNat\% of the variation in a department's monthly
+share seen within 4 hours was shared with the other departments (Figure~\ref{fig:pressure}a). This
+is the long fall and the winters, which every department went through. Before March 2020 the split
+was more even (\pressLevelNatBefore\% national, \pressLevelOwnBefore\% own); from March 2020 it was
+\pressLevelNatSince\% national. The month-to-month changes behaved differently. Only \pressNat\% of
+them was shared with Scotland (95\% interval \pressNatLow--\pressNatHigh\%), \pressBoard\% more with
+the department's board, and \pressOwn\% was the department's own, of which \pressChance\% could be
+expected from chance, leaving \pressOwnBeyond\% beyond it. In the \pressLarge{} departments with
+2{,}000 or more attendances a month, the national share was \pressNatLarge\% and their own part
+beyond chance \pressOwnBeyondLarge\%. When we formed the national signal in other ways (the median
+of the other departments, or their mean weighted by attendances) or used the logit scale, the
+national share stayed between \pressRobustLow\% and \pressRobustHigh\%.
+
+Once the national part was removed, departments in the same board were slightly more alike than
+departments in different boards (mean correlation higher by \pressBoardGap; permutation
+$p = \pressBoardP$), but the correlation did not fall with distance (Spearman's
+$\rho = \pressDistRho$, $p = \pressDistP$). Pairs less than 50~km apart had a mean correlation of
+\pressNearSame{} when in the same board (\pressNearSameN{} pairs) and \pressNearOther{} when in
+different boards (\pressNearOtherN{} pairs). Only \pressLinks{} of the \pressPairs{} pairs were
+significantly linked (Figure~\ref{fig:network}a), and \kidsGroupLinks{} of these joined the three
+children's departments in Glasgow, Edinburgh and Aberdeen and the two departments in Tayside. The
+children's departments are \kidsKmMin{} to \kidsKmMax{}~km apart, in three boards. Their mean
+correlation was \kidsR{} (exploratory; $p = \kidsP$ against random sets of three departments),
+\kidsRBefore{} before March 2020 and \kidsRSince{} from March 2020, and for each of them the other
+two explained a further \kidsExtraMin--\kidsExtraMax\% of its month-to-month changes beyond the
+national part. Their worst months also came earlier (Figure~\ref{fig:network}b): \kidsNov{} and
+\kidsDec{} percentage points against their own average in November and December and \kidsJan{} in
+January, while the other departments were at \othersDec, \othersJan{} and \othersFeb{} in December,
+January and February. The communities found in the network agreed little with the boards (adjusted
+Rand index \louvainAri).
+
+\begin{figure}[p]
+  \centering
+  \includegraphics[width=0.92\textwidth]{2026-11-28-ae-pressure/shares.pdf}
+  \caption{How much of each emergency department's variation in the share of attendances completed
+    within 4 hours is shared with the other departments in Scotland, with the other departments in
+    its health board, or its own, July 2011 to June 2026. (a) Medians over \pressDepts{}
+    departments, for the monthly values and for the month-to-month changes; (b) each department's
+    month-to-month changes. Grey: the part expected from chance.}
+  \label{fig:pressure}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{2026-11-28-ae-pressure/network.pdf}
+  \caption{(a) Emergency departments whose month-to-month changes were significantly correlated
+    once the national part was removed (false discovery rate 5\%), July 2011 to June 2026.
+    (b) The share completed within 4 hours by calendar month, against each department's own
+    average: the three children's departments and the others. The children's pattern was found
+    after the first results and is exploratory.}
+  \label{fig:network}
 \end{figure}
 
 \subsection{Unintentional injuries over time}
@@ -461,6 +543,16 @@ comparison of practices, not of patients, and these data cannot say whether less
 more A\&E use; it is one reading, and the English finding of more attendances from practices with
 deprived populations \citep{scantlebury2015} points the same way.
 
+The analysis of waiting by department adds a second point. The long fall in the share seen within
+4 hours was common to almost every department, which points to causes that act across Scotland,
+while most of the month-to-month swings were each department's own, so their causes are worth
+looking for locally. Neighbouring departments in different boards did not have their bad months
+together; these monthly data cannot show what happens within a day, however, which is where
+decisions about moving patients between hospitals are made. The three children's departments, in
+three boards, shared an earlier winter. A season of infections in young children would fit this,
+but the activity file has no diagnoses, and the pattern was found after a first look at the data,
+so it needs to be confirmed before it is used for planning.
+
 This work has several limitations. First, the injury and prescribing comparisons are ecological. A
 council with many deprived neighbourhoods and a high poisoning death rate does not show that the
 people who died lived in those neighbourhoods \citep{robinson1950}. Second, the 32 council
@@ -469,7 +561,9 @@ descriptive. Third, A\&E attendances are visits, not people, and area deprivatio
 neighbourhoods, not each person's circumstances. Fourth, prescribing is counted where it is
 dispensed and is not standardised for age, so it says little about who receives medicines; only the
 medicine mix is free of the pharmacy locations. Fifth, the population for 2022 was interpolated and
-years after 2024 use the mid-2024 estimate. Finally, our injury rates use coarser age bands than
+years after 2024 use the mid-2024 estimate. Sixth, the shares of waiting describe how departments
+move together, not why, and departments in NHS Highland record less detail than the others because
+they use a different computer system \citep{datalab2026webinar}. Finally, our injury rates use coarser age bands than
 Public Health Scotland's, although they reproduced the published figures within \valWorst\%.
 
 In conclusion, the competition package supports a clear and checkable account: neighbourhood
@@ -485,7 +579,7 @@ the deprivation of each patient's neighbourhood in the injury records.
 The code, the results tables, this manuscript and the atlas are at
 \url{https://github.com/David-Alobo/ScotlandHealthAtlas}, and the atlas is published at
 \url{https://david-alobo.github.io/ScotlandHealthAtlas/}. The analysis used Python 3.12 with
-DuckDB 2.0.0, NumPy 2.1.0 and Matplotlib 3.11.2, pinned in the repository's lock file. The
+DuckDB 2.0.0, NumPy 2.1.0, Matplotlib 3.11.2 and NetworkX 3.7, pinned in the repository's lock file. The
 competition data package is available from The Data Lab \citep{datalab2026}; the deprivation
 look-ups, boundaries and population estimates are published by the Scottish Government and National
 Records of Scotland under the Open Government Licence \citep{simd2020,nrssape}.

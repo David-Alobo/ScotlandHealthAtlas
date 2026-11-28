@@ -13,7 +13,7 @@ from __future__ import annotations
 from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
-from .export_web import ACCESS, AE, INJ, RX, read, story
+from .export_web import ACCESS, AE, INJ, PRESSURE, RX, read, story
 from .stats import spearman
 
 OUT = Path("paper/generated")
@@ -280,7 +280,108 @@ def macros() -> dict[str, str]:
         "costQfive": f"{float(cost[('5', 'All')]['cost_per_item']):.2f}",
         "costMidLow": f"{min(float(cost[(str(k), 'All')]['cost_per_item']) for k in range(1, 5)):.2f}",  # noqa: E501
     }
-    return m
+    return m | pressure_macros()
+
+
+def pressure_macros() -> dict[str, str]:
+    """Numbers for the A&E pressure section: national, board or local, and the children's winter.
+
+    Returns:
+        Macro name -> its text, from results/2026-11-28-ae-pressure.
+    """
+    summary = {(r["period"], r["scale"]): r for r in read(PRESSURE / "summary.csv")}
+    tests = {(r["period"], r["test"]): r for r in read(PRESSURE / "tests.csv")}
+    robust = read(PRESSURE / "robustness.csv")
+    seasons = {int(r["month"]): r for r in read(PRESSURE / "seasons.csv")}
+
+    def whole(x: str | float) -> str:
+        """A fraction as a whole percentage, halves up (as the atlas shows it)."""
+        return half_up(100 * float(x), 0)
+
+    def signed(x: str | float, digits: int = 2) -> str:
+        """A signed number with a typographic minus: -0.035 -> "$-$0.03"."""
+        v = float(x)
+        return ("$-$" if v < 0 else "") + f"{abs(v):.{digits}f}"
+
+    def test(name: str, period: str = "all") -> dict:
+        return tests[(period, name)]
+
+    def kids(period: str) -> dict:
+        return next(r for (p, t), r in tests.items() if p == period and t.startswith("children's"))
+
+    extra = [float(r["value"]) for (p, t), r in tests.items()
+             if p == "all" and "extra share explained by the other children's" in t]  # fmt: skip
+    pairs = [r for r in read(PRESSURE / "pairs.csv") if r["period"] == "all"]
+    kid_km = [float(r["distance_km"]) for r in pairs
+              if r["link"] == "True" and "Children" in r["a"] and "Children" in r["b"]]  # fmt: skip
+    louvain = dict(
+        part.split(" ", 1)
+        for part in test("Louvain communities (modal partition)")["note"].split("; ")
+    )
+    a, b, s = (
+        summary[("all", "changes")],
+        summary[("before", "levels")],
+        summary[("since", "levels")],
+    )
+    links = "links (q < 0.05, r > 0)"
+    board = test("board: mean r same board minus different boards")
+    group = {"Ninewells Hospital", "Perth Royal Infirmary"}  # Tayside, linked with the children's
+
+    def in_group(name: str) -> bool:
+        return "Children" in name or name in group
+
+    group_links = sum(r["link"] == "True" and in_group(r["a"]) and in_group(r["b"]) for r in pairs)
+    return {
+        "pressDepts": a["departments"],
+        "pressBoardDepts": a["with_board_partners"],
+        "pressLarge": a["large_departments"],
+        "pressLevelNat": whole(summary[("all", "levels")]["national"]),
+        "pressLevelNatBefore": whole(b["national"]),
+        "pressLevelOwnBefore": whole(b["own"]),
+        "pressLevelNatSince": whole(s["national"]),
+        "pressNat": whole(a["national"]),
+        "pressNatLow": whole(a["national_lo"]),
+        "pressNatHigh": whole(a["national_hi"]),
+        "pressNatWeighted": whole(a["national_weighted"]),
+        "pressBoard": whole(a["board"]),
+        "pressOwn": whole(a["own"]),
+        "pressChance": whole(a["chance"]),
+        "pressOwnBeyond": whole(a["own_beyond_chance"]),
+        "pressNatLarge": whole(a["national_large"]),
+        "pressOwnBeyondLarge": whole(a["own_beyond_chance_large"]),
+        "pressRobustLow": whole(min(float(r["national"]) for r in robust)),
+        "pressRobustHigh": whole(max(float(r["national"]) for r in robust)),
+        "pressBoardGap": f"{float(board['value']):.3f}",
+        "pressBoardP": f"{float(board['p']):.3f}",
+        "pressDistRho": signed(test("distance: Spearman r against km")["value"]),
+        "pressDistP": f"{float(test('distance: Spearman r against km')['p']):.2f}",
+        "pressNearSame": signed(test("pairs under 50 km: mean r, same board")["value"]),
+        "pressNearSameN": test("pairs under 50 km: mean r, same board")["pairs"],
+        "pressNearOther": signed(test("pairs under 50 km: mean r, different boards")["value"]),
+        "pressNearOtherN": test("pairs under 50 km: mean r, different boards")["pairs"],
+        "pressLinks": test(links)["value"],
+        "pressPairs": test(links)["pairs"],
+        "pressLinksBefore": test(links, "before")["value"],
+        "pressLinksSince": test(links, "since")["value"],
+        "kidsR": f"{float(kids('all')['value']):.2f}",
+        "kidsP": f"{float(kids('all')['p']):.4f}",
+        "kidsRBefore": f"{float(kids('before')['value']):.2f}",
+        "kidsPBefore": f"{float(kids('before')['p']):.3f}",
+        "kidsRSince": f"{float(kids('since')['value']):.2f}",
+        "kidsPSince": f"{float(kids('since')['p']):.4f}",
+        "kidsExtraMin": whole(min(extra)),
+        "kidsExtraMax": whole(max(extra)),
+        "kidsKmMin": num(min(kid_km)),
+        "kidsKmMax": num(max(kid_km)),
+        "kidsNov": signed(seasons[11]["children"], 1),
+        "kidsDec": signed(seasons[12]["children"], 1),
+        "kidsJan": "+" + f"{float(seasons[1]['children']):.1f}",
+        "othersDec": signed(seasons[12]["adults"], 1),
+        "othersJan": signed(seasons[1]["adults"], 1),
+        "othersFeb": signed(seasons[2]["adults"], 1),
+        "louvainAri": f"{float(louvain['ari_with_boards']):.2f}",
+        "kidsGroupLinks": str(group_links),
+    }
 
 
 def table_validation() -> str:
