@@ -251,6 +251,16 @@ await scrollToScene("waits-12");
 await caption("Twelve hours or more", "the longest waits grew fastest");
 await sleep(2500);
 await uncaption();
+await scrollToScene("pressure");
+await caption("Shared or local?", "the long slide is national; month to month, mostly each department's own");
+await sleep(3500);
+await hoverMarks([0.2, 0.5]);
+await uncaption();
+await scrollToScene("seasons");
+await caption("The children's winter", "children's departments are worst in November and December");
+await sleep(3000);
+await hoverMarks([4 / 23, 17 / 23]); // children's November, the others' December
+await uncaption();
 await scrollToScene("gp");
 await caption("Before A&E: the GP", "GP time per patient by the practice's area");
 await sleep(2500);
