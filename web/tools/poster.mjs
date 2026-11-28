@@ -15,7 +15,7 @@ mkdirSync(out, { recursive: true });
 const SCENES = [
   ["deprived", "Where the most deprived neighbourhoods are", `Each dot is a neighbourhood of about 800 people. Lit: the most deprived fifth, ${f.zonesQ1} neighbourhoods; Glasgow holds ${f.glasgowQ1} of them.`],
   ["ae", "Twice as often", `A&E visits per 1,000 people by deprivation fifth, same age and sex: ${f.aeQ1Latest} in the most deprived fifth against ${f.aeQ5Latest} in the least (${f.aeLatestYear}).`],
-  ["waits", "Waiting longer", `Emergency department visits completed within 4 hours: ${f.waitsFirst} in ${f.waitsFirstYear}, ${f.waitsLast} in ${f.waitsLastYear}, against a ${f.waitsTarget} standard.`],
+  ["pressure", "Waiting: shared or local?", `Visits completed within 4 hours fell from ${f.waitsFirst} (${f.waitsFirstYear}) to ${f.waitsLast} (${f.waitsLastYear}); ${f.pressureLevelNational} of that slide is shared by every department, but month to month ${f.pressureOwn} is each department's own.`],
   ["gp", "Before A&E: the GP", `GPs per 10,000 patients, by the practice's area: about as many in the most deprived fifth (${f.gpQ1Head}) as the least (${f.gpQ5Head}), but ${f.gpWteGap} less GP time.`],
   ["age", "Two kinds of injury death", `One dot per death a year. ${f.falls75Share} of deaths after a fall are at 75 or over; ${f.poisoning2564Share} of poisoning deaths at 25 to 64.`],
   ["trend", "The rise and fall", `Poisoning deaths rose from ${f.poisonFirst} (${f.trendFirst}) to ${f.poisonPeak} (${f.poisonPeakYear}), then fell to ${f.poisonLast}; deaths after a fall rose to ${f.fallsLast}.`],
