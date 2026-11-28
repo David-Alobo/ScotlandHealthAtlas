@@ -1,0 +1,30 @@
+hospital,board,postcode,easting,northing,attendances_per_month,within_4h_2025
+University Hospital Ayr,Ayrshire and Arran,KA6 6DX,235849,617511,3193,0.6122
+University Hospital Crosshouse,Ayrshire and Arran,KA2 0BE,239942,638548,5651,0.6642
+Borders General Hospital,Borders,TD6 9BS,351818,630515,2463,0.6307
+Dumfries & Galloway Royal Infirmary,Dumfries and Galloway,DG2 8RX,294283,573886,2939,0.7293
+Galloway Community Hospital,Dumfries and Galloway,DG9 7DQ,206459,559685,1066,0.8606
+Victoria Hospital,Fife,KY2 5AH,328188,693187,5363,0.633
+Forth Valley Royal Hospital,Forth Valley,FK5 4WR,284676,683754,5089,0.4821
+Aberdeen Royal Infirmary,Grampian,AB252ZN,391958,807114,4776,0.4168
+Dr Gray's Hospital,Grampian,IV301SN,320629,862983,2141,0.6302
+Royal Aberdeen Children's Hospital,Grampian,AB252ZG,391958,807114,1402,0.8355
+Glasgow Royal Infirmary,Greater Glasgow and Clyde,G4  0SF,260318,665638,7156,0.5402
+Inverclyde Royal Hospital,Greater Glasgow and Clyde,PA160XN,224928,675843,2555,0.7665
+Queen Elizabeth University Hospital,Greater Glasgow and Clyde,G51 4TF,253372,665987,6948,0.5043
+Royal Alexandra Hospital,Greater Glasgow and Clyde,PA2 9PN,247458,663093,5275,0.6189
+Royal Hospital for Children,Greater Glasgow and Clyde,G51 4TF,253372,665987,5049,0.9128
+Belford Hospital,Highland,PH336BS,210587,774176,769,0.8349
+Caithness General Hospital,Highland,KW1 5NS,336195,950662,679,0.7547
+Lorn & Islands Hospital,Highland,PA344HH,185801,728486,649,0.9105
+Raigmore Hospital,Highland,IV2 3UJ,268603,844896,2933,0.6722
+University Hospital Hairmyres,Lanarkshire,G75 8RG,260832,653979,5084,0.5115
+University Hospital Monklands,Lanarkshire,ML6 0JS,274894,665462,5534,0.5523
+University Hospital Wishaw,Lanarkshire,ML2 0DP,277936,655289,5692,0.5538
+Royal Hospital for Children and Young People,Lothian,EH164TJ,328978,670163,4056,0.9055
+Royal Infirmary of Edinburgh at Little France,Lothian,EH164SA,329776,670345,9883,0.6146
+St John's Hospital,Lothian,EH546PP,304760,667451,4681,0.6634
+Gilbert Bain Hospital,Shetland,ZE1 0TB,446973,1140934,642,0.842
+Ninewells Hospital,Tayside,DD1 9SY,339077,730297,4366,0.8569
+Perth Royal Infirmary,Tayside,PH1 1NX,310028,723523,2026,0.8851
+Western Isles Hospital,Western Isles,HS1 2AF,143698,933842,526,0.933

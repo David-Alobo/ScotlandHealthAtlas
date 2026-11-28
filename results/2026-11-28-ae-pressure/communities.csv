@@ -1,0 +1,88 @@
+period,hospital,board,community
+all,University Hospital Ayr,Ayrshire and Arran,2
+all,University Hospital Crosshouse,Ayrshire and Arran,2
+all,Borders General Hospital,Borders,3
+all,Dumfries & Galloway Royal Infirmary,Dumfries and Galloway,4
+all,Galloway Community Hospital,Dumfries and Galloway,5
+all,Victoria Hospital,Fife,6
+all,Forth Valley Royal Hospital,Forth Valley,7
+all,Aberdeen Royal Infirmary,Grampian,8
+all,Dr Gray's Hospital,Grampian,9
+all,Royal Aberdeen Children's Hospital,Grampian,1
+all,Glasgow Royal Infirmary,Greater Glasgow and Clyde,10
+all,Inverclyde Royal Hospital,Greater Glasgow and Clyde,11
+all,Queen Elizabeth University Hospital,Greater Glasgow and Clyde,12
+all,Royal Alexandra Hospital,Greater Glasgow and Clyde,13
+all,Royal Hospital for Children,Greater Glasgow and Clyde,1
+all,Belford Hospital,Highland,14
+all,Caithness General Hospital,Highland,15
+all,Lorn & Islands Hospital,Highland,16
+all,Raigmore Hospital,Highland,17
+all,University Hospital Hairmyres,Lanarkshire,18
+all,University Hospital Monklands,Lanarkshire,19
+all,University Hospital Wishaw,Lanarkshire,20
+all,Royal Hospital for Children and Young People,Lothian,1
+all,Royal Infirmary of Edinburgh at Little France,Lothian,21
+all,St John's Hospital,Lothian,22
+all,Gilbert Bain Hospital,Shetland,23
+all,Ninewells Hospital,Tayside,1
+all,Perth Royal Infirmary,Tayside,1
+all,Western Isles Hospital,Western Isles,24
+before,University Hospital Ayr,Ayrshire and Arran,2
+before,University Hospital Crosshouse,Ayrshire and Arran,3
+before,Borders General Hospital,Borders,4
+before,Dumfries & Galloway Royal Infirmary,Dumfries and Galloway,5
+before,Galloway Community Hospital,Dumfries and Galloway,6
+before,Victoria Hospital,Fife,7
+before,Forth Valley Royal Hospital,Forth Valley,8
+before,Aberdeen Royal Infirmary,Grampian,9
+before,Dr Gray's Hospital,Grampian,10
+before,Royal Aberdeen Children's Hospital,Grampian,11
+before,Glasgow Royal Infirmary,Greater Glasgow and Clyde,12
+before,Inverclyde Royal Hospital,Greater Glasgow and Clyde,13
+before,Queen Elizabeth University Hospital,Greater Glasgow and Clyde,14
+before,Royal Alexandra Hospital,Greater Glasgow and Clyde,15
+before,Royal Hospital for Children,Greater Glasgow and Clyde,1
+before,Belford Hospital,Highland,16
+before,Caithness General Hospital,Highland,17
+before,Lorn & Islands Hospital,Highland,18
+before,Raigmore Hospital,Highland,19
+before,University Hospital Hairmyres,Lanarkshire,20
+before,University Hospital Monklands,Lanarkshire,21
+before,University Hospital Wishaw,Lanarkshire,22
+before,Royal Hospital for Children and Young People,Lothian,1
+before,Royal Infirmary of Edinburgh at Little France,Lothian,1
+before,St John's Hospital,Lothian,23
+before,Gilbert Bain Hospital,Shetland,24
+before,Ninewells Hospital,Tayside,25
+before,Perth Royal Infirmary,Tayside,26
+before,Western Isles Hospital,Western Isles,27
+since,University Hospital Ayr,Ayrshire and Arran,3
+since,University Hospital Crosshouse,Ayrshire and Arran,4
+since,Borders General Hospital,Borders,5
+since,Dumfries & Galloway Royal Infirmary,Dumfries and Galloway,6
+since,Galloway Community Hospital,Dumfries and Galloway,7
+since,Victoria Hospital,Fife,8
+since,Forth Valley Royal Hospital,Forth Valley,9
+since,Aberdeen Royal Infirmary,Grampian,10
+since,Dr Gray's Hospital,Grampian,11
+since,Royal Aberdeen Children's Hospital,Grampian,1
+since,Glasgow Royal Infirmary,Greater Glasgow and Clyde,12
+since,Inverclyde Royal Hospital,Greater Glasgow and Clyde,13
+since,Queen Elizabeth University Hospital,Greater Glasgow and Clyde,14
+since,Royal Alexandra Hospital,Greater Glasgow and Clyde,15
+since,Royal Hospital for Children,Greater Glasgow and Clyde,1
+since,Belford Hospital,Highland,16
+since,Caithness General Hospital,Highland,17
+since,Lorn & Islands Hospital,Highland,18
+since,Raigmore Hospital,Highland,19
+since,University Hospital Hairmyres,Lanarkshire,20
+since,University Hospital Monklands,Lanarkshire,21
+since,University Hospital Wishaw,Lanarkshire,22
+since,Royal Hospital for Children and Young People,Lothian,1
+since,Royal Infirmary of Edinburgh at Little France,Lothian,23
+since,St John's Hospital,Lothian,24
+since,Gilbert Bain Hospital,Shetland,25
+since,Ninewells Hospital,Tayside,2
+since,Perth Royal Infirmary,Tayside,2
+since,Western Isles Hospital,Western Isles,26

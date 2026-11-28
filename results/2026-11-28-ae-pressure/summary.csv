@@ -1,0 +1,7 @@
+period,scale,months,departments,with_board_partners,national,board,own,national_weighted,chance,own_beyond_chance,large_departments,national_large,own_beyond_chance_large,national_lo,national_hi,board_lo,board_hi,own_lo,own_hi
+all,levels,180,29,24,0.912,0.007,0.08,0.886,,,,,,,,,,,
+all,changes,180,29,24,0.187,0.021,0.735,0.234,0.065,0.667,22,0.238,0.681,0.105,0.258,0.011,0.044,0.665,0.863
+before,levels,104,29,24,0.449,0.069,0.43,0.484,,,,,,,,,,,
+before,changes,104,29,24,0.164,0.027,0.801,0.242,0.076,0.669,22,0.236,0.693,0.074,0.295,0.015,0.053,0.63,0.878
+since,levels,76,29,24,0.855,0.007,0.136,0.816,,,,,,,,,,,
+since,changes,76,29,24,0.157,0.023,0.765,0.242,0.087,0.627,22,0.237,0.633,0.103,0.309,0.011,0.052,0.629,0.854

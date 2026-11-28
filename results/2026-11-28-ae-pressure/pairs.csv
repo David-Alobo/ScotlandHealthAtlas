@@ -1,0 +1,1219 @@
+period,a,b,same_board,distance_km,r,n_eff,p,q,link
+all,University Hospital Ayr,University Hospital Crosshouse,True,21.4,0.3049,165.9,5.826858672994943e-05,0.002365704621235947,True
+all,University Hospital Ayr,Borders General Hospital,False,116.7,0.0055,158.8,0.9454519721105936,0.974978586987784,False
+all,University Hospital Ayr,Dumfries & Galloway Royal Infirmary,False,72.9,-0.1486,167.5,0.05487609233646577,0.3427645152093093,False
+all,University Hospital Ayr,Galloway Community Hospital,False,64.9,0.0387,156.4,0.6312786956231891,0.9172433047100264,False
+all,University Hospital Ayr,Victoria Hospital,False,119.4,-0.0101,162.1,0.8982628826453588,0.9694711873065606,False
+all,University Hospital Ayr,Forth Valley Royal Hospital,False,82.3,-0.0942,168.2,0.2247390162460737,0.6543080509570862,False
+all,University Hospital Ayr,Aberdeen Royal Infirmary,False,245.6,-0.1325,159.3,0.09562522959117342,0.4622898068157703,False
+all,University Hospital Ayr,Dr Gray's Hospital,False,259.7,-0.0428,161.6,0.5896119120054394,0.914600664427093,False
+all,University Hospital Ayr,Royal Aberdeen Children's Hospital,False,245.6,-0.1209,161.5,0.12606277420225748,0.5169847103648135,False
+all,University Hospital Ayr,Glasgow Royal Infirmary,False,54.0,-0.034,162.9,0.6669275951633541,0.9394124652824716,False
+all,University Hospital Ayr,Inverclyde Royal Hospital,False,59.3,-0.0278,153.2,0.7335960691228219,0.9521522117000201,False
+all,University Hospital Ayr,Queen Elizabeth University Hospital,False,51.5,0.0805,166.2,0.3028330008933358,0.686872616551365,False
+all,University Hospital Ayr,Royal Alexandra Hospital,False,47.0,-0.0502,162.0,0.5264173520258923,0.8850797243576253,False
+all,University Hospital Ayr,Royal Hospital for Children,False,51.5,-0.2044,167.5,0.007847862641859549,0.12744928930379906,False
+all,University Hospital Ayr,Belford Hospital,False,158.7,0.0945,158.8,0.2367861067727671,0.6676052732621073,False
+all,University Hospital Ayr,Caithness General Hospital,False,347.9,0.1019,155.0,0.20742841561887976,0.6478148980097321,False
+all,University Hospital Ayr,Lorn & Islands Hospital,False,121.7,-0.0396,161.0,0.6183479414824495,0.9172433047100264,False
+all,University Hospital Ayr,Raigmore Hospital,False,229.7,-0.0278,160.6,0.7265570452533828,0.9521522117000201,False
+all,University Hospital Ayr,University Hospital Hairmyres,False,44.2,0.0188,164.6,0.8111521167779793,0.9694711873065606,False
+all,University Hospital Ayr,University Hospital Monklands,False,61.8,-0.0888,164.1,0.2583964155186626,0.6768319012940454,False
+all,University Hospital Ayr,University Hospital Wishaw,False,56.6,-0.0615,160.5,0.43967730319347303,0.7917733139972335,False
+all,University Hospital Ayr,Royal Hospital for Children and Young People,False,107.0,-0.2055,177.0,0.005953181985859197,0.11920226395441523,False
+all,University Hospital Ayr,Royal Infirmary of Edinburgh at Little France,False,107.8,-0.1376,166.6,0.07654068499445825,0.4143402414366673,False
+all,University Hospital Ayr,St John's Hospital,False,85.1,-0.0705,160.6,0.37499250336582407,0.7574475441120626,False
+all,University Hospital Ayr,Gilbert Bain Hospital,False,564.4,-0.1151,156.4,0.15223932579945576,0.55502581561556,False
+all,University Hospital Ayr,Ninewells Hospital,False,152.9,-0.2269,161.0,0.0036960593474245546,0.07897895237128259,False
+all,University Hospital Ayr,Perth Royal Infirmary,False,129.4,-0.1546,159.0,0.051630574822088035,0.3348368474228853,False
+all,University Hospital Ayr,Western Isles Hospital,False,329.5,-0.0194,159.5,0.8083375431042256,0.9694711873065606,False
+all,University Hospital Crosshouse,Borders General Hospital,False,112.2,-0.0873,149.8,0.2892351926171494,0.6795541257130692,False
+all,University Hospital Crosshouse,Dumfries & Galloway Royal Infirmary,False,84.5,-0.098,162.2,0.21470111916190127,0.6543080509570862,False
+all,University Hospital Crosshouse,Galloway Community Hospital,False,85.7,0.0476,146.5,0.5681799254448148,0.90463156757096,False
+all,University Hospital Crosshouse,Victoria Hospital,False,103.8,-0.1317,154.4,0.1029949172642008,0.4622898068157703,False
+all,University Hospital Crosshouse,Forth Valley Royal Hospital,False,63.6,-0.0211,163.1,0.7898358323748208,0.966512723439444,False
+all,University Hospital Crosshouse,Aberdeen Royal Infirmary,False,227.0,-0.0757,150.4,0.3568564609126507,0.7401061835641809,False
+all,University Hospital Crosshouse,Dr Gray's Hospital,False,238.5,0.0668,153.8,0.41136181459075255,0.786820709012496,False
+all,University Hospital Crosshouse,Royal Aberdeen Children's Hospital,False,227.0,-0.1014,153.5,0.21191264731853346,0.6543080509570862,False
+all,University Hospital Crosshouse,Glasgow Royal Infirmary,False,33.9,-0.0586,155.6,0.4686812193358579,0.8237427491357502,False
+all,University Hospital Crosshouse,Inverclyde Royal Hospital,False,40.2,-0.1347,142.0,0.11021936699378762,0.48117272042449216,False
+all,University Hospital Crosshouse,Queen Elizabeth University Hospital,False,30.5,0.1305,160.3,0.09962752213453852,0.4622898068157703,False
+all,University Hospital Crosshouse,Royal Alexandra Hospital,False,25.7,-0.1068,154.4,0.18722565412728626,0.612731688368164,False
+all,University Hospital Crosshouse,Royal Hospital for Children,False,30.5,-0.1773,162.2,0.023803699758028412,0.2616876581763215,False
+all,University Hospital Crosshouse,Belford Hospital,False,138.8,-0.0016,149.8,0.9841474945793072,0.9865774883930832,False
+all,University Hospital Crosshouse,Caithness General Hospital,False,326.6,-0.096,144.5,0.2521588980834723,0.6729977911370739,False
+all,University Hospital Crosshouse,Lorn & Islands Hospital,False,105.0,0.1187,152.9,0.14443474602651782,0.5467978835143893,False
+all,University Hospital Crosshouse,Raigmore Hospital,False,208.3,-0.0555,152.4,0.49727275233589985,0.8591180316952142,False
+all,University Hospital Crosshouse,University Hospital Hairmyres,False,26.0,-0.0216,158.0,0.7883286630624309,0.966512723439444,False
+all,University Hospital Crosshouse,University Hospital Monklands,False,44.1,-0.0835,157.2,0.29861358410662453,0.6849554528095455,False
+all,University Hospital Crosshouse,University Hospital Wishaw,False,41.5,-0.0145,152.2,0.8597384640320219,0.9694711873065606,False
+all,University Hospital Crosshouse,Royal Hospital for Children and Young People,False,94.5,-0.1009,176.1,0.18302272526298252,0.608746381577799,False
+all,University Hospital Crosshouse,Royal Infirmary of Edinburgh at Little France,False,95.3,-0.0101,160.9,0.8994322456043446,0.9694711873065606,False
+all,University Hospital Crosshouse,St John's Hospital,False,71.0,-0.0515,152.3,0.5291194347483493,0.8850797243576253,False
+all,University Hospital Crosshouse,Gilbert Bain Hospital,False,543.4,-0.0089,146.4,0.9151338431740698,0.9694711873065606,False
+all,University Hospital Crosshouse,Ninewells Hospital,False,135.1,-0.0862,152.9,0.2900692653213736,0.6795541257130692,False
+all,University Hospital Crosshouse,Perth Royal Infirmary,False,110.1,-0.1285,150.0,0.11714597367446519,0.49542984699825904,False
+all,University Hospital Crosshouse,Western Isles Hospital,False,310.6,-0.1701,150.8,0.03676879580070817,0.29856262190175037,False
+all,Borders General Hospital,Dumfries & Galloway Royal Infirmary,False,80.7,-0.0246,153.3,0.7632376167087372,0.95640269254243,False
+all,Borders General Hospital,Galloway Community Hospital,False,161.7,-0.0069,130.3,0.9381130378196323,0.9716170748846191,False
+all,Borders General Hospital,Victoria Hospital,False,67.0,-0.031,141.7,0.7148985028915518,0.9521522117000201,False
+all,Borders General Hospital,Forth Valley Royal Hospital,False,85.7,-0.008,154.6,0.9215428060016562,0.9694711873065606,False
+all,Borders General Hospital,Aberdeen Royal Infirmary,False,181.1,0.0955,136.0,0.2694139060767923,0.6795541257130692,False
+all,Borders General Hospital,Dr Gray's Hospital,False,234.6,-0.0468,140.8,0.5825895221966921,0.9132484402002201,False
+all,Borders General Hospital,Royal Aberdeen Children's Hospital,False,181.1,-0.1186,140.5,0.16235507038257252,0.5731839876115169,False
+all,Borders General Hospital,Glasgow Royal Infirmary,False,98.0,-0.2266,143.5,0.006276642017530393,0.11920226395441523,False
+all,Borders General Hospital,Inverclyde Royal Hospital,False,134.7,-0.0108,124.0,0.905676592801308,0.9694711873065606,False
+all,Borders General Hospital,Queen Elizabeth University Hospital,False,104.6,0.0334,150.4,0.6847766914551894,0.9394124652824716,False
+all,Borders General Hospital,Royal Alexandra Hospital,False,109.3,0.0086,141.7,0.9194859489869894,0.9694711873065606,False
+all,Borders General Hospital,Royal Hospital for Children,False,104.6,-0.0877,153.2,0.28105376875176113,0.6795541257130692,False
+all,Borders General Hospital,Belford Hospital,False,201.5,0.0347,135.1,0.6900533909155914,0.943305308793704,False
+all,Borders General Hospital,Caithness General Hospital,False,320.5,0.1452,127.5,0.10262684548800675,0.4622898068157703,False
+all,Borders General Hospital,Lorn & Islands Hospital,False,192.8,0.0352,139.5,0.6809315666180153,0.9394124652824716,False
+all,Borders General Hospital,Raigmore Hospital,False,230.0,0.0095,138.8,0.9113892097525021,0.9694711873065606,False
+all,Borders General Hospital,University Hospital Hairmyres,False,94.0,-0.2024,147.0,0.013805785280928247,0.17638522912744978,False
+all,Borders General Hospital,University Hospital Monklands,False,84.5,-0.102,145.9,0.2210733295754883,0.6543080509570862,False
+all,Borders General Hospital,University Hospital Wishaw,False,77.9,-0.1321,138.5,0.12183357164395943,0.5078136155592602,False
+all,Borders General Hospital,Royal Hospital for Children and Young People,False,45.8,-0.2238,174.4,0.002874799505888935,0.06977693705231458,False
+all,Borders General Hospital,Royal Infirmary of Edinburgh at Little France,False,45.5,0.0616,151.3,0.4523336989643526,0.8090197435221461,False
+all,Borders General Hospital,St John's Hospital,False,59.8,-0.078,138.7,0.3627614052445123,0.7401061835641809,False
+all,Borders General Hospital,Gilbert Bain Hospital,False,519.2,0.1467,130.2,0.09556893755806425,0.4622898068157703,False
+all,Borders General Hospital,Ninewells Hospital,False,100.6,-0.0944,139.5,0.26857942059927215,0.6795541257130692,False
+all,Borders General Hospital,Perth Royal Infirmary,False,102.0,-0.0173,135.4,0.8423778192320175,0.9694711873065606,False
+all,Borders General Hospital,Western Isles Hospital,False,367.9,0.0285,136.5,0.7417450985110903,0.9521522117000201,False
+all,Dumfries & Galloway Royal Infirmary,Galloway Community Hospital,True,89.0,0.1744,150.3,0.03251897572046868,0.2802438863506356,False
+all,Dumfries & Galloway Royal Infirmary,Victoria Hospital,False,124.0,-0.113,157.4,0.1587222394672012,0.5652739405586289,False
+all,Dumfries & Galloway Royal Infirmary,Forth Valley Royal Hospital,False,110.3,-0.0919,165.1,0.2405820385869079,0.6706002693373389,False
+all,Dumfries & Galloway Royal Infirmary,Aberdeen Royal Infirmary,False,252.9,0.1401,153.8,0.08322984838795677,0.44462261112513746,False
+all,Dumfries & Galloway Royal Infirmary,Dr Gray's Hospital,False,290.3,0.0637,156.8,0.42888540858489593,0.7879071307034741,False
+all,Dumfries & Galloway Royal Infirmary,Royal Aberdeen Children's Hospital,False,252.9,-0.1324,156.6,0.09895314488344509,0.4622898068157703,False
+all,Dumfries & Galloway Royal Infirmary,Glasgow Royal Infirmary,False,97.8,0.0018,158.4,0.9821450482734678,0.9865774883930832,False
+all,Dumfries & Galloway Royal Infirmary,Inverclyde Royal Hospital,False,123.3,-0.0722,146.3,0.38647457926046375,0.7632693528968924,False
+all,Dumfries & Galloway Royal Infirmary,Queen Elizabeth University Hospital,False,100.8,0.088,162.6,0.26511204961583645,0.6795541257130692,False
+all,Dumfries & Galloway Royal Infirmary,Royal Alexandra Hospital,False,100.7,0.0222,157.3,0.78288956245739,0.966512723439444,False
+all,Dumfries & Galloway Royal Infirmary,Royal Hospital for Children,False,100.8,-0.0325,164.2,0.6797744865554276,0.9394124652824716,False
+all,Dumfries & Galloway Royal Infirmary,Belford Hospital,False,217.1,-0.0335,153.3,0.6809877634154584,0.9394124652824716,False
+all,Dumfries & Galloway Royal Infirmary,Caithness General Hospital,False,379.1,-0.0081,148.6,0.9222640616996325,0.9694711873065606,False
+all,Dumfries & Galloway Royal Infirmary,Lorn & Islands Hospital,False,188.9,-0.0531,156.0,0.510731211939466,0.8749235107486211,False
+all,Dumfries & Galloway Royal Infirmary,Raigmore Hospital,False,272.2,-0.029,155.6,0.7203214321335911,0.9521522117000201,False
+all,Dumfries & Galloway Royal Infirmary,University Hospital Hairmyres,False,86.8,-0.0069,160.5,0.9314473146176682,0.9716170748846191,False
+all,Dumfries & Galloway Royal Infirmary,University Hospital Monklands,False,93.6,0.0063,159.9,0.9372423903277001,0.9716170748846191,False
+all,Dumfries & Galloway Royal Infirmary,University Hospital Wishaw,False,83.0,0.0446,155.4,0.5813851886858084,0.9132484402002201,False
+all,Dumfries & Galloway Royal Infirmary,Royal Hospital for Children and Young People,False,102.3,-0.031,176.4,0.6829274418615923,0.9394124652824716,False
+all,Dumfries & Galloway Royal Infirmary,Royal Infirmary of Edinburgh at Little France,False,102.8,0.0124,163.1,0.8758030301335374,0.9694711873065606,False
+all,Dumfries & Galloway Royal Infirmary,St John's Hospital,False,94.1,-0.2013,155.5,0.011717280577809932,0.17619318202188267,False
+all,Dumfries & Galloway Royal Infirmary,Gilbert Bain Hospital,False,587.2,0.0107,150.2,0.8965126628321235,0.9694711873065606,False
+all,Dumfries & Galloway Royal Infirmary,Ninewells Hospital,False,162.7,-0.11,156.0,0.17200521919663264,0.5968728119131013,False
+all,Dumfries & Galloway Royal Infirmary,Perth Royal Infirmary,False,150.5,-0.1658,153.5,0.040122575161636836,0.30490437595557107,False
+all,Dumfries & Galloway Royal Infirmary,Western Isles Hospital,False,390.2,0.0711,154.2,0.38122755983165874,0.7628286864200003,False
+all,Galloway Community Hospital,Victoria Hospital,False,180.7,-0.0482,137.6,0.5757279778933075,0.9095157938703613,False
+all,Galloway Community Hospital,Forth Valley Royal Hospital,False,146.7,-0.0241,151.8,0.7688883928735211,0.9575726610633423,False
+all,Galloway Community Hospital,Aberdeen Royal Infirmary,False,309.2,0.1117,131.3,0.20371418450463663,0.6470077241582123,False
+all,Galloway Community Hospital,Dr Gray's Hospital,False,324.1,0.0206,136.6,0.8120354162138183,0.9694711873065606,False
+all,Galloway Community Hospital,Royal Aberdeen Children's Hospital,False,309.2,-0.1538,136.2,0.07356482885961792,0.4070713001667597,False
+all,Galloway Community Hospital,Glasgow Royal Infirmary,False,118.9,0.0207,139.5,0.8089762423047455,0.9694711873065606,False
+all,Galloway Community Hospital,Inverclyde Royal Hospital,False,117.6,0.0049,118.3,0.9576654543373754,0.9784509410476033,False
+all,Galloway Community Hospital,Queen Elizabeth University Hospital,False,116.2,-0.0069,147.1,0.9335486488683041,0.9716170748846191,False
+all,Galloway Community Hospital,Royal Alexandra Hospital,False,111.2,-0.1225,137.6,0.15311056982498206,0.55502581561556,False
+all,Galloway Community Hospital,Royal Hospital for Children,False,116.2,-0.1347,150.2,0.10003638142719934,0.4622898068157703,False
+all,Galloway Community Hospital,Belford Hospital,False,214.5,-0.1299,130.4,0.1403096046654782,0.545314650679087,False
+all,Galloway Community Hospital,Caithness General Hospital,False,411.9,0.0961,122.2,0.2924388211431433,0.6795541257130692,False
+all,Galloway Community Hospital,Lorn & Islands Hospital,False,170.1,0.1009,135.2,0.24455586132336507,0.6706002693373389,False
+all,Galloway Community Hospital,Raigmore Hospital,False,291.9,-0.0019,134.4,0.982657484958101,0.9865774883930832,False
+all,Galloway Community Hospital,University Hospital Hairmyres,False,108.8,0.0185,143.4,0.8261825806051615,0.9694711873065606,False
+all,Galloway Community Hospital,University Hospital Monklands,False,126.0,-0.1082,142.2,0.20010690568159276,0.6447889183073544,False
+all,Galloway Community Hospital,University Hospital Wishaw,False,119.4,0.1015,134.1,0.24348600832747322,0.6706002693373389,False
+all,Galloway Community Hospital,Royal Hospital for Children and Young People,False,165.0,-0.0237,173.8,0.7568941318871121,0.95640269254243,False
+all,Galloway Community Hospital,Royal Infirmary of Edinburgh at Little France,False,165.7,-0.0391,148.1,0.6371000293798704,0.9172433047100264,False
+all,Galloway Community Hospital,St John's Hospital,False,145.9,-0.1142,134.3,0.18864891883256282,0.612731688368164,False
+all,Galloway Community Hospital,Gilbert Bain Hospital,False,629.0,-0.0482,125.0,0.594407353564748,0.914600664427093,False
+all,Galloway Community Hospital,Ninewells Hospital,False,216.1,-0.0881,135.2,0.3099269954849565,0.6990575564827352,False
+all,Galloway Community Hospital,Perth Royal Infirmary,False,193.8,-0.2018,130.7,0.02073413606792961,0.24577694395115823,False
+all,Galloway Community Hospital,Western Isles Hospital,False,379.4,-0.0781,131.9,0.37407519532238576,0.7574475441120626,False
+all,Victoria Hospital,Forth Valley Royal Hospital,False,44.5,0.0175,158.6,0.8273030591229378,0.9694711873065606,False
+all,Victoria Hospital,Aberdeen Royal Infirmary,False,130.6,-0.0478,142.5,0.5720303613752795,0.9072044012436074,False
+all,Victoria Hospital,Dr Gray's Hospital,False,170.0,-0.0034,146.7,0.9678463912854278,0.9848261525360494,False
+all,Victoria Hospital,Royal Aberdeen Children's Hospital,False,130.6,-0.071,146.4,0.39426061851936717,0.7668383311128015,False
+all,Victoria Hospital,Glasgow Royal Infirmary,False,73.2,0.0502,149.0,0.5440694177172585,0.8896282224873134,False
+all,Victoria Hospital,Inverclyde Royal Hospital,False,104.7,-0.1319,132.1,0.13164540750103426,0.5344803544541992,False
+all,Victoria Hospital,Queen Elizabeth University Hospital,False,79.6,-0.081,154.9,0.3170620588594287,0.7090519848327279,False
+all,Victoria Hospital,Royal Alexandra Hospital,False,86.2,-0.1605,147.5,0.05158364838037764,0.3348368474228853,False
+all,Victoria Hospital,Royal Hospital for Children,False,79.6,-0.0077,157.3,0.9237108586160159,0.9694711873065606,False
+all,Victoria Hospital,Belford Hospital,False,142.8,-0.0129,141.8,0.8795718182077076,0.9694711873065606,False
+all,Victoria Hospital,Caithness General Hospital,False,257.6,-0.1271,135.2,0.14166682050525028,0.545314650679087,False
+all,Victoria Hospital,Lorn & Islands Hospital,False,146.7,-0.0501,145.6,0.549145261560928,0.8896282224873134,False
+all,Victoria Hospital,Raigmore Hospital,False,163.0,0.1565,145.0,0.06013145969481403,0.3487624662299214,False
+all,Victoria Hospital,University Hospital Hairmyres,False,77.9,-0.076,152.0,0.3527194063125024,0.7401061835641809,False
+all,Victoria Hospital,University Hospital Monklands,False,60.1,-0.0335,151.1,0.6833825318336668,0.9394124652824716,False
+all,Victoria Hospital,University Hospital Wishaw,False,62.9,-0.0428,144.7,0.6104846799501039,0.914600664427093,False
+all,Victoria Hospital,Royal Hospital for Children and Young People,False,23.0,0.0587,175.2,0.4407408102546177,0.7917733139972335,False
+all,Victoria Hospital,Royal Infirmary of Edinburgh at Little France,False,22.9,-0.0053,155.7,0.9476524544166554,0.974978586987784,False
+all,Victoria Hospital,St John's Hospital,False,34.8,-0.0386,144.9,0.6453505766742889,0.9178903714286364,False
+all,Victoria Hospital,Gilbert Bain Hospital,False,463.2,0.1086,137.5,0.20595291254084702,0.6478148980097321,False
+all,Victoria Hospital,Ninewells Hospital,False,38.7,0.0889,145.6,0.28734321029821414,0.6795541257130692,False
+all,Victoria Hospital,Perth Royal Infirmary,False,35.4,0.0518,142.1,0.5411351819214012,0.8896282224873134,False
+all,Victoria Hospital,Western Isles Hospital,False,303.2,0.0174,143.0,0.8371655677501397,0.9694711873065606,False
+all,Forth Valley Royal Hospital,Aberdeen Royal Infirmary,False,163.5,-0.2131,155.2,0.007588838687020515,0.12744928930379906,False
+all,Forth Valley Royal Hospital,Dr Gray's Hospital,False,182.8,0.051,158.0,0.5254686756783845,0.8850797243576253,False
+all,Forth Valley Royal Hospital,Royal Aberdeen Children's Hospital,False,163.5,-0.0794,157.8,0.3220224439772073,0.7090519848327279,False
+all,Forth Valley Royal Hospital,Glasgow Royal Infirmary,False,30.4,-0.048,159.6,0.5475141811576865,0.8896282224873134,False
+all,Forth Valley Royal Hospital,Inverclyde Royal Hospital,False,60.3,0.0025,148.0,0.97557861564632,0.9865774883930832,False
+all,Forth Valley Royal Hospital,Queen Elizabeth University Hospital,False,36.0,0.0268,163.5,0.7343867717637818,0.9521522117000201,False
+all,Forth Valley Royal Hospital,Royal Alexandra Hospital,False,42.6,-0.1086,158.5,0.17401337800051692,0.598723995493304,False
+all,Forth Valley Royal Hospital,Royal Hospital for Children,False,36.0,-0.0101,165.1,0.8977139472552271,0.9694711873065606,False
+all,Forth Valley Royal Hospital,Belford Hospital,False,116.9,-0.1718,154.7,0.03255824966140636,0.2802438863506356,False
+all,Forth Valley Royal Hospital,Caithness General Hospital,False,271.8,-0.0502,150.2,0.5424224998251521,0.8896282224873134,False
+all,Forth Valley Royal Hospital,Lorn & Islands Hospital,False,108.5,-0.038,157.3,0.6367647632364506,0.9172433047100264,False
+all,Forth Valley Royal Hospital,Raigmore Hospital,False,161.9,-0.0857,156.8,0.28648821688043624,0.6795541257130692,False
+all,Forth Valley Royal Hospital,University Hospital Hairmyres,False,38.1,-0.0079,161.6,0.9204552963584931,0.9694711873065606,False
+all,Forth Valley Royal Hospital,University Hospital Monklands,False,20.7,-0.1771,160.9,0.024492933523892164,0.2616876581763215,False
+all,Forth Valley Royal Hospital,University Hospital Wishaw,False,29.3,-0.1375,156.7,0.08635039550327867,0.44946487915809147,False
+all,Forth Valley Royal Hospital,Royal Hospital for Children and Young People,False,46.3,-0.0481,176.6,0.525538854267195,0.8850797243576253,False
+all,Forth Valley Royal Hospital,Royal Infirmary of Edinburgh at Little France,False,47.1,0.0551,164.0,0.48389959703258933,0.8395864803215011,False
+all,Forth Valley Royal Hospital,St John's Hospital,False,25.9,0.078,156.8,0.33243316838029363,0.7179141827787192,False
+all,Forth Valley Royal Hospital,Gilbert Bain Hospital,False,485.1,-0.1746,151.8,0.031438327680895356,0.2802438863506356,False
+all,Forth Valley Royal Hospital,Ninewells Hospital,False,71.6,0.018,157.3,0.8234406907275962,0.9694711873065606,False
+all,Forth Valley Royal Hospital,Perth Royal Infirmary,False,47.2,0.0376,154.9,0.6428048607126502,0.9178903714286364,False
+all,Forth Valley Royal Hospital,Western Isles Hospital,False,287.1,0.0745,155.5,0.35644085662058717,0.7401061835641809,False
+all,Aberdeen Royal Infirmary,Dr Gray's Hospital,True,90.6,0.0345,141.6,0.6848918466098808,0.9394124652824716,False
+all,Aberdeen Royal Infirmary,Royal Aberdeen Children's Hospital,True,0.0,0.02,141.3,0.814244417345384,0.9694711873065606,False
+all,Aberdeen Royal Infirmary,Glasgow Royal Infirmary,False,193.2,-0.0221,144.2,0.7929894396113867,0.966512723439444,False
+all,Aberdeen Royal Infirmary,Inverclyde Royal Hospital,False,212.4,0.0321,125.1,0.7226965566821328,0.9521522117000201,False
+all,Aberdeen Royal Infirmary,Queen Elizabeth University Hospital,False,197.8,-0.2061,151.0,0.010954498350966822,0.17105870501894344,False
+all,Aberdeen Royal Infirmary,Royal Alexandra Hospital,False,204.0,-0.0191,142.5,0.8211377042409983,0.9694711873065606,False
+all,Aberdeen Royal Infirmary,Royal Hospital for Children,False,197.8,-0.0596,153.8,0.4634721253297028,0.8217016719819185,False
+all,Aberdeen Royal Infirmary,Belford Hospital,False,184.3,0.0044,136.0,0.9591711195491284,0.9784509410476033,False
+all,Aberdeen Royal Infirmary,Caithness General Hospital,False,154.0,0.2341,128.6,0.007504713369433682,0.12744928930379906,False
+all,Aberdeen Royal Infirmary,Lorn & Islands Hospital,False,220.6,0.0685,140.4,0.42118235973902973,0.786820709012496,False
+all,Aberdeen Royal Infirmary,Raigmore Hospital,False,129.0,0.0299,139.6,0.7269120129655615,0.9521522117000201,False
+all,Aberdeen Royal Infirmary,University Hospital Hairmyres,False,201.6,-0.0411,147.7,0.6204747308690779,0.9172433047100264,False
+all,Aberdeen Royal Infirmary,University Hospital Monklands,False,183.8,-0.0911,146.6,0.27343429813195447,0.6795541257130692,False
+all,Aberdeen Royal Infirmary,University Hospital Wishaw,False,189.9,-0.0451,139.4,0.5981016470333416,0.914600664427093,False
+all,Aberdeen Royal Infirmary,Royal Hospital for Children and Young People,False,150.7,-0.0916,174.5,0.22884665821651784,0.6543080509570862,False
+all,Aberdeen Royal Infirmary,Royal Infirmary of Edinburgh at Little France,False,150.2,-0.1582,151.9,0.05158030605702792,0.3348368474228853,False
+all,Aberdeen Royal Infirmary,St John's Hospital,False,164.6,-0.0415,139.6,0.627585954387875,0.9172433047100264,False
+all,Aberdeen Royal Infirmary,Gilbert Bain Hospital,False,338.3,0.0699,131.2,0.42760824005938375,0.7879071307034741,False
+all,Aberdeen Royal Infirmary,Ninewells Hospital,False,93.3,-0.0523,140.4,0.5396319135478973,0.8896282224873134,False
+all,Aberdeen Royal Infirmary,Perth Royal Infirmary,False,117.0,-0.0849,136.3,0.3255592664373453,0.7090519848327279,False
+all,Aberdeen Royal Infirmary,Western Isles Hospital,False,278.7,0.0958,137.4,0.26513277024687654,0.6795541257130692,False
+all,Dr Gray's Hospital,Royal Aberdeen Children's Hospital,True,90.6,-0.1766,145.6,0.0331322821301244,0.2802438863506356,False
+all,Dr Gray's Hospital,Glasgow Royal Infirmary,False,206.4,-0.0166,148.2,0.841543363333211,0.9694711873065606,False
+all,Dr Gray's Hospital,Inverclyde Royal Hospital,False,210.2,-0.0204,131.0,0.8177684843176393,0.9694711873065606,False
+all,Dr Gray's Hospital,Queen Elizabeth University Hospital,False,208.2,-0.0288,154.3,0.7228575320630168,0.9521522117000201,False
+all,Dr Gray's Hospital,Royal Alexandra Hospital,False,212.9,0.027,146.7,0.7457743924152866,0.9521522117000201,False
+all,Dr Gray's Hospital,Royal Hospital for Children,False,208.2,-0.1796,156.7,0.024367361146637033,0.2616876581763215,False
+all,Dr Gray's Hospital,Belford Hospital,False,141.4,-0.0204,140.8,0.8104719431720452,0.9694711873065606,False
+all,Dr Gray's Hospital,Caithness General Hospital,False,89.1,-0.071,134.1,0.4153095212204232,0.786820709012496,False
+all,Dr Gray's Hospital,Lorn & Islands Hospital,False,190.4,0.0385,144.7,0.6465927247009606,0.9178903714286364,False
+all,Dr Gray's Hospital,Raigmore Hospital,False,55.1,-0.0901,144.1,0.2832104288974677,0.6795541257130692,False
+all,Dr Gray's Hospital,University Hospital Hairmyres,False,217.4,-0.0976,151.3,0.23299337166131848,0.6615056566048623,False
+all,Dr Gray's Hospital,University Hospital Monklands,False,202.7,-0.0143,150.3,0.8625612974717112,0.9694711873065606,False
+all,Dr Gray's Hospital,University Hospital Wishaw,False,212.0,-0.0047,143.8,0.9551030803163145,0.9784509410476033,False
+all,Dr Gray's Hospital,Royal Hospital for Children and Young People,False,193.0,-0.0797,175.1,0.2945850397179807,0.6795541257130692,False
+all,Dr Gray's Hospital,Royal Infirmary of Edinburgh at Little France,False,192.9,-0.0802,155.1,0.3215236229413159,0.7090519848327279,False
+all,Dr Gray's Hospital,St John's Hospital,False,196.2,-0.0502,144.1,0.550413488260452,0.8896282224873134,False
+all,Dr Gray's Hospital,Gilbert Bain Hospital,False,305.3,0.029,136.5,0.7377964580990641,0.9521522117000201,False
+all,Dr Gray's Hospital,Ninewells Hospital,False,134.0,-0.0148,144.8,0.860253761188546,0.9694711873065606,False
+all,Dr Gray's Hospital,Perth Royal Infirmary,False,139.9,-0.1128,141.1,0.18295290581511672,0.608746381577799,False
+all,Dr Gray's Hospital,Western Isles Hospital,False,190.6,0.1433,142.1,0.0888233754346819,0.4535405559562801,False
+all,Royal Aberdeen Children's Hospital,Glasgow Royal Infirmary,False,193.2,-0.027,148.0,0.7453409961814629,0.9521522117000201,False
+all,Royal Aberdeen Children's Hospital,Inverclyde Royal Hospital,False,212.4,-0.0135,130.6,0.8789772498426546,0.9694711873065606,False
+all,Royal Aberdeen Children's Hospital,Queen Elizabeth University Hospital,False,197.8,-0.3615,154.1,3.2593993133302366e-06,0.00016541451515150952,False
+all,Royal Aberdeen Children's Hospital,Royal Alexandra Hospital,False,204.0,-0.0801,146.4,0.33649361280149037,0.7228381312032015,False
+all,Royal Aberdeen Children's Hospital,Royal Hospital for Children,False,197.8,0.3953,156.5,2.2209043492259764e-07,3.005623885952488e-05,True
+all,Royal Aberdeen Children's Hospital,Belford Hospital,False,184.3,-0.0132,140.5,0.8773624457966743,0.9694711873065606,False
+all,Royal Aberdeen Children's Hospital,Caithness General Hospital,False,154.0,-0.1883,133.8,0.029359335484674648,0.2709065956085888,False
+all,Royal Aberdeen Children's Hospital,Lorn & Islands Hospital,False,220.6,0.0117,144.4,0.8891409013383804,0.9694711873065606,False
+all,Royal Aberdeen Children's Hospital,Raigmore Hospital,False,129.0,-0.1623,143.8,0.051957441841482196,0.3348368474228853,False
+all,Royal Aberdeen Children's Hospital,University Hospital Hairmyres,False,201.6,-0.0428,151.1,0.6025924942714143,0.914600664427093,False
+all,Royal Aberdeen Children's Hospital,University Hospital Monklands,False,183.8,0.0659,150.1,0.4237351104760296,0.786820709012496,False
+all,Royal Aberdeen Children's Hospital,University Hospital Wishaw,False,189.9,0.0729,143.5,0.38690947646547846,0.7632693528968924,False
+all,Royal Aberdeen Children's Hospital,Royal Hospital for Children and Young People,False,150.7,0.3663,175.0,4.6852579473852995e-07,4.755536816596079e-05,True
+all,Royal Aberdeen Children's Hospital,Royal Infirmary of Edinburgh at Little France,False,150.2,-0.0377,154.8,0.6422384694526706,0.9178903714286364,False
+all,Royal Aberdeen Children's Hospital,St John's Hospital,False,164.6,0.1565,143.8,0.061203614651158464,0.34998123307563855,False
+all,Royal Aberdeen Children's Hospital,Gilbert Bain Hospital,False,338.3,-0.0148,136.1,0.8640465816440903,0.9694711873065606,False
+all,Royal Aberdeen Children's Hospital,Ninewells Hospital,False,93.3,0.3812,144.5,1.7957968433993196e-06,0.00010415621691716054,True
+all,Royal Aberdeen Children's Hospital,Perth Royal Infirmary,False,117.0,0.3148,140.8,0.00013060561383854228,0.004820534474404379,True
+all,Royal Aberdeen Children's Hospital,Western Isles Hospital,False,278.7,-0.2642,141.8,0.0014337757749210737,0.041579497472711134,False
+all,Glasgow Royal Infirmary,Inverclyde Royal Hospital,True,36.8,0.0376,134.2,0.6662702796411613,0.9394124652824716,False
+all,Glasgow Royal Infirmary,Queen Elizabeth University Hospital,True,7.0,0.1385,156.1,0.08449416104466419,0.4455146673264112,False
+all,Glasgow Royal Infirmary,Royal Alexandra Hospital,True,13.1,-0.0316,149.0,0.7025216622333799,0.947587358361303,False
+all,Glasgow Royal Infirmary,Royal Hospital for Children,True,7.0,-0.0243,158.4,0.7620451267035214,0.95640269254243,False
+all,Glasgow Royal Infirmary,Belford Hospital,False,119.4,-0.2046,143.5,0.013902284069158603,0.17638522912744978,False
+all,Glasgow Royal Infirmary,Caithness General Hospital,False,295.0,-0.1615,137.2,0.059033147838874346,0.3487624662299214,False
+all,Glasgow Royal Infirmary,Lorn & Islands Hospital,False,97.5,-0.1365,147.2,0.0989848998505355,0.4622898068157703,False
+all,Glasgow Royal Infirmary,Raigmore Hospital,False,179.4,0.0149,146.6,0.8578704881744659,0.9694711873065606,False
+all,Glasgow Royal Infirmary,University Hospital Hairmyres,False,11.7,-0.0313,153.3,0.7008510653738975,0.947587358361303,False
+all,Glasgow Royal Infirmary,University Hospital Monklands,False,14.6,-0.145,152.4,0.0741952616067493,0.4070713001667597,False
+all,Glasgow Royal Infirmary,University Hospital Wishaw,False,20.4,-0.0601,146.3,0.47156088699635895,0.8252315522436281,False
+all,Glasgow Royal Infirmary,Royal Hospital for Children and Young People,False,68.8,0.0091,175.4,0.9047320844741957,0.9694711873065606,False
+all,Glasgow Royal Infirmary,Royal Infirmary of Edinburgh at Little France,False,69.6,-0.0631,156.8,0.4331821407833636,0.788663449139218,False
+all,Glasgow Royal Infirmary,St John's Hospital,False,44.5,0.012,146.5,0.8860170457353171,0.9694711873065606,False
+all,Glasgow Royal Infirmary,Gilbert Bain Hospital,False,510.6,-0.1171,139.4,0.1692759511256493,0.5924658289397726,False
+all,Glasgow Royal Infirmary,Ninewells Hospital,False,101.9,-0.0114,147.2,0.8913828965590872,0.9694711873065606,False
+all,Glasgow Royal Infirmary,Perth Royal Infirmary,False,76.3,-0.0797,143.8,0.34298682974949224,0.7329086993594413,False
+all,Glasgow Royal Infirmary,Western Isles Hospital,False,292.5,-0.023,144.7,0.7844827716200421,0.966512723439444,False
+all,Inverclyde Royal Hospital,Queen Elizabeth University Hospital,True,30.1,-0.0078,142.7,0.9261415377189068,0.9694711873065606,False
+all,Inverclyde Royal Hospital,Royal Alexandra Hospital,True,25.9,-0.0104,132.0,0.906195271310102,0.9694711873065606,False
+all,Inverclyde Royal Hospital,Royal Hospital for Children,True,30.1,0.0395,146.2,0.6362641135606808,0.9172433047100264,False
+all,Inverclyde Royal Hospital,Belford Hospital,False,99.4,-0.06,124.0,0.5089755139850294,0.8749235107486211,False
+all,Inverclyde Royal Hospital,Caithness General Hospital,False,296.5,0.0303,115.0,0.7486444765139718,0.9528202428359641,False
+all,Inverclyde Royal Hospital,Lorn & Islands Hospital,False,65.6,-0.1922,129.4,0.028707247419174818,0.2709065956085888,False
+all,Inverclyde Royal Hospital,Raigmore Hospital,False,174.6,-0.1186,128.5,0.182029794826055,0.608746381577799,False
+all,Inverclyde Royal Hospital,University Hospital Hairmyres,False,42.0,-0.1226,138.5,0.15142665342681877,0.55502581561556,False
+all,Inverclyde Royal Hospital,University Hospital Monklands,False,51.0,0.1219,137.2,0.15579042872655932,0.5597426023272839,False
+all,Inverclyde Royal Hospital,University Hospital Wishaw,False,56.9,-0.1306,128.2,0.14178054231912932,0.545314650679087,False
+all,Inverclyde Royal Hospital,Royal Hospital for Children and Young People,False,104.2,-0.0887,173.1,0.2461069953972007,0.6706002693373389,False
+all,Inverclyde Royal Hospital,Royal Infirmary of Edinburgh at Little France,False,105.0,-0.1221,143.8,0.1454536241860937,0.5467978835143893,False
+all,Inverclyde Royal Hospital,St John's Hospital,False,80.3,-0.0758,128.5,0.3947517517304816,0.7668383311128015,False
+all,Inverclyde Royal Hospital,Gilbert Bain Hospital,False,515.4,-0.1023,118.1,0.2707575915059676,0.6795541257130692,False
+all,Inverclyde Royal Hospital,Ninewells Hospital,False,126.5,0.0829,129.4,0.3501785505340766,0.7401061835641809,False
+all,Inverclyde Royal Hospital,Perth Royal Infirmary,False,97.5,0.0777,124.4,0.3908322482967983,0.7665598686400972,False
+all,Inverclyde Royal Hospital,Western Isles Hospital,False,270.5,-0.0534,125.8,0.5537695349304939,0.8896282224873134,False
+all,Queen Elizabeth University Hospital,Royal Alexandra Hospital,True,6.6,0.1533,154.9,0.056795762472903126,0.3487624662299214,False
+all,Queen Elizabeth University Hospital,Royal Hospital for Children,True,0.0,-0.1664,162.5,0.03387623958430069,0.28068884226991997,False
+all,Queen Elizabeth University Hospital,Belford Hospital,False,116.3,-0.1301,150.4,0.11225747739210883,0.4848567640552785,False
+all,Queen Elizabeth University Hospital,Caithness General Hospital,False,296.5,-0.0657,145.2,0.43292342312160254,0.788663449139218,False
+all,Queen Elizabeth University Hospital,Lorn & Islands Hospital,False,92.0,-0.2493,153.4,0.0017886381005248523,0.048412471254206,False
+all,Queen Elizabeth University Hospital,Raigmore Hospital,False,179.6,0.0213,152.9,0.7938003769694604,0.966512723439444,False
+all,Queen Elizabeth University Hospital,University Hospital Hairmyres,False,14.1,-0.0828,158.4,0.30107914537974445,0.6867310844054846,False
+all,Queen Elizabeth University Hospital,University Hospital Monklands,False,21.5,-0.158,157.7,0.04749192841797803,0.32680886335083187,False
+all,Queen Elizabeth University Hospital,University Hospital Wishaw,False,26.8,-0.0116,152.7,0.8867463468308924,0.9694711873065606,False
+all,Queen Elizabeth University Hospital,Royal Hospital for Children and Young People,False,75.7,-0.0557,176.1,0.46325668719256335,0.8217016719819185,False
+all,Queen Elizabeth University Hospital,Royal Infirmary of Edinburgh at Little France,False,76.5,0.0956,161.3,0.22780137621751234,0.6543080509570862,False
+all,Queen Elizabeth University Hospital,St John's Hospital,False,51.4,-0.1657,152.9,0.04055378399409073,0.30490437595557107,False
+all,Queen Elizabeth University Hospital,Gilbert Bain Hospital,False,512.9,-0.1308,147.1,0.11428067790550885,0.4883995287330168,False
+all,Queen Elizabeth University Hospital,Ninewells Hospital,False,107.2,-0.1793,153.4,0.026182745030722043,0.26269629237507075,False
+all,Queen Elizabeth University Hospital,Perth Royal Infirmary,False,80.7,-0.3856,150.7,7.796364549489985e-07,6.330648014185868e-05,False
+all,Queen Elizabeth University Hospital,Western Isles Hospital,False,289.4,-0.0431,151.4,0.5995270819622026,0.914600664427093,False
+all,Royal Alexandra Hospital,Royal Hospital for Children,True,6.6,-0.2351,157.3,0.0029216944085944533,0.06977693705231458,False
+all,Royal Alexandra Hospital,Belford Hospital,False,117.0,0.1414,141.7,0.09361113640807532,0.4622898068157703,False
+all,Royal Alexandra Hospital,Caithness General Hospital,False,300.9,0.0358,135.2,0.6805202185850001,0.9394124652824716,False
+all,Royal Alexandra Hospital,Lorn & Islands Hospital,False,89.9,-0.1286,145.5,0.12257570030740762,0.5078136155592602,False
+all,Royal Alexandra Hospital,Raigmore Hospital,False,183.0,0.0094,144.9,0.9108594690081676,0.9694711873065606,False
+all,Royal Alexandra Hospital,University Hospital Hairmyres,False,16.2,0.1172,152.0,0.1507421956258975,0.55502581561556,False
+all,Royal Alexandra Hospital,University Hospital Monklands,False,27.5,-0.0314,151.0,0.702419823254131,0.947587358361303,False
+all,Royal Alexandra Hospital,University Hospital Wishaw,False,31.5,0.0078,144.7,0.9264897060959248,0.9694711873065606,False
+all,Royal Alexandra Hospital,Royal Hospital for Children and Young People,False,81.8,-0.1878,175.2,0.012644664780366442,0.17638522912744978,False
+all,Royal Alexandra Hospital,Royal Infirmary of Edinburgh at Little France,False,82.6,-0.1311,155.6,0.10335178704390538,0.4622898068157703,False
+all,Royal Alexandra Hospital,St John's Hospital,False,57.5,-0.0218,144.9,0.7951114522876215,0.966512723439444,False
+all,Royal Alexandra Hospital,Gilbert Bain Hospital,False,517.8,0.0298,137.5,0.7295608330129469,0.9521522117000201,False
+all,Royal Alexandra Hospital,Ninewells Hospital,False,113.6,-0.2242,145.6,0.006459235977825455,0.11920226395441523,False
+all,Royal Alexandra Hospital,Perth Royal Infirmary,False,87.0,-0.0324,142.0,0.7023088324350115,0.947587358361303,False
+all,Royal Alexandra Hospital,Western Isles Hospital,False,290.0,0.043,143.0,0.610453093711885,0.914600664427093,False
+all,Royal Hospital for Children,Belford Hospital,False,116.3,-0.0394,153.2,0.6287920917288246,0.9172433047100264,False
+all,Royal Hospital for Children,Caithness General Hospital,False,296.5,-0.1811,148.5,0.027175478521559042,0.26269629237507075,False
+all,Royal Hospital for Children,Lorn & Islands Hospital,False,92.0,-0.0649,155.9,0.42147462998673485,0.786820709012496,False
+all,Royal Hospital for Children,Raigmore Hospital,False,179.6,0.0052,155.5,0.9485629109856519,0.974978586987784,False
+all,Royal Hospital for Children,University Hospital Hairmyres,False,14.1,-0.2536,160.5,0.0011415771616298978,0.035652332893979885,False
+all,Royal Hospital for Children,University Hospital Monklands,False,21.5,0.041,159.8,0.6076258310036451,0.914600664427093,False
+all,Royal Hospital for Children,University Hospital Wishaw,False,26.8,-0.0433,155.3,0.5927281466182348,0.914600664427093,False
+all,Royal Hospital for Children,Royal Hospital for Children and Young People,False,75.7,0.5549,176.4,1.7687501033960895e-16,7.181125419788123e-14,True
+all,Royal Hospital for Children,Royal Infirmary of Edinburgh at Little France,False,76.5,-0.0136,163.1,0.8635786324696917,0.9694711873065606,False
+all,Royal Hospital for Children,St John's Hospital,False,51.4,-0.0976,155.5,0.22652409902418486,0.6543080509570862,False
+all,Royal Hospital for Children,Gilbert Bain Hospital,False,512.9,-0.1513,150.2,0.06428872573554417,0.3625169812309852,False
+all,Royal Hospital for Children,Ninewells Hospital,False,107.2,0.3726,156.0,1.2924137631975484e-06,8.745333130970077e-05,True
+all,Royal Hospital for Children,Perth Royal Infirmary,False,80.7,0.3298,153.4,2.650142064989182e-05,0.0011955085315395644,True
+all,Royal Hospital for Children,Western Isles Hospital,False,289.4,-0.0674,154.1,0.40689119665489293,0.786656313532793,False
+all,Belford Hospital,Caithness General Hospital,True,216.6,-0.0566,127.6,0.5268593240999033,0.8850797243576253,False
+all,Belford Hospital,Lorn & Islands Hospital,True,52.0,0.0152,139.6,0.8592933431915107,0.9694711873065606,False
+all,Belford Hospital,Raigmore Hospital,True,91.5,0.1725,138.8,0.042273775641348973,0.30821618932079076,False
+all,Belford Hospital,University Hospital Hairmyres,False,130.3,-0.0675,147.0,0.41721094626103444,0.786820709012496,False
+all,Belford Hospital,University Hospital Monklands,False,126.3,0.0116,145.9,0.8894690744544611,0.9694711873065606,False
+all,Belford Hospital,University Hospital Wishaw,False,136.6,-0.0846,138.5,0.3233711907714527,0.7090519848327279,False
+all,Belford Hospital,Royal Hospital for Children and Young People,False,157.6,-0.0748,174.4,0.3265830570534978,0.7090519848327279,False
+all,Belford Hospital,Royal Infirmary of Edinburgh at Little France,False,158.1,-0.0115,151.3,0.8887225841159472,0.9694711873065606,False
+all,Belford Hospital,St John's Hospital,False,142.3,-0.0928,138.8,0.2782211649494502,0.6795541257130692,False
+all,Belford Hospital,Gilbert Bain Hospital,False,436.3,0.1418,130.2,0.10726789016014557,0.47337786309803365,False
+all,Belford Hospital,Ninewells Hospital,False,135.8,-0.1947,139.6,0.0211876675819964,0.24577694395115823,False
+all,Belford Hospital,Perth Royal Infirmary,False,111.6,0.0545,135.5,0.5297398350219285,0.8850797243576253,False
+all,Belford Hospital,Western Isles Hospital,False,173.1,0.0792,136.6,0.3587779081235302,0.7401061835641809,False
+all,Caithness General Hospital,Lorn & Islands Hospital,True,268.3,0.1929,132.7,0.026125583228222324,0.26269629237507075,False
+all,Caithness General Hospital,Raigmore Hospital,True,125.5,-0.0617,131.8,0.4834979358225617,0.8395864803215011,False
+all,Caithness General Hospital,University Hospital Hairmyres,False,306.1,0.0261,141.3,0.7592543396115045,0.95640269254243,False
+all,Caithness General Hospital,University Hospital Monklands,False,291.7,0.0105,140.0,0.902245456126416,0.9694711873065606,False
+all,Caithness General Hospital,University Hospital Wishaw,False,301.1,-0.0942,131.5,0.2840221724560494,0.6795541257130692,False
+all,Caithness General Hospital,Royal Hospital for Children and Young People,False,280.6,-0.1536,173.5,0.04320533245441536,0.30821618932079076,False
+all,Caithness General Hospital,Royal Infirmary of Edinburgh at Little France,False,280.4,-0.1945,146.2,0.018402628992106852,0.2264081021453146,False
+all,Caithness General Hospital,St John's Hospital,False,285.0,-0.0536,131.8,0.5425400954569116,0.8896282224873134,False
+all,Caithness General Hospital,Gilbert Bain Hospital,False,220.2,0.0022,122.0,0.9810065475405416,0.9865774883930832,False
+all,Caithness General Hospital,Ninewells Hospital,False,220.4,-0.1111,132.7,0.20398273076909154,0.6470077241582123,False
+all,Caithness General Hospital,Perth Royal Infirmary,False,228.6,-0.1018,128.0,0.25354946860491034,0.6729977911370739,False
+all,Caithness General Hospital,Western Isles Hospital,False,193.2,0.0723,129.2,0.41553744024059625,0.786820709012496,False
+all,Lorn & Islands Hospital,Raigmore Hospital,True,142.9,-0.1426,142.9,0.08936759723276455,0.4535405559562801,False
+all,Lorn & Islands Hospital,University Hospital Hairmyres,False,105.7,0.0639,150.3,0.4370587649781707,0.7917733139972335,False
+all,Lorn & Islands Hospital,University Hospital Monklands,False,109.1,0.0307,149.4,0.710450586822234,0.9521522117000201,False
+all,Lorn & Islands Hospital,University Hospital Wishaw,False,117.7,0.0434,142.6,0.6075614956758864,0.914600664427093,False
+all,Lorn & Islands Hospital,Royal Hospital for Children and Young People,False,154.6,-0.0806,174.9,0.28961118357287907,0.6795541257130692,False
+all,Lorn & Islands Hospital,Royal Infirmary of Edinburgh at Little France,False,155.3,-0.0742,154.2,0.3604090545444749,0.7401061835641809,False
+all,Lorn & Islands Hospital,St John's Hospital,False,133.7,-0.015,142.9,0.8589291802725376,0.9694711873065606,False
+all,Lorn & Islands Hospital,Gilbert Bain Hospital,False,488.2,0.127,135.1,0.14237279057138724,0.545314650679087,False
+all,Lorn & Islands Hospital,Ninewells Hospital,False,153.3,0.0021,143.6,0.9797647850781078,0.9865774883930832,False
+all,Lorn & Islands Hospital,Perth Royal Infirmary,False,124.3,0.0455,139.9,0.5940991423780744,0.914600664427093,False
+all,Lorn & Islands Hospital,Western Isles Hospital,False,209.6,0.062,140.9,0.4662828960190775,0.8230906773206325,False
+all,Raigmore Hospital,University Hospital Hairmyres,False,191.1,-0.2018,149.8,0.013188283694382139,0.17638522912744978,False
+all,Raigmore Hospital,University Hospital Monklands,False,179.5,-0.134,148.8,0.10361668083801749,0.4622898068157703,False
+all,Raigmore Hospital,University Hospital Wishaw,False,189.8,-0.0447,142.0,0.5975769925836985,0.914600664427093,False
+all,Raigmore Hospital,Royal Hospital for Children and Young People,False,184.9,0.0869,174.8,0.2536173941969761,0.6729977911370739,False
+all,Raigmore Hospital,Royal Infirmary of Edinburgh at Little France,False,185.0,0.0102,153.7,0.9003871680678243,0.9694711873065606,False
+all,Raigmore Hospital,St John's Hospital,False,181.1,-0.0412,142.2,0.6270242124562581,0.9172433047100264,False
+all,Raigmore Hospital,Gilbert Bain Hospital,False,345.6,-0.1059,134.3,0.22310216023699542,0.6543080509570862,False
+all,Raigmore Hospital,Ninewells Hospital,False,134.5,0.0496,142.9,0.5570125165981121,0.8903428414914706,False
+all,Raigmore Hospital,Perth Royal Infirmary,False,128.2,0.0968,139.1,0.2571836823519666,0.6768319012940454,False
+all,Raigmore Hospital,Western Isles Hospital,False,153.3,-0.0252,140.2,0.7674126303512575,0.9575726610633423,False
+all,University Hospital Hairmyres,University Hospital Monklands,True,18.2,0.0975,155.1,0.22772188223575288,0.6543080509570862,False
+all,University Hospital Hairmyres,University Hospital Wishaw,True,17.2,0.1697,149.6,0.03801930723754443,0.3026635046753537,False
+all,University Hospital Hairmyres,Royal Hospital for Children and Young People,False,70.0,-0.2448,175.8,0.0010214835565261328,0.034560193662467494,False
+all,University Hospital Hairmyres,Royal Infirmary of Edinburgh at Little France,False,70.9,-0.0728,159.1,0.36223753618420745,0.7401061835641809,False
+all,University Hospital Hairmyres,St John's Hospital,False,45.9,-0.0148,149.8,0.8575541669852886,0.9694711873065606,False
+all,University Hospital Hairmyres,Gilbert Bain Hospital,False,521.3,0.1044,143.3,0.21450382188079145,0.6543080509570862,False
+all,University Hospital Hairmyres,Ninewells Hospital,False,109.3,-0.2023,150.4,0.012776352174068008,0.17638522912744978,False
+all,University Hospital Hairmyres,Perth Royal Infirmary,False,85.2,-0.0664,147.3,0.4244180671766912,0.786820709012496,False
+all,University Hospital Hairmyres,Western Isles Hospital,False,303.4,0.111,148.1,0.17920555118783374,0.608746381577799,False
+all,University Hospital Monklands,University Hospital Wishaw,True,10.6,0.0812,148.6,0.32592311686411585,0.7090519848327279,False
+all,University Hospital Monklands,Royal Hospital for Children and Young People,False,54.3,0.0371,175.6,0.6261493591177331,0.9172433047100264,False
+all,University Hospital Monklands,Royal Infirmary of Edinburgh at Little France,False,55.1,-0.2316,158.4,0.003286070903271618,0.07411915481823761,False
+all,University Hospital Monklands,St John's Hospital,False,29.9,0.1218,148.8,0.13930875250165553,0.545314650679087,False
+all,University Hospital Monklands,Gilbert Bain Hospital,False,505.7,0.0772,142.1,0.36171653337311727,0.7401061835641809,False
+all,University Hospital Monklands,Ninewells Hospital,False,91.2,0.0394,149.4,0.633084311383314,0.9172433047100264,False
+all,University Hospital Monklands,Perth Royal Infirmary,False,67.9,0.0892,146.2,0.2844315931939055,0.6795541257130692,False
+all,University Hospital Monklands,Western Isles Hospital,False,298.7,-0.1101,147.0,0.1844231648622396,0.608746381577799,False
+all,University Hospital Wishaw,Royal Hospital for Children and Young People,False,53.2,0.0013,174.8,0.9868861472817464,0.9868861472817464,False
+all,University Hospital Wishaw,Royal Infirmary of Edinburgh at Little France,False,54.0,-0.0988,153.5,0.22373523126534933,0.6543080509570862,False
+all,University Hospital Wishaw,St John's Hospital,False,29.5,-0.1255,141.9,0.13696130840511064,0.545314650679087,False
+all,University Hospital Wishaw,Gilbert Bain Hospital,False,514.2,-0.0269,134.0,0.7577969246410867,0.95640269254243,False
+all,University Hospital Wishaw,Ninewells Hospital,False,96.8,-0.0283,142.7,0.7384009256166956,0.9521522117000201,False
+all,University Hospital Wishaw,Perth Royal Infirmary,False,75.4,-0.074,138.9,0.3872745977752705,0.7632693528968924,False
+all,University Hospital Wishaw,Western Isles Hospital,False,309.2,-0.1043,139.9,0.2207117432467097,0.6543080509570862,False
+all,Royal Hospital for Children and Young People,Royal Infirmary of Edinburgh at Little France,True,0.8,0.1666,176.2,0.026879073809568027,0.26269629237507075,False
+all,Royal Hospital for Children and Young People,St John's Hospital,True,24.4,-0.028,174.8,0.7134697174572217,0.9521522117000201,False
+all,Royal Hospital for Children and Young People,Gilbert Bain Hospital,False,485.3,-0.0808,173.8,0.289932415856971,0.6795541257130692,False
+all,Royal Hospital for Children and Young People,Ninewells Hospital,False,61.0,0.1529,174.9,0.04327173101301742,0.30821618932079076,False
+all,Royal Hospital for Children and Young People,Perth Royal Infirmary,False,56.6,0.063,174.4,0.40897933864959723,0.786820709012496,False
+all,Royal Hospital for Children and Young People,Western Isles Hospital,False,322.3,-0.146,174.6,0.0540393741001824,0.3427645152093093,False
+all,Royal Infirmary of Edinburgh at Little France,St John's Hospital,True,25.2,0.1521,153.7,0.05981348395074545,0.3487624662299214,False
+all,Royal Infirmary of Edinburgh at Little France,Gilbert Bain Hospital,False,485.0,-0.0954,148.0,0.249335105899791,0.6729977911370739,False
+all,Royal Infirmary of Edinburgh at Little France,Ninewells Hospital,False,60.7,-0.0186,154.2,0.8190305359636234,0.9694711873065606,False
+all,Royal Infirmary of Edinburgh at Little France,Perth Royal Infirmary,False,56.7,-0.1534,151.5,0.05951820907327942,0.3487624662299214,False
+all,Royal Infirmary of Edinburgh at Little France,Western Isles Hospital,False,322.6,-0.0238,152.2,0.7712836247586651,0.9576182007706974,False
+all,St John's Hospital,Gilbert Bain Hospital,False,494.4,0.0763,134.2,0.3814143432100001,0.7628286864200003,False
+all,St John's Hospital,Ninewells Hospital,False,71.6,-0.0275,142.9,0.7446638842173909,0.9521522117000201,False
+all,St John's Hospital,Perth Royal Infirmary,False,56.3,0.0506,139.1,0.5543742371657396,0.8896282224873134,False
+all,St John's Hospital,Western Isles Hospital,False,311.3,-0.0895,140.1,0.293213549561003,0.6795541257130692,False
+all,Gilbert Bain Hospital,Ninewells Hospital,False,424.6,-0.1725,135.1,0.04519904798360747,0.3163933358852523,False
+all,Gilbert Bain Hospital,Perth Royal Infirmary,False,439.3,-0.103,130.6,0.24313478785288437,0.6706002693373389,False
+all,Gilbert Bain Hospital,Western Isles Hospital,False,367.2,0.0096,131.8,0.9134483112964715,0.9694711873065606,False
+all,Ninewells Hospital,Perth Royal Infirmary,True,29.8,0.42,139.9,1.6288134183608254e-07,3.005623885952488e-05,True
+all,Ninewells Hospital,Western Isles Hospital,False,282.1,-0.1727,140.9,0.040538453784136126,0.30490437595557107,False
+all,Perth Royal Infirmary,Western Isles Hospital,False,268.1,-0.0921,136.9,0.2853083313377168,0.6795541257130692,False
+before,University Hospital Ayr,University Hospital Crosshouse,True,21.4,0.3022,90.1,0.0035946148480349234,0.21772469957245738,False
+before,University Hospital Ayr,Borders General Hospital,False,116.7,-0.0055,85.4,0.9601232224228318,0.997385441589601,False
+before,University Hospital Ayr,Dumfries & Galloway Royal Infirmary,False,72.9,-0.15,93.1,0.1513851865273519,0.5810336692501317,False
+before,University Hospital Ayr,Galloway Community Hospital,False,64.9,0.339,86.4,0.001267964483677867,0.1029587160746428,False
+before,University Hospital Ayr,Victoria Hospital,False,119.4,-0.0079,86.5,0.942585943369141,0.997385441589601,False
+before,University Hospital Ayr,Forth Valley Royal Hospital,False,82.3,-0.0884,93.7,0.3987123979468886,0.7933046383622393,False
+before,University Hospital Ayr,Aberdeen Royal Infirmary,False,245.6,-0.127,88.0,0.23897332421901143,0.7331961865893509,False
+before,University Hospital Ayr,Dr Gray's Hospital,False,259.7,-0.0322,91.7,0.7614959100318192,0.9631381291991232,False
+before,University Hospital Ayr,Royal Aberdeen Children's Hospital,False,245.6,-0.174,87.8,0.10558529713619504,0.5387028313299416,False
+before,University Hospital Ayr,Glasgow Royal Infirmary,False,54.0,0.1125,89.9,0.2923762157993704,0.7413457313343703,False
+before,University Hospital Ayr,Inverclyde Royal Hospital,False,59.3,-0.1104,85.8,0.3131875117381899,0.7523913003887877,False
+before,University Hospital Ayr,Queen Elizabeth University Hospital,False,51.5,-0.0139,91.2,0.8962250629317708,0.997385441589601,False
+before,University Hospital Ayr,Royal Alexandra Hospital,False,47.0,-0.0673,92.5,0.5238037292222264,0.8751617862725265,False
+before,University Hospital Ayr,Royal Hospital for Children,False,51.5,-0.2249,94.8,0.028350521482340116,0.4138221167765844,False
+before,University Hospital Ayr,Belford Hospital,False,158.7,0.1706,88.4,0.11145575820619481,0.5387028313299416,False
+before,University Hospital Ayr,Caithness General Hospital,False,347.9,0.0775,86.1,0.4790093507990161,0.8567303807242315,False
+before,University Hospital Ayr,Lorn & Islands Hospital,False,121.7,-0.1279,86.7,0.239348460174555,0.7331961865893509,False
+before,University Hospital Ayr,Raigmore Hospital,False,229.7,-0.0454,88.8,0.6737399260694096,0.9255139074932431,False
+before,University Hospital Ayr,University Hospital Hairmyres,False,44.2,-0.0222,91.6,0.8342331213080043,0.9830695299126941,False
+before,University Hospital Ayr,University Hospital Monklands,False,61.8,-0.2123,94.1,0.0396847544648827,0.44340741801746275,False
+before,University Hospital Ayr,University Hospital Wishaw,False,56.6,-0.0508,84.0,0.6470634950746158,0.9255139074932431,False
+before,University Hospital Ayr,Royal Hospital for Children and Young People,False,107.0,-0.2112,92.4,0.04261776530803945,0.4504553403436573,False
+before,University Hospital Ayr,Royal Infirmary of Edinburgh at Little France,False,107.8,-0.3403,93.5,0.0007492070669296939,0.07604451729336392,False
+before,University Hospital Ayr,St John's Hospital,False,85.1,-0.1853,87.8,0.08432959849826487,0.5034973086808167,False
+before,University Hospital Ayr,Gilbert Bain Hospital,False,564.4,-0.0771,83.6,0.4878604030979823,0.8661136884523213,False
+before,University Hospital Ayr,Ninewells Hospital,False,152.9,-0.3023,89.3,0.0037538741305596104,0.21772469957245738,False
+before,University Hospital Ayr,Perth Royal Infirmary,False,129.4,-0.0932,85.4,0.39616758477157005,0.7933046383622393,False
+before,University Hospital Ayr,Western Isles Hospital,False,329.5,-0.0496,82.3,0.6587932114775485,0.9255139074932431,False
+before,University Hospital Crosshouse,Borders General Hospital,False,112.2,0.0136,77.8,0.9063904248661836,0.997385441589601,False
+before,University Hospital Crosshouse,Dumfries & Galloway Royal Infirmary,False,84.5,-0.1802,88.7,0.09171268003787451,0.5193351747961494,False
+before,University Hospital Crosshouse,Galloway Community Hospital,False,85.7,0.0486,79.2,0.6712224044906634,0.9255139074932431,False
+before,University Hospital Crosshouse,Victoria Hospital,False,103.8,-0.2117,79.4,0.060261454749170044,0.4797284436894714,False
+before,University Hospital Crosshouse,Forth Valley Royal Hospital,False,63.6,-0.102,89.5,0.3412645823610689,0.7760586694915205,False
+before,University Hospital Crosshouse,Aberdeen Royal Infirmary,False,227.0,0.0658,81.4,0.5593705844666544,0.890002127626436,False
+before,University Hospital Crosshouse,Dr Gray's Hospital,False,238.5,-0.0007,86.7,0.994863975657609,0.997385441589601,False
+before,University Hospital Crosshouse,Royal Aberdeen Children's Hospital,False,227.0,0.0624,81.1,0.581002872366064,0.890002127626436,False
+before,University Hospital Crosshouse,Glasgow Royal Infirmary,False,33.9,-0.0494,84.1,0.6561546159983743,0.9255139074932431,False
+before,University Hospital Crosshouse,Inverclyde Royal Hospital,False,40.2,-0.245,78.4,0.029861261204581054,0.4138221167765844,False
+before,University Hospital Crosshouse,Queen Elizabeth University Hospital,False,30.5,-0.0139,85.9,0.8993200456053388,0.997385441589601,False
+before,University Hospital Crosshouse,Royal Alexandra Hospital,False,25.7,-0.1643,87.8,0.12688660769875038,0.5599561165836158,False
+before,University Hospital Crosshouse,Royal Hospital for Children,False,30.5,-0.0671,91.1,0.5280728508423322,0.8778626603780844,False
+before,University Hospital Crosshouse,Belford Hospital,False,138.8,0.0312,82.0,0.781773965605144,0.970328023956546,False
+before,University Hospital Crosshouse,Caithness General Hospital,False,326.6,-0.0923,78.8,0.42009974691596413,0.7933046383622393,False
+before,University Hospital Crosshouse,Lorn & Islands Hospital,False,105.0,0.117,79.7,0.3032791849266857,0.7523913003887877,False
+before,University Hospital Crosshouse,Raigmore Hospital,False,208.3,-0.041,82.6,0.7144628504219244,0.9417919391925367,False
+before,University Hospital Crosshouse,University Hospital Hairmyres,False,26.0,0.0192,86.5,0.860497703957431,0.997385441589601,False
+before,University Hospital Crosshouse,University Hospital Monklands,False,44.1,-0.195,90.0,0.06536678169704109,0.48211049904037934,False
+before,University Hospital Crosshouse,University Hospital Wishaw,False,41.5,-0.0334,76.0,0.7755060095635204,0.9671393617178554,False
+before,University Hospital Crosshouse,Royal Hospital for Children and Young People,False,94.5,-0.0265,87.7,0.8076557349818316,0.970328023956546,False
+before,University Hospital Crosshouse,Royal Infirmary of Edinburgh at Little France,False,95.3,-0.1239,89.2,0.24773562954634953,0.7331961865893509,False
+before,University Hospital Crosshouse,St John's Hospital,False,71.0,0.0761,81.2,0.49993710583281376,0.8748899352074241,False
+before,University Hospital Crosshouse,Gilbert Bain Hospital,False,543.4,-0.0279,75.4,0.8125899708010484,0.970328023956546,False
+before,University Hospital Crosshouse,Ninewells Hospital,False,135.1,-0.2429,83.2,0.026392788608306513,0.4138221167765844,False
+before,University Hospital Crosshouse,Perth Royal Infirmary,False,110.1,0.1148,77.8,0.31850207716329176,0.7562096101069967,False
+before,University Hospital Crosshouse,Western Isles Hospital,False,310.6,-0.1758,73.6,0.1354415503261606,0.580800216740272,False
+before,Borders General Hospital,Dumfries & Galloway Royal Infirmary,False,80.7,0.1975,83.4,0.07266729573064833,0.48211049904037934,False
+before,Borders General Hospital,Galloway Community Hospital,False,161.7,0.1189,71.1,0.3242245615419142,0.762849260760381,False
+before,Borders General Hospital,Victoria Hospital,False,67.0,0.1937,71.4,0.10464162303480988,0.5387028313299416,False
+before,Borders General Hospital,Forth Valley Royal Hospital,False,85.7,-0.0459,84.6,0.6782732266497664,0.9255139074932431,False
+before,Borders General Hospital,Aberdeen Royal Infirmary,False,181.1,0.0914,74.0,0.43983488988204944,0.8175938761968888,False
+before,Borders General Hospital,Dr Gray's Hospital,False,234.6,-0.1343,80.8,0.23338567478502606,0.7331961865893509,False
+before,Borders General Hospital,Royal Aberdeen Children's Hospital,False,181.1,0.0041,73.6,0.9727919204939769,0.997385441589601,False
+before,Borders General Hospital,Glasgow Royal Infirmary,False,98.0,-0.2493,77.4,0.02802409648184115,0.4138221167765844,False
+before,Borders General Hospital,Inverclyde Royal Hospital,False,134.7,-0.0998,70.1,0.41198639491351396,0.7933046383622393,False
+before,Borders General Hospital,Queen Elizabeth University Hospital,False,104.6,0.1648,79.8,0.14486642246706574,0.5810336692501317,False
+before,Borders General Hospital,Royal Alexandra Hospital,False,109.3,0.0007,82.3,0.9949288272014492,0.997385441589601,False
+before,Borders General Hospital,Royal Hospital for Children,False,104.6,-0.0181,86.7,0.868129652932571,0.997385441589601,False
+before,Borders General Hospital,Belford Hospital,False,201.5,-0.1054,74.6,0.37066545205443713,0.7764660932054187,False
+before,Borders General Hospital,Caithness General Hospital,False,320.5,-0.1133,70.6,0.34964603668708594,0.7764660932054187,False
+before,Borders General Hospital,Lorn & Islands Hospital,False,192.8,0.0494,71.8,0.6815976806415756,0.9255139074932431,False
+before,Borders General Hospital,Raigmore Hospital,False,230.0,-0.1018,75.4,0.38439963112854203,0.7933046383622393,False
+before,Borders General Hospital,University Hospital Hairmyres,False,94.0,-0.1546,80.6,0.16998225147030588,0.6273890372449472,False
+before,Borders General Hospital,University Hospital Monklands,False,84.5,-0.0806,85.2,0.46383853211066683,0.8407073394505836,False
+before,Borders General Hospital,University Hospital Wishaw,False,77.9,-0.0565,67.0,0.651172080444536,0.9255139074932431,False
+before,Borders General Hospital,Royal Hospital for Children and Young People,False,45.8,-0.2631,82.1,0.01654398702592028,0.3811692301728231,False
+before,Borders General Hospital,Royal Infirmary of Edinburgh at Little France,False,45.5,0.0047,84.1,0.966126593725446,0.997385441589601,False
+before,Borders General Hospital,St John's Hospital,False,59.8,-0.0065,73.7,0.956544753640685,0.997385441589601,False
+before,Borders General Hospital,Gilbert Bain Hospital,False,519.2,0.1143,66.2,0.361286254233876,0.7764660932054187,False
+before,Borders General Hospital,Ninewells Hospital,False,100.6,-0.18,76.3,0.11916092251721856,0.5540376922091694,False
+before,Borders General Hospital,Perth Royal Infirmary,False,102.0,-0.1592,69.3,0.19095470776149,0.6683414771652151,False
+before,Borders General Hospital,Western Isles Hospital,False,367.9,-0.1094,64.0,0.3908418137002862,0.7933046383622393,False
+before,Dumfries & Galloway Royal Infirmary,Galloway Community Hospital,True,89.0,0.1368,84.5,0.21391484935395003,0.7211986680463596,False
+before,Dumfries & Galloway Royal Infirmary,Victoria Hospital,False,124.0,-0.0258,84.7,0.8159127309545351,0.9714386180866312,False
+before,Dumfries & Galloway Royal Infirmary,Forth Valley Royal Hospital,False,110.3,-0.1942,92.7,0.06250215795383035,0.48211049904037934,False
+before,Dumfries & Galloway Royal Infirmary,Aberdeen Royal Infirmary,False,252.9,0.1981,86.3,0.06686287062363219,0.48211049904037934,False
+before,Dumfries & Galloway Royal Infirmary,Dr Gray's Hospital,False,290.3,-0.0303,90.4,0.7765700293596574,0.9671393617178554,False
+before,Dumfries & Galloway Royal Infirmary,Royal Aberdeen Children's Hospital,False,252.9,-0.0062,86.0,0.9550248739115462,0.997385441589601,False
+before,Dumfries & Galloway Royal Infirmary,Glasgow Royal Infirmary,False,97.8,-0.0062,88.4,0.9541183820237702,0.997385441589601,False
+before,Dumfries & Galloway Royal Infirmary,Inverclyde Royal Hospital,False,123.3,0.0609,83.9,0.5831048422380098,0.890002127626436,False
+before,Dumfries & Galloway Royal Infirmary,Queen Elizabeth University Hospital,False,100.8,0.1362,89.8,0.20136590466895807,0.6928352313186185,False
+before,Dumfries & Galloway Royal Infirmary,Royal Alexandra Hospital,False,100.7,0.0574,91.3,0.5891986963456493,0.8959350963158561,False
+before,Dumfries & Galloway Royal Infirmary,Royal Hospital for Children,False,100.8,-0.1487,93.9,0.15312956307823666,0.5810336692501317,False
+before,Dumfries & Galloway Royal Infirmary,Belford Hospital,False,217.1,-0.0291,86.7,0.7898823419149588,0.970328023956546,False
+before,Dumfries & Galloway Royal Infirmary,Caithness General Hospital,False,379.1,0.2236,84.2,0.040409050410458426,0.44340741801746275,False
+before,Dumfries & Galloway Royal Infirmary,Lorn & Islands Hospital,False,188.9,0.0337,84.9,0.7604912689959473,0.9631381291991232,False
+before,Dumfries & Galloway Royal Infirmary,Raigmore Hospital,False,272.2,0.1284,87.2,0.23622403704240502,0.7331961865893509,False
+before,Dumfries & Galloway Royal Infirmary,University Hospital Hairmyres,False,86.8,-0.0634,90.3,0.5528606720570008,0.890002127626436,False
+before,Dumfries & Galloway Royal Infirmary,University Hospital Monklands,False,93.6,-0.0007,93.0,0.9944626404203122,0.997385441589601,False
+before,Dumfries & Galloway Royal Infirmary,University Hospital Wishaw,False,83.0,-0.1133,81.9,0.3121042937221276,0.7523913003887877,False
+before,Dumfries & Galloway Royal Infirmary,Royal Hospital for Children and Young People,False,102.3,-0.2214,91.2,0.03452924054265754,0.42534023987403424,False
+before,Dumfries & Galloway Royal Infirmary,Royal Infirmary of Edinburgh at Little France,False,102.8,-0.1521,92.4,0.14737091907733235,0.5810336692501317,False
+before,Dumfries & Galloway Royal Infirmary,St John's Hospital,False,94.1,-0.126,86.1,0.24811678953497732,0.7331961865893509,False
+before,Dumfries & Galloway Royal Infirmary,Gilbert Bain Hospital,False,587.2,0.0687,81.4,0.5425200643816197,0.8881578473344258,False
+before,Dumfries & Galloway Royal Infirmary,Ninewells Hospital,False,162.7,0.0171,87.7,0.8748374830662542,0.997385441589601,False
+before,Dumfries & Galloway Royal Infirmary,Perth Royal Infirmary,False,150.5,-0.1876,83.4,0.08873426072698753,0.5193351747961494,False
+before,Dumfries & Galloway Royal Infirmary,Western Isles Hospital,False,390.2,-0.0191,80.0,0.8669246400769839,0.997385441589601,False
+before,Galloway Community Hospital,Victoria Hospital,False,180.7,-0.029,73.1,0.8080051481759888,0.970328023956546,False
+before,Galloway Community Hospital,Forth Valley Royal Hospital,False,146.7,0.0205,85.6,0.8518418457745337,0.9966795083125668,False
+before,Galloway Community Hospital,Aberdeen Royal Infirmary,False,309.2,-0.01,75.5,0.9323371992725359,0.997385441589601,False
+before,Galloway Community Hospital,Dr Gray's Hospital,False,324.1,0.0435,82.1,0.6989517471411713,0.9307419458997357,False
+before,Galloway Community Hospital,Royal Aberdeen Children's Hospital,False,309.2,-0.1056,75.2,0.36774286960582325,0.7764660932054187,False
+before,Galloway Community Hospital,Glasgow Royal Infirmary,False,118.9,0.057,78.8,0.6193442700893481,0.924462403148071,False
+before,Galloway Community Hospital,Inverclyde Royal Hospital,False,117.6,0.0384,71.9,0.7498794520706499,0.9631381291991232,False
+before,Galloway Community Hospital,Queen Elizabeth University Hospital,False,116.2,-0.0022,81.1,0.9844506093389994,0.997385441589601,False
+before,Galloway Community Hospital,Royal Alexandra Hospital,False,111.2,-0.1004,83.4,0.36610423730561387,0.7764660932054187,False
+before,Galloway Community Hospital,Royal Hospital for Children,False,116.2,-0.1935,87.6,0.07146284496163105,0.48211049904037934,False
+before,Galloway Community Hospital,Belford Hospital,False,214.5,0.1297,76.2,0.26433969352620446,0.7388568198595518,False
+before,Galloway Community Hospital,Caithness General Hospital,False,411.9,0.1647,72.3,0.1664762860320219,0.6200859828348706,False
+before,Galloway Community Hospital,Lorn & Islands Hospital,False,170.1,-0.0672,73.4,0.5719999006940515,0.890002127626436,False
+before,Galloway Community Hospital,Raigmore Hospital,False,291.9,0.0187,77.0,0.8723354737252476,0.997385441589601,False
+before,Galloway Community Hospital,University Hospital Hairmyres,False,108.8,-0.148,81.8,0.18552634103411803,0.6607341619285256,False
+before,Galloway Community Hospital,University Hospital Monklands,False,126.0,-0.211,86.2,0.05069701586147359,0.45080401146472143,False
+before,Galloway Community Hospital,University Hospital Wishaw,False,119.4,-0.1028,68.9,0.4022702454388041,0.7933046383622393,False
+before,Galloway Community Hospital,Royal Hospital for Children and Young People,False,165.0,-0.1649,83.3,0.1359015285476006,0.580800216740272,False
+before,Galloway Community Hospital,Royal Infirmary of Edinburgh at Little France,False,165.7,-0.1603,85.2,0.14278463356603116,0.5810336692501317,False
+before,Galloway Community Hospital,St John's Hospital,False,145.9,-0.1941,75.2,0.09465715008599768,0.5193351747961494,False
+before,Galloway Community Hospital,Gilbert Bain Hospital,False,629.0,-0.0366,68.2,0.7674666616942076,0.9653641084642889,False
+before,Galloway Community Hospital,Ninewells Hospital,False,216.1,-0.1688,77.8,0.1406231957310287,0.5810336692501317,False
+before,Galloway Community Hospital,Perth Royal Infirmary,False,193.8,-0.2613,71.1,0.027299750960487396,0.4138221167765844,False
+before,Galloway Community Hospital,Western Isles Hospital,False,379.4,-0.1505,66.0,0.22862329096271763,0.7331961865893509,False
+before,Victoria Hospital,Forth Valley Royal Hospital,False,44.5,-0.0098,85.8,0.9292122683478485,0.997385441589601,False
+before,Victoria Hospital,Aberdeen Royal Infirmary,False,130.6,0.0047,75.8,0.9682159563859281,0.997385441589601,False
+before,Victoria Hospital,Dr Gray's Hospital,False,170.0,-0.1176,82.2,0.2927180658378426,0.7413457313343703,False
+before,Victoria Hospital,Royal Aberdeen Children's Hospital,False,130.6,-0.0381,75.4,0.7454886879686087,0.9631381291991232,False
+before,Victoria Hospital,Glasgow Royal Infirmary,False,73.2,-0.0,79.0,0.9996522259223718,0.9996522259223717,False
+before,Victoria Hospital,Inverclyde Royal Hospital,False,104.7,-0.1856,72.1,0.11850279620594863,0.5540376922091694,False
+before,Victoria Hospital,Queen Elizabeth University Hospital,False,79.6,-0.0429,81.3,0.703787629042411,0.9307419458997357,False
+before,Victoria Hospital,Royal Alexandra Hospital,False,86.2,-0.2848,83.6,0.00854734564491315,0.35450529249389906,False
+before,Victoria Hospital,Royal Hospital for Children,False,79.6,-0.1256,87.8,0.2450086883541336,0.7331961865893509,False
+before,Victoria Hospital,Belford Hospital,False,142.8,-0.1249,76.4,0.2819771213463501,0.7413457313343703,False
+before,Victoria Hospital,Caithness General Hospital,False,257.6,-0.1706,72.6,0.15062307179177167,0.5810336692501317,False
+before,Victoria Hospital,Lorn & Islands Hospital,False,146.7,0.0998,73.7,0.3997754564614488,0.7933046383622393,False
+before,Victoria Hospital,Raigmore Hospital,False,163.0,-0.0364,77.2,0.7540676753223678,0.9631381291991232,False
+before,Victoria Hospital,University Hospital Hairmyres,False,77.9,-0.0435,82.0,0.698988666464581,0.9307419458997357,False
+before,Victoria Hospital,University Hospital Monklands,False,60.1,0.1031,86.4,0.34472778575694346,0.7760586694915205,False
+before,Victoria Hospital,University Hospital Wishaw,False,62.9,-0.0021,69.1,0.9862125439701925,0.997385441589601,False
+before,Victoria Hospital,Royal Hospital for Children and Young People,False,23.0,0.0643,83.5,0.5633521289060996,0.890002127626436,False
+before,Victoria Hospital,Royal Infirmary of Edinburgh at Little France,False,22.9,0.0568,85.3,0.6059789536915463,0.9146289935513684,False
+before,Victoria Hospital,St John's Hospital,False,34.8,-0.0567,75.5,0.6288031699682581,0.9255139074932431,False
+before,Victoria Hospital,Gilbert Bain Hospital,False,463.2,0.0789,68.4,0.5221899090944169,0.8751617862725265,False
+before,Victoria Hospital,Ninewells Hospital,False,38.7,0.0198,78.0,0.8636332025289416,0.997385441589601,False
+before,Victoria Hospital,Perth Royal Infirmary,False,35.4,-0.0696,71.4,0.5644979285096974,0.890002127626436,False
+before,Victoria Hospital,Western Isles Hospital,False,303.2,0.1981,66.3,0.11028767999916061,0.5387028313299416,False
+before,Forth Valley Royal Hospital,Aberdeen Royal Infirmary,False,163.5,-0.3984,87.3,0.0001080647194042441,0.021937138039061554,False
+before,Forth Valley Royal Hospital,Dr Gray's Hospital,False,182.8,0.0489,91.2,0.6458604228377156,0.9255139074932431,False
+before,Forth Valley Royal Hospital,Royal Aberdeen Children's Hospital,False,163.5,-0.0729,87.1,0.5032676077227751,0.8751617862725265,False
+before,Forth Valley Royal Hospital,Glasgow Royal Infirmary,False,30.4,-0.1145,89.3,0.28538466775325616,0.7413457313343703,False
+before,Forth Valley Royal Hospital,Inverclyde Royal Hospital,False,60.3,0.0753,85.0,0.49466004286734644,0.8694024995850331,False
+before,Forth Valley Royal Hospital,Queen Elizabeth University Hospital,False,36.0,-0.0706,90.6,0.5080198692870334,0.8751617862725265,False
+before,Forth Valley Royal Hospital,Royal Alexandra Hospital,False,42.6,-0.1409,92.0,0.18083239625748854,0.6497163971729234,False
+before,Forth Valley Royal Hospital,Royal Hospital for Children,False,36.0,0.0861,94.5,0.40935600603274025,0.7933046383622393,False
+before,Forth Valley Royal Hospital,Belford Hospital,False,116.9,-0.0618,87.7,0.5691835284895295,0.890002127626436,False
+before,Forth Valley Royal Hospital,Caithness General Hospital,False,271.8,-0.2118,85.3,0.051076316569894545,0.45080401146472143,False
+before,Forth Valley Royal Hospital,Lorn & Islands Hospital,False,108.5,-0.0007,86.0,0.9945787420172909,0.997385441589601,False
+before,Forth Valley Royal Hospital,Raigmore Hospital,False,161.9,-0.0996,88.2,0.3566372597074163,0.7764660932054187,False
+before,Forth Valley Royal Hospital,University Hospital Hairmyres,False,38.1,-0.0696,91.1,0.5128639848068219,0.8751617862725265,False
+before,Forth Valley Royal Hospital,University Hospital Monklands,False,20.7,0.1213,93.6,0.24562708972688976,0.7331961865893509,False
+before,Forth Valley Royal Hospital,University Hospital Wishaw,False,29.3,-0.2204,83.2,0.044879220465829345,0.45080401146472143,False
+before,Forth Valley Royal Hospital,Royal Hospital for Children and Young People,False,46.3,0.022,91.9,0.8353669650735948,0.9830695299126941,False
+before,Forth Valley Royal Hospital,Royal Infirmary of Edinburgh at Little France,False,47.1,0.0154,93.0,0.8839103305537255,0.997385441589601,False
+before,Forth Valley Royal Hospital,St John's Hospital,False,25.9,0.2059,87.1,0.055459886505496846,0.45952477390268814,False
+before,Forth Valley Royal Hospital,Gilbert Bain Hospital,False,485.1,-0.2773,82.7,0.01100917940210901,0.35450529249389906,False
+before,Forth Valley Royal Hospital,Ninewells Hospital,False,71.6,0.1711,88.6,0.10982069567337378,0.5387028313299416,False
+before,Forth Valley Royal Hospital,Perth Royal Infirmary,False,47.2,0.1971,84.6,0.07123339286056408,0.48211049904037934,False
+before,Forth Valley Royal Hospital,Western Isles Hospital,False,287.1,-0.0012,81.3,0.9915415242134581,0.997385441589601,False
+before,Aberdeen Royal Infirmary,Dr Gray's Hospital,True,90.6,-0.1204,84.0,0.27617331481435026,0.7413457313343703,False
+before,Aberdeen Royal Infirmary,Royal Aberdeen Children's Hospital,True,0.0,0.0078,77.7,0.9462426041900407,0.997385441589601,False
+before,Aberdeen Royal Infirmary,Glasgow Royal Infirmary,False,193.2,0.2386,81.1,0.03159725522185743,0.4138221167765844,False
+before,Aberdeen Royal Infirmary,Inverclyde Royal Hospital,False,212.4,-0.0106,74.6,0.9286897199295575,0.997385441589601,False
+before,Aberdeen Royal Infirmary,Queen Elizabeth University Hospital,False,197.8,-0.0722,83.2,0.5172825597749074,0.8751617862725265,False
+before,Aberdeen Royal Infirmary,Royal Alexandra Hospital,False,204.0,-0.0809,85.3,0.4619322632746634,0.8407073394505836,False
+before,Aberdeen Royal Infirmary,Royal Hospital for Children,False,197.8,-0.0997,89.1,0.3533608470491135,0.7764660932054187,False
+before,Aberdeen Royal Infirmary,Belford Hospital,False,184.3,0.0008,78.6,0.9943762896657562,0.997385441589601,False
+before,Aberdeen Royal Infirmary,Caithness General Hospital,False,154.0,0.2234,75.1,0.053683698749987976,0.45407461859364834,False
+before,Aberdeen Royal Infirmary,Lorn & Islands Hospital,False,220.6,-0.007,76.1,0.9524122487978893,0.997385441589601,False
+before,Aberdeen Royal Infirmary,Raigmore Hospital,False,129.0,0.1302,79.3,0.2525698486670948,0.7331961865893509,False
+before,Aberdeen Royal Infirmary,University Hospital Hairmyres,False,201.6,-0.1018,83.8,0.35840733889019283,0.7764660932054187,False
+before,Aberdeen Royal Infirmary,University Hospital Monklands,False,183.8,-0.1808,87.8,0.09218932842129411,0.5193351747961494,False
+before,Aberdeen Royal Infirmary,University Hospital Wishaw,False,189.9,-0.1028,71.9,0.39201775096384034,0.7933046383622393,False
+before,Aberdeen Royal Infirmary,Royal Hospital for Children and Young People,False,150.7,-0.2618,85.2,0.0151104952029856,0.3811692301728231,False
+before,Aberdeen Royal Infirmary,Royal Infirmary of Edinburgh at Little France,False,150.2,-0.0424,86.9,0.6976905286330913,0.9307419458997357,False
+before,Aberdeen Royal Infirmary,St John's Hospital,False,164.6,0.067,77.8,0.5615151069619845,0.890002127626436,False
+before,Aberdeen Royal Infirmary,Gilbert Bain Hospital,False,338.3,0.0776,71.2,0.5209567234439898,0.8751617862725265,False
+before,Aberdeen Royal Infirmary,Ninewells Hospital,False,93.3,0.0146,80.1,0.8980672062052015,0.997385441589601,False
+before,Aberdeen Royal Infirmary,Perth Royal Infirmary,False,117.0,-0.1913,73.9,0.1027426669075121,0.5387028313299416,False
+before,Aberdeen Royal Infirmary,Western Isles Hospital,False,278.7,0.1395,69.2,0.2532208714656124,0.7331961865893509,False
+before,Dr Gray's Hospital,Royal Aberdeen Children's Hospital,True,90.6,-0.1127,83.8,0.30897895017531574,0.7523913003887877,False
+before,Dr Gray's Hospital,Glasgow Royal Infirmary,False,206.4,-0.2373,86.4,0.027170102211833125,0.4138221167765844,False
+before,Dr Gray's Hospital,Inverclyde Royal Hospital,False,210.2,0.0083,81.4,0.9411427235107415,0.997385441589601,False
+before,Dr Gray's Hospital,Queen Elizabeth University Hospital,False,208.2,-0.1094,88.0,0.3111851689562368,0.7523913003887877,False
+before,Dr Gray's Hospital,Royal Alexandra Hospital,False,212.9,0.0525,89.7,0.6245555372252545,0.9255139074932431,False
+before,Dr Gray's Hospital,Royal Hospital for Children,False,208.2,0.1224,92.6,0.24423316600038814,0.7331961865893509,False
+before,Dr Gray's Hospital,Belford Hospital,False,141.4,-0.0941,84.5,0.3943592342422181,0.7933046383622393,False
+before,Dr Gray's Hospital,Caithness General Hospital,False,89.1,-0.0274,81.7,0.8077343857920282,0.970328023956546,False
+before,Dr Gray's Hospital,Lorn & Islands Hospital,False,190.4,0.0475,82.5,0.6719376797494868,0.9255139074932431,False
+before,Dr Gray's Hospital,Raigmore Hospital,False,55.1,0.0059,85.1,0.9573236136096601,0.997385441589601,False
+before,Dr Gray's Hospital,University Hospital Hairmyres,False,217.4,-0.0902,88.5,0.4028527730676469,0.7933046383622393,False
+before,Dr Gray's Hospital,University Hospital Monklands,False,202.7,0.003,91.6,0.9771195134070291,0.997385441589601,False
+before,Dr Gray's Hospital,University Hospital Wishaw,False,212.0,0.0299,79.1,0.7939515219962742,0.970328023956546,False
+before,Dr Gray's Hospital,Royal Hospital for Children and Young People,False,193.0,0.0711,89.6,0.507624293012082,0.8751617862725265,False
+before,Dr Gray's Hospital,Royal Infirmary of Edinburgh at Little France,False,192.9,0.082,90.9,0.44101738642147453,0.8175938761968888,False
+before,Dr Gray's Hospital,St John's Hospital,False,196.2,-0.0077,83.8,0.9450461091388644,0.997385441589601,False
+before,Dr Gray's Hospital,Gilbert Bain Hospital,False,305.3,-0.0017,78.6,0.9884762790146838,0.997385441589601,False
+before,Dr Gray's Hospital,Ninewells Hospital,False,134.0,0.1068,85.6,0.32994052719392286,0.762849260760381,False
+before,Dr Gray's Hospital,Perth Royal Infirmary,False,139.9,0.0133,80.8,0.9063842040511776,0.997385441589601,False
+before,Dr Gray's Hospital,Western Isles Hospital,False,190.6,-0.0295,77.0,0.7996054292524267,0.970328023956546,False
+before,Royal Aberdeen Children's Hospital,Glasgow Royal Infirmary,False,193.2,-0.0023,80.7,0.9836971759597128,0.997385441589601,False
+before,Royal Aberdeen Children's Hospital,Inverclyde Royal Hospital,False,212.4,-0.2247,74.2,0.053626098550345114,0.45407461859364834,False
+before,Royal Aberdeen Children's Hospital,Queen Elizabeth University Hospital,False,197.8,0.0106,82.9,0.9247507276310207,0.997385441589601,False
+before,Royal Aberdeen Children's Hospital,Royal Alexandra Hospital,False,204.0,0.1292,85.0,0.23948219277926888,0.7331961865893509,False
+before,Royal Aberdeen Children's Hospital,Royal Hospital for Children,False,197.8,0.0159,88.9,0.8829003900253206,0.997385441589601,False
+before,Royal Aberdeen Children's Hospital,Belford Hospital,False,184.3,0.1062,78.3,0.355151622350723,0.7764660932054187,False
+before,Royal Aberdeen Children's Hospital,Caithness General Hospital,False,154.0,-0.2134,74.7,0.06655995685753523,0.48211049904037934,False
+before,Royal Aberdeen Children's Hospital,Lorn & Islands Hospital,False,220.6,0.0969,75.7,0.40693994064070416,0.7933046383622393,False
+before,Royal Aberdeen Children's Hospital,Raigmore Hospital,False,129.0,0.0638,79.0,0.5775535200061754,0.890002127626436,False
+before,Royal Aberdeen Children's Hospital,University Hospital Hairmyres,False,201.6,-0.0106,83.5,0.9241521547548401,0.997385441589601,False
+before,Royal Aberdeen Children's Hospital,University Hospital Monklands,False,183.8,0.0933,87.6,0.38930189918989777,0.7933046383622393,False
+before,Royal Aberdeen Children's Hospital,University Hospital Wishaw,False,189.9,0.1836,71.4,0.12449197800755249,0.5554257480336957,False
+before,Royal Aberdeen Children's Hospital,Royal Hospital for Children and Young People,False,150.7,-0.0269,84.9,0.807842442445499,0.970328023956546,False
+before,Royal Aberdeen Children's Hospital,Royal Infirmary of Edinburgh at Little France,False,150.2,-0.0437,86.6,0.6889639305248553,0.9293001853591072,False
+before,Royal Aberdeen Children's Hospital,St John's Hospital,False,164.6,-0.0009,77.4,0.9935285873510585,0.997385441589601,False
+before,Royal Aberdeen Children's Hospital,Gilbert Bain Hospital,False,338.3,-0.0468,70.8,0.700075814599112,0.9307419458997357,False
+before,Royal Aberdeen Children's Hospital,Ninewells Hospital,False,93.3,-0.0872,79.8,0.4435146561597423,0.8184861381857063,False
+before,Royal Aberdeen Children's Hospital,Perth Royal Infirmary,False,117.0,0.3082,73.5,0.007469325517560577,0.35450529249389906,False
+before,Royal Aberdeen Children's Hospital,Western Isles Hospital,False,278.7,-0.1304,68.8,0.2876353911708333,0.7413457313343703,False
+before,Glasgow Royal Infirmary,Inverclyde Royal Hospital,True,36.8,0.1222,78.0,0.28750149701117533,0.7413457313343703,False
+before,Glasgow Royal Infirmary,Queen Elizabeth University Hospital,True,7.0,0.1214,85.6,0.26751712443190667,0.7388568198595518,False
+before,Glasgow Royal Infirmary,Royal Alexandra Hospital,True,13.1,0.0507,87.5,0.6408894260029475,0.9255139074932431,False
+before,Glasgow Royal Infirmary,Royal Hospital for Children,True,7.0,-0.232,90.9,0.02673284379196374,0.4138221167765844,False
+before,Glasgow Royal Infirmary,Belford Hospital,False,119.4,-0.0352,81.6,0.7548925073869487,0.9631381291991232,False
+before,Glasgow Royal Infirmary,Caithness General Hospital,False,295.0,-0.0822,78.4,0.47436498996961957,0.8521778138392281,False
+before,Glasgow Royal Infirmary,Lorn & Islands Hospital,False,97.5,-0.1162,79.3,0.3080129458079187,0.7523913003887877,False
+before,Glasgow Royal Infirmary,Raigmore Hospital,False,179.4,0.0132,82.2,0.906316019001283,0.997385441589601,False
+before,Glasgow Royal Infirmary,University Hospital Hairmyres,False,11.7,-0.0456,86.2,0.6771677443711118,0.9255139074932431,False
+before,Glasgow Royal Infirmary,University Hospital Monklands,False,14.6,-0.21,89.8,0.04705085849888992,0.45080401146472143,False
+before,Glasgow Royal Infirmary,University Hospital Wishaw,False,20.4,-0.0389,75.5,0.7401143145646507,0.963097473439898,False
+before,Glasgow Royal Infirmary,Royal Hospital for Children and Young People,False,68.8,-0.1686,87.4,0.11799345736240892,0.5540376922091694,False
+before,Glasgow Royal Infirmary,Royal Infirmary of Edinburgh at Little France,False,69.6,-0.1097,88.9,0.30716407337925455,0.7523913003887877,False
+before,Glasgow Royal Infirmary,St John's Hospital,False,44.5,-0.1609,80.8,0.15213380243923458,0.5810336692501317,False
+before,Glasgow Royal Infirmary,Gilbert Bain Hospital,False,510.6,-0.1934,74.9,0.09661556795463888,0.5230122745277785,False
+before,Glasgow Royal Infirmary,Ninewells Hospital,False,101.9,-0.0163,82.9,0.8842953404316923,0.997385441589601,False
+before,Glasgow Royal Infirmary,Perth Royal Infirmary,False,76.3,-0.2063,77.4,0.07100189578067431,0.48211049904037934,False
+before,Glasgow Royal Infirmary,Western Isles Hospital,False,292.5,-0.0384,73.1,0.7476970983608013,0.9631381291991232,False
+before,Inverclyde Royal Hospital,Queen Elizabeth University Hospital,True,30.1,-0.1101,80.4,0.3306932756005592,0.762849260760381,False
+before,Inverclyde Royal Hospital,Royal Alexandra Hospital,True,25.9,0.0459,82.8,0.6815255038561556,0.9255139074932431,False
+before,Inverclyde Royal Hospital,Royal Hospital for Children,True,30.1,-0.0365,87.1,0.7377387012663601,0.9630929669265023,False
+before,Inverclyde Royal Hospital,Belford Hospital,False,99.4,-0.0321,75.3,0.7848847496752739,0.970328023956546,False
+before,Inverclyde Royal Hospital,Caithness General Hospital,False,296.5,0.2481,71.3,0.036182623920061226,0.4320630973983781,False
+before,Inverclyde Royal Hospital,Lorn & Islands Hospital,False,65.6,-0.2892,72.5,0.01309748617588297,0.35450529249389906,False
+before,Inverclyde Royal Hospital,Raigmore Hospital,False,174.6,-0.1312,76.1,0.25922343546042886,0.7331961865893509,False
+before,Inverclyde Royal Hospital,University Hospital Hairmyres,False,42.0,0.013,81.1,0.9083755007186898,0.997385441589601,False
+before,Inverclyde Royal Hospital,University Hospital Monklands,False,51.0,0.0312,85.6,0.776493821500903,0.9671393617178554,False
+before,Inverclyde Royal Hospital,University Hospital Wishaw,False,56.9,-0.139,67.8,0.260049878987356,0.7331961865893509,False
+before,Inverclyde Royal Hospital,Royal Hospital for Children and Young People,False,104.2,-0.1094,82.6,0.3270080769752507,0.762849260760381,False
+before,Inverclyde Royal Hospital,Royal Infirmary of Edinburgh at Little France,False,105.0,-0.0327,84.6,0.7680113473742988,0.9653641084642889,False
+before,Inverclyde Royal Hospital,St John's Hospital,False,80.3,-0.0727,74.3,0.5385584628637425,0.8861664096975969,False
+before,Inverclyde Royal Hospital,Gilbert Bain Hospital,False,515.4,0.0079,67.1,0.949873930042237,0.997385441589601,False
+before,Inverclyde Royal Hospital,Ninewells Hospital,False,126.5,0.0304,76.9,0.7935206503192693,0.970328023956546,False
+before,Inverclyde Royal Hospital,Perth Royal Infirmary,False,97.5,-0.0994,70.1,0.4141974749665178,0.7933046383622393,False
+before,Inverclyde Royal Hospital,Western Isles Hospital,False,270.5,0.0825,64.9,0.5152353881935691,0.8751617862725265,False
+before,Queen Elizabeth University Hospital,Royal Alexandra Hospital,True,6.6,0.1886,89.0,0.07666450968344232,0.4863404833043372,False
+before,Queen Elizabeth University Hospital,Royal Hospital for Children,True,0.0,-0.0603,92.1,0.5684795654726584,0.890002127626436,False
+before,Queen Elizabeth University Hospital,Belford Hospital,False,116.3,0.0657,83.7,0.5548131332009512,0.890002127626436,False
+before,Queen Elizabeth University Hospital,Caithness General Hospital,False,296.5,-0.1681,80.7,0.13466923051737714,0.580800216740272,False
+before,Queen Elizabeth University Hospital,Lorn & Islands Hospital,False,92.0,0.0081,81.6,0.9429529598955186,0.997385441589601,False
+before,Queen Elizabeth University Hospital,Raigmore Hospital,False,179.6,0.1207,84.2,0.2744618441299286,0.7413457313343703,False
+before,Queen Elizabeth University Hospital,University Hospital Hairmyres,False,14.1,-0.2333,87.9,0.028568783530501844,0.4138221167765844,False
+before,Queen Elizabeth University Hospital,University Hospital Monklands,False,21.5,-0.2121,91.1,0.04327034057488334,0.4504553403436573,False
+before,Queen Elizabeth University Hospital,University Hospital Wishaw,False,26.8,0.0896,78.1,0.4363822816177975,0.8164571720591051,False
+before,Queen Elizabeth University Hospital,Royal Hospital for Children and Young People,False,75.7,-0.1056,88.9,0.325621984047806,0.762849260760381,False
+before,Queen Elizabeth University Hospital,Royal Infirmary of Edinburgh at Little France,False,76.5,-0.2062,90.3,0.05059156800828603,0.45080401146472143,False
+before,Queen Elizabeth University Hospital,St John's Hospital,False,51.4,-0.1504,82.9,0.17555694141070688,0.6363939126138124,False
+before,Queen Elizabeth University Hospital,Gilbert Bain Hospital,False,512.9,-0.1028,77.5,0.37293322210605084,0.7764660932054187,False
+before,Queen Elizabeth University Hospital,Ninewells Hospital,False,107.2,0.0538,84.8,0.625903931122118,0.9255139074932431,False
+before,Queen Elizabeth University Hospital,Perth Royal Infirmary,False,80.7,-0.1598,79.8,0.1577422463243606,0.5929940000712074,False
+before,Queen Elizabeth University Hospital,Western Isles Hospital,False,289.4,-0.2023,75.9,0.07994024878737402,0.491753651631422,False
+before,Royal Alexandra Hospital,Royal Hospital for Children,True,6.6,-0.1608,93.3,0.12307630135110653,0.5552108705394361,False
+before,Royal Alexandra Hospital,Belford Hospital,False,117.0,0.0142,85.7,0.8971172209808851,0.997385441589601,False
+before,Royal Alexandra Hospital,Caithness General Hospital,False,300.9,-0.0465,83.1,0.6769602921897933,0.9255139074932431,False
+before,Royal Alexandra Hospital,Lorn & Islands Hospital,False,89.9,0.0425,83.9,0.7022024807887803,0.9307419458997357,False
+before,Royal Alexandra Hospital,Raigmore Hospital,False,183.0,0.0011,86.2,0.9917542192010536,0.997385441589601,False
+before,Royal Alexandra Hospital,University Hospital Hairmyres,False,16.2,0.1526,89.5,0.15266524308080237,0.5810336692501317,False
+before,Royal Alexandra Hospital,University Hospital Monklands,False,27.5,-0.1304,92.4,0.2149385192946047,0.7211986680463596,False
+before,Royal Alexandra Hospital,University Hospital Wishaw,False,31.5,0.0094,80.7,0.9339379109515109,0.997385441589601,False
+before,Royal Alexandra Hospital,Royal Hospital for Children and Young People,False,81.8,-0.1143,90.5,0.28300350522622425,0.7413457313343703,False
+before,Royal Alexandra Hospital,Royal Infirmary of Edinburgh at Little France,False,82.6,-0.0651,91.7,0.539120943830804,0.8861664096975969,False
+before,Royal Alexandra Hospital,St John's Hospital,False,57.5,-0.1436,85.1,0.19018089092213086,0.6683414771652151,False
+before,Royal Alexandra Hospital,Gilbert Bain Hospital,False,517.8,-0.0669,80.2,0.5560035885733595,0.890002127626436,False
+before,Royal Alexandra Hospital,Ninewells Hospital,False,113.6,-0.1277,86.8,0.23996853812731844,0.7331961865893509,False
+before,Royal Alexandra Hospital,Perth Royal Infirmary,False,87.0,-0.0455,82.2,0.6854451626135712,0.9276357867370331,False
+before,Royal Alexandra Hospital,Western Isles Hospital,False,290.0,-0.1104,78.7,0.3346501231973027,0.7676155368254514,False
+before,Royal Hospital for Children,Belford Hospital,False,116.3,-0.0473,89.5,0.6595647307560634,0.9255139074932431,False
+before,Royal Hospital for Children,Caithness General Hospital,False,296.5,-0.0561,87.4,0.6059980277470889,0.9146289935513684,False
+before,Royal Hospital for Children,Lorn & Islands Hospital,False,92.0,-0.0333,88.0,0.7589782609289321,0.9631381291991232,False
+before,Royal Hospital for Children,Raigmore Hospital,False,179.6,0.1126,89.9,0.29174387779960737,0.7413457313343703,False
+before,Royal Hospital for Children,University Hospital Hairmyres,False,14.1,-0.2703,92.5,0.00873410072007725,0.35450529249389906,False
+before,Royal Hospital for Children,University Hospital Monklands,False,21.5,0.1819,94.8,0.07804517158610766,0.48748214867630324,False
+before,Royal Hospital for Children,University Hospital Wishaw,False,26.8,0.0613,85.4,0.5776881795432203,0.890002127626436,False
+before,Royal Hospital for Children,Royal Hospital for Children and Young People,False,75.7,0.4843,93.2,5.137814782799926e-07,0.000208595280181677,True
+before,Royal Hospital for Children,Royal Infirmary of Edinburgh at Little France,False,76.5,0.242,94.2,0.018373752021633685,0.39261806951490924,False
+before,Royal Hospital for Children,St John's Hospital,False,51.4,0.2241,89.0,0.03457198994050032,0.42534023987403424,False
+before,Royal Hospital for Children,Gilbert Bain Hospital,False,512.9,-0.1895,85.0,0.08234611248594902,0.4989928607357507,False
+before,Royal Hospital for Children,Ninewells Hospital,False,107.2,0.2169,90.3,0.03945136591110689,0.44340741801746275,False
+before,Royal Hospital for Children,Perth Royal Infirmary,False,80.7,0.1033,86.7,0.3427932550333484,0.7760586694915205,False
+before,Royal Hospital for Children,Western Isles Hospital,False,289.4,-0.1288,83.8,0.24450108110875554,0.7331961865893509,False
+before,Belford Hospital,Caithness General Hospital,True,216.6,0.1224,75.7,0.2939819279429399,0.7413457313343703,False
+before,Belford Hospital,Lorn & Islands Hospital,True,52.0,-0.0649,76.7,0.5770429635671228,0.890002127626436,False
+before,Belford Hospital,Raigmore Hospital,True,91.5,0.0715,79.9,0.5297447088488441,0.8778626603780844,False
+before,Belford Hospital,University Hospital Hairmyres,False,130.3,0.0023,84.3,0.9835543046640287,0.997385441589601,False
+before,Belford Hospital,University Hospital Monklands,False,126.3,-0.1457,88.2,0.17552894366241387,0.6363939126138124,False
+before,Belford Hospital,University Hospital Wishaw,False,136.6,0.0148,72.6,0.901504612596786,0.997385441589601,False
+before,Belford Hospital,Royal Hospital for Children and Young People,False,157.6,-0.0235,85.6,0.8305954292544404,0.9830695299126941,False
+before,Belford Hospital,Royal Infirmary of Edinburgh at Little France,False,158.1,-0.1801,87.3,0.09452709539854916,0.5193351747961494,False
+before,Belford Hospital,St John's Hospital,False,142.3,-0.2016,78.4,0.07598938973077135,0.4863404833043372,False
+before,Belford Hospital,Gilbert Bain Hospital,False,436.3,-0.1246,71.9,0.29825242611587754,0.7474721296484338,False
+before,Belford Hospital,Ninewells Hospital,False,135.8,-0.2069,80.6,0.06435661473530314,0.48211049904037934,False
+before,Belford Hospital,Perth Royal Infirmary,False,111.6,-0.0065,74.6,0.9564379399125298,0.997385441589601,False
+before,Belford Hospital,Western Isles Hospital,False,173.1,-0.1334,70.0,0.2719668583555462,0.7413457313343703,False
+before,Caithness General Hospital,Lorn & Islands Hospital,True,268.3,-0.1249,72.9,0.2935797943100145,0.7413457313343703,False
+before,Caithness General Hospital,Raigmore Hospital,True,125.5,0.0379,76.5,0.7448936629416404,0.9631381291991232,False
+before,Caithness General Hospital,University Hospital Hairmyres,False,306.1,0.062,81.4,0.5821291625738941,0.890002127626436,False
+before,Caithness General Hospital,University Hospital Monklands,False,291.7,-0.0513,85.9,0.6398882443896079,0.9255139074932431,False
+before,Caithness General Hospital,University Hospital Wishaw,False,301.1,-0.1963,68.3,0.10796243618273801,0.5387028313299416,False
+before,Caithness General Hospital,Royal Hospital for Children and Young People,False,280.6,0.0535,82.9,0.6321855138505197,0.9255139074932431,False
+before,Caithness General Hospital,Royal Infirmary of Edinburgh at Little France,False,280.4,-0.0239,84.8,0.8284864872578808,0.9830695299126941,False
+before,Caithness General Hospital,St John's Hospital,False,285.0,-0.1484,74.8,0.20526968283986458,0.7003318591007144,False
+before,Caithness General Hospital,Gilbert Bain Hospital,False,220.2,-0.0512,67.6,0.6807577984792952,0.9255139074932431,False
+before,Caithness General Hospital,Ninewells Hospital,False,220.4,-0.0792,77.3,0.49392917030297134,0.8694024995850331,False
+before,Caithness General Hospital,Perth Royal Infirmary,False,228.6,-0.138,70.6,0.25351204960213597,0.7331961865893509,False
+before,Caithness General Hospital,Western Isles Hospital,False,193.2,0.145,65.4,0.24877519942193876,0.7331961865893509,False
+before,Lorn & Islands Hospital,Raigmore Hospital,True,142.9,-0.2799,77.5,0.013082312598241394,0.35450529249389906,False
+before,Lorn & Islands Hospital,University Hospital Hairmyres,False,105.7,0.0401,82.3,0.7206052762842678,0.94681469958386,False
+before,Lorn & Islands Hospital,University Hospital Monklands,False,109.1,-0.1249,86.6,0.25093336356074736,0.7331961865893509,False
+before,Lorn & Islands Hospital,University Hospital Wishaw,False,117.7,-0.0208,69.5,0.8653136497248572,0.997385441589601,False
+before,Lorn & Islands Hospital,Royal Hospital for Children and Young People,False,154.6,0.0287,83.7,0.7964194761922807,0.970328023956546,False
+before,Lorn & Islands Hospital,Royal Infirmary of Edinburgh at Little France,False,155.3,0.1615,85.5,0.13882690751495688,0.5810336692501317,False
+before,Lorn & Islands Hospital,St John's Hospital,False,133.7,0.084,75.8,0.4725913888358989,0.8521778138392281,False
+before,Lorn & Islands Hospital,Gilbert Bain Hospital,False,488.2,-0.024,68.8,0.8455015849972933,0.992120356962142,False
+before,Lorn & Islands Hospital,Ninewells Hospital,False,153.3,-0.2033,78.3,0.07362278556774265,0.48211049904037934,False
+before,Lorn & Islands Hospital,Perth Royal Infirmary,False,124.3,0.1535,71.7,0.1995557439113498,0.692475487418872,False
+before,Lorn & Islands Hospital,Western Isles Hospital,False,209.6,0.0545,66.7,0.6634698109325408,0.9255139074932431,False
+before,Raigmore Hospital,University Hospital Hairmyres,False,191.1,-0.1764,84.8,0.10684643821866696,0.5387028313299416,False
+before,Raigmore Hospital,University Hospital Monklands,False,179.5,-0.0546,88.7,0.6131153210495615,0.9219437790597109,False
+before,Raigmore Hospital,University Hospital Wishaw,False,189.8,-0.09,73.4,0.44902660210035844,0.8211927948321871,False
+before,Raigmore Hospital,Royal Hospital for Children and Young People,False,184.9,0.0494,86.1,0.652376637259976,0.9255139074932431,False
+before,Raigmore Hospital,Royal Infirmary of Edinburgh at Little France,False,185.0,-0.1006,87.7,0.3526791536486823,0.7764660932054187,False
+before,Raigmore Hospital,St John's Hospital,False,181.1,0.064,79.1,0.5764606294325045,0.890002127626436,False
+before,Raigmore Hospital,Gilbert Bain Hospital,False,345.6,-0.0906,72.8,0.4480153926070326,0.8211927948321871,False
+before,Raigmore Hospital,Ninewells Hospital,False,134.5,0.0532,81.3,0.637228671155532,0.9255139074932431,False
+before,Raigmore Hospital,Perth Royal Infirmary,False,128.2,-0.0115,75.4,0.9221360815012233,0.997385441589601,False
+before,Raigmore Hospital,Western Isles Hospital,False,153.3,-0.1372,70.9,0.2553781245105468,0.7331961865893509,False
+before,University Hospital Hairmyres,University Hospital Monklands,True,18.2,0.1638,91.5,0.12008698747390864,0.5540376922091694,False
+before,University Hospital Hairmyres,University Hospital Wishaw,True,17.2,0.0793,78.9,0.48852225284626005,0.8661136884523213,False
+before,University Hospital Hairmyres,Royal Hospital for Children and Young People,False,70.0,-0.1801,89.4,0.09060168914610667,0.5193351747961494,False
+before,University Hospital Hairmyres,Royal Infirmary of Edinburgh at Little France,False,70.9,-0.2259,90.7,0.031317839345529765,0.4138221167765844,False
+before,University Hospital Hairmyres,St John's Hospital,False,45.9,-0.26,83.6,0.016899128431307427,0.3811692301728231,False
+before,University Hospital Hairmyres,Gilbert Bain Hospital,False,521.3,0.204,78.3,0.07253553261602008,0.48211049904037934,False
+before,University Hospital Hairmyres,Ninewells Hospital,False,109.3,-0.2121,85.4,0.05048066144764477,0.45080401146472143,False
+before,University Hospital Hairmyres,Perth Royal Infirmary,False,85.2,0.0728,80.5,0.520889849767961,0.8751617862725265,False
+before,University Hospital Hairmyres,Western Isles Hospital,False,303.4,0.0908,76.7,0.43440359424538816,0.8164571720591051,False
+before,University Hospital Monklands,University Hospital Wishaw,True,10.6,0.1109,83.8,0.31697875254935765,0.7562096101069967,False
+before,University Hospital Monklands,Royal Hospital for Children and Young People,False,54.3,0.1548,92.3,0.1401333598382468,0.5810336692501317,False
+before,University Hospital Monklands,Royal Infirmary of Edinburgh at Little France,False,55.1,-0.1613,93.4,0.12187511155773313,0.5552108705394361,False
+before,University Hospital Monklands,St John's Hospital,False,29.9,-0.0177,87.7,0.870478953640023,0.997385441589601,False
+before,University Hospital Monklands,Gilbert Bain Hospital,False,505.7,0.0999,83.4,0.36869551932234135,0.7764660932054187,False
+before,University Hospital Monklands,Ninewells Hospital,False,91.2,0.1165,89.1,0.2773128205254248,0.7413457313343703,False
+before,University Hospital Monklands,Perth Royal Infirmary,False,67.9,0.1299,85.2,0.2363241240589755,0.7331961865893509,False
+before,University Hospital Monklands,Western Isles Hospital,False,298.7,0.2826,82.1,0.009790744008728057,0.35450529249389906,False
+before,University Hospital Wishaw,Royal Hospital for Children and Young People,False,53.2,0.0978,80.5,0.3876497568753211,0.7933046383622393,False
+before,University Hospital Wishaw,Royal Infirmary of Edinburgh at Little France,False,54.0,-0.1052,82.6,0.3459768945270079,0.7760586694915205,False
+before,University Hospital Wishaw,St John's Hospital,False,29.5,-0.234,71.5,0.04845190040286839,0.45080401146472143,False
+before,University Hospital Wishaw,Gilbert Bain Hospital,False,514.2,0.0529,63.7,0.680096722329633,0.9255139074932431,False
+before,University Hospital Wishaw,Ninewells Hospital,False,96.8,-0.0532,74.4,0.6531161127745945,0.9255139074932431,False
+before,University Hospital Wishaw,Perth Royal Infirmary,False,75.4,-0.1136,66.9,0.3615047797976227,0.7764660932054187,False
+before,University Hospital Wishaw,Western Isles Hospital,False,309.2,-0.1056,61.4,0.4181452105166599,0.7933046383622393,False
+before,Royal Hospital for Children and Young People,Royal Infirmary of Edinburgh at Little France,True,0.8,0.3767,91.6,0.00019131152521610701,0.025890826412579813,True
+before,Royal Hospital for Children and Young People,St John's Hospital,True,24.4,0.0706,84.9,0.5221005823918119,0.8751617862725265,False
+before,Royal Hospital for Children and Young People,Gilbert Bain Hospital,False,485.3,-0.0918,80.0,0.4190163848847549,0.7933046383622393,False
+before,Royal Hospital for Children and Young People,Ninewells Hospital,False,61.0,0.1552,86.7,0.1523959694526973,0.5810336692501317,False
+before,Royal Hospital for Children and Young People,Perth Royal Infirmary,False,56.6,0.1242,82.1,0.2669310630783112,0.7388568198595518,False
+before,Royal Hospital for Children and Young People,Western Isles Hospital,False,322.3,0.0695,78.5,0.5455287444013048,0.8894966675780311,False
+before,Royal Infirmary of Edinburgh at Little France,St John's Hospital,True,25.2,0.2656,86.7,0.012813899873651006,0.35450529249389906,False
+before,Royal Infirmary of Edinburgh at Little France,Gilbert Bain Hospital,False,485.0,0.0905,82.2,0.41944320146221775,0.7933046383622393,False
+before,Royal Infirmary of Edinburgh at Little France,Ninewells Hospital,False,60.7,0.2469,88.3,0.019897199645328625,0.4039131528001711,False
+before,Royal Infirmary of Edinburgh at Little France,Perth Royal Infirmary,False,56.7,0.048,84.1,0.665115315260624,0.9255139074932431,False
+before,Royal Infirmary of Edinburgh at Little France,Western Isles Hospital,False,322.6,-0.0132,80.8,0.9069851681845669,0.997385441589601,False
+before,St John's Hospital,Gilbert Bain Hospital,False,494.4,0.0303,70.9,0.8025408376401746,0.970328023956546,False
+before,St John's Hospital,Ninewells Hospital,False,71.6,0.213,79.8,0.057908751904329876,0.4702190654631586,False
+before,St John's Hospital,Perth Royal Infirmary,False,56.3,0.1941,73.6,0.0986087865462863,0.5267785176025295,False
+before,St John's Hospital,Western Isles Hospital,False,311.3,-0.043,68.9,0.7270140397102665,0.952153871362478,False
+before,Gilbert Bain Hospital,Ninewells Hospital,False,424.6,-0.0956,73.7,0.41974611050501487,0.7933046383622393,False
+before,Gilbert Bain Hospital,Perth Royal Infirmary,False,439.3,-0.1413,66.2,0.25795392890346963,0.7331961865893509,False
+before,Gilbert Bain Hospital,Western Isles Hospital,False,367.2,0.1173,60.5,0.37159037221736674,0.7764660932054187,False
+before,Ninewells Hospital,Perth Royal Infirmary,True,29.8,0.2586,76.3,0.023529776486846257,0.4138221167765844,False
+before,Ninewells Hospital,Western Isles Hospital,False,282.1,0.0286,71.9,0.8122066308123658,0.970328023956546,False
+before,Perth Royal Infirmary,Western Isles Hospital,False,268.1,-0.0641,64.0,0.6161302592493414,0.9230586171779801,False
+since,University Hospital Ayr,University Hospital Crosshouse,True,21.4,0.2642,68.7,0.028224448268701324,0.47415659812250943,False
+since,University Hospital Ayr,Borders General Hospital,False,116.7,0.0349,64.6,0.7838461921550098,0.9820965459469236,False
+since,University Hospital Ayr,Dumfries & Galloway Royal Infirmary,False,72.9,-0.1431,69.4,0.24033922553427126,0.8779259765649734,False
+since,University Hospital Ayr,Galloway Community Hospital,False,64.9,-0.2219,62.5,0.08157182996379987,0.6021484175509592,False
+since,University Hospital Ayr,Victoria Hospital,False,119.4,-0.0191,68.5,0.8768668728994906,0.9820965459469236,False
+since,University Hospital Ayr,Forth Valley Royal Hospital,False,82.3,-0.0538,72.0,0.6544524013077461,0.977837875092261,False
+since,University Hospital Ayr,Aberdeen Royal Infirmary,False,245.6,-0.098,64.5,0.4406707445680032,0.9344137531175645,False
+since,University Hospital Ayr,Dr Gray's Hospital,False,259.7,-0.0622,64.9,0.623890603139351,0.9522540784758514,False
+since,University Hospital Ayr,Royal Aberdeen Children's Hospital,False,245.6,-0.1613,66.2,0.19592856201013029,0.7954699617611289,False
+since,University Hospital Ayr,Glasgow Royal Infirmary,False,54.0,-0.2038,66.7,0.09888006412999008,0.626907316142981,False
+since,University Hospital Ayr,Inverclyde Royal Hospital,False,59.3,0.076,61.0,0.5617725546058654,0.9522540784758514,False
+since,University Hospital Ayr,Queen Elizabeth University Hospital,False,51.5,0.1259,69.3,0.3026680286217501,0.9344137531175645,False
+since,University Hospital Ayr,Royal Alexandra Hospital,False,47.0,-0.0648,64.4,0.6108744733610483,0.9522540784758514,False
+since,University Hospital Ayr,Royal Hospital for Children,False,51.5,-0.2313,68.4,0.05678569619340044,0.5763748163630145,False
+since,University Hospital Ayr,Belford Hospital,False,158.7,0.0161,63.6,0.9004625252502616,0.9820965459469236,False
+since,University Hospital Ayr,Caithness General Hospital,False,347.9,0.1467,61.6,0.25797172314326927,0.8857349306621276,False
+since,University Hospital Ayr,Lorn & Islands Hospital,False,121.7,0.0367,65.5,0.7716221199449006,0.9820965459469236,False
+since,University Hospital Ayr,Raigmore Hospital,False,229.7,-0.0078,65.0,0.9511113983055939,0.9820965459469236,False
+since,University Hospital Ayr,University Hospital Hairmyres,False,44.2,0.1177,67.6,0.3416687761878301,0.9344137531175645,False
+since,University Hospital Ayr,University Hospital Monklands,False,61.8,0.0054,65.9,0.9655947038028511,0.9820965459469236,False
+since,University Hospital Ayr,University Hospital Wishaw,False,56.6,-0.0836,71.8,0.4872959797629004,0.9385258530439953,False
+since,University Hospital Ayr,Royal Hospital for Children and Young People,False,107.0,-0.2533,75.0,0.028015589029456316,0.47415659812250943,False
+since,University Hospital Ayr,Royal Infirmary of Edinburgh at Little France,False,107.8,0.0519,69.2,0.6722956998657365,0.9779735738642247,False
+since,University Hospital Ayr,St John's Hospital,False,85.1,0.0354,65.3,0.7796722864386099,0.9820965459469236,False
+since,University Hospital Ayr,Gilbert Bain Hospital,False,564.4,-0.1404,63.5,0.2718798340639231,0.8857349306621276,False
+since,University Hospital Ayr,Ninewells Hospital,False,152.9,-0.2558,65.4,0.038850645311499496,0.5060523049580875,False
+since,University Hospital Ayr,Perth Royal Infirmary,False,129.4,-0.1874,65.8,0.13273670812952476,0.6725228274474563,False
+since,University Hospital Ayr,Western Isles Hospital,False,329.5,0.0175,66.2,0.8893465661314363,0.9820965459469236,False
+since,University Hospital Crosshouse,Borders General Hospital,False,112.2,-0.1416,64.9,0.26179001401318425,0.8857349306621276,False
+since,University Hospital Crosshouse,Dumfries & Galloway Royal Infirmary,False,84.5,-0.0398,69.6,0.7453003109763567,0.9820965459469236,False
+since,University Hospital Crosshouse,Galloway Community Hospital,False,85.7,0.0272,63.0,0.8334103592250007,0.9820965459469236,False
+since,University Hospital Crosshouse,Victoria Hospital,False,103.8,-0.0759,68.8,0.537589060560635,0.9463525745261288,False
+since,University Hospital Crosshouse,Forth Valley Royal Hospital,False,63.6,0.065,72.1,0.5882034410440938,0.9522540784758514,False
+since,University Hospital Crosshouse,Aberdeen Royal Infirmary,False,227.0,-0.1731,64.9,0.16897094502624682,0.7598409473920734,False
+since,University Hospital Crosshouse,Dr Gray's Hospital,False,238.5,0.1153,65.3,0.3608772499154479,0.9344137531175645,False
+since,University Hospital Crosshouse,Royal Aberdeen Children's Hospital,False,227.0,-0.1308,66.5,0.294554421741884,0.927458789315609,False
+since,University Hospital Crosshouse,Glasgow Royal Infirmary,False,33.9,-0.0806,67.0,0.5178728353904767,0.9385258530439953,False
+since,University Hospital Crosshouse,Inverclyde Royal Hospital,False,40.2,0.0055,61.5,0.9662249644593468,0.9820965459469236,False
+since,University Hospital Crosshouse,Queen Elizabeth University Hospital,False,30.5,0.1604,69.5,0.18701975018872696,0.7905127704619445,False
+since,University Hospital Crosshouse,Royal Alexandra Hospital,False,25.7,-0.0952,64.8,0.4529717522298438,0.9344137531175645,False
+since,University Hospital Crosshouse,Royal Hospital for Children,False,30.5,-0.1995,68.6,0.10143876093809422,0.626907316142981,False
+since,University Hospital Crosshouse,Belford Hospital,False,138.8,-0.009,64.0,0.9440838802829072,0.9820965459469236,False
+since,University Hospital Crosshouse,Caithness General Hospital,False,326.6,-0.0918,62.1,0.4791887621172852,0.9385258530439953,False
+since,University Hospital Crosshouse,Lorn & Islands Hospital,False,105.0,0.1605,65.8,0.19928470870766035,0.8010850666862386,False
+since,University Hospital Crosshouse,Raigmore Hospital,False,208.3,-0.0862,65.4,0.4947730837322115,0.9385258530439953,False
+since,University Hospital Crosshouse,University Hospital Hairmyres,False,26.0,-0.0708,67.9,0.5678230163766196,0.9522540784758514,False
+since,University Hospital Crosshouse,University Hospital Monklands,False,44.1,0.0249,66.2,0.8432762411950983,0.9820965459469236,False
+since,University Hospital Crosshouse,University Hospital Wishaw,False,41.5,-0.0031,71.9,0.9796040069230212,0.9820965459469236,False
+since,University Hospital Crosshouse,Royal Hospital for Children and Young People,False,94.5,-0.1595,75.0,0.17218070729081467,0.7598409473920734,False
+since,University Hospital Crosshouse,Royal Infirmary of Edinburgh at Little France,False,95.3,0.038,69.4,0.7568123618253814,0.9820965459469236,False
+since,University Hospital Crosshouse,St John's Hospital,False,71.0,-0.176,65.7,0.1591214951044535,0.7425669771541162,False
+since,University Hospital Crosshouse,Gilbert Bain Hospital,False,543.4,0.0421,63.9,0.7421631227389486,0.9820965459469236,False
+since,University Hospital Crosshouse,Ninewells Hospital,False,135.1,0.0092,65.7,0.9416116022351774,0.9820965459469236,False
+since,University Hospital Crosshouse,Perth Royal Infirmary,False,110.1,-0.2164,66.2,0.08053609745363881,0.6021484175509592,False
+since,University Hospital Crosshouse,Western Isles Hospital,False,310.6,-0.1961,66.5,0.11344828094728905,0.6580000294942765,False
+since,Borders General Hospital,Dumfries & Galloway Royal Infirmary,False,80.7,-0.1388,66.0,0.2676401481916365,0.8857349306621276,False
+since,Borders General Hospital,Galloway Community Hospital,False,161.7,-0.0738,55.5,0.5920016134194968,0.9522540784758514,False
+since,Borders General Hospital,Victoria Hospital,False,67.0,-0.1877,64.6,0.13581641165353966,0.6725228274474563,False
+since,Borders General Hospital,Forth Valley Royal Hospital,False,85.7,0.0116,70.1,0.9239826869163728,0.9820965459469236,False
+since,Borders General Hospital,Aberdeen Royal Infirmary,False,181.1,0.0901,58.5,0.5012204509140196,0.9385258530439953,False
+since,Borders General Hospital,Dr Gray's Hospital,False,234.6,-0.0078,59.1,0.953649766571042,0.9820965459469236,False
+since,Borders General Hospital,Royal Aberdeen Children's Hospital,False,181.1,-0.1504,61.0,0.24852711959286866,0.8779259765649734,False
+since,Borders General Hospital,Glasgow Royal Infirmary,False,98.0,-0.2128,61.9,0.09730676151881207,0.626907316142981,False
+since,Borders General Hospital,Inverclyde Royal Hospital,False,134.7,0.0279,53.3,0.8433096037244495,0.9820965459469236,False
+since,Borders General Hospital,Queen Elizabeth University Hospital,False,104.6,-0.0164,65.9,0.8967924033454485,0.9820965459469236,False
+since,Borders General Hospital,Royal Alexandra Hospital,False,109.3,0.0176,58.4,0.8956999522206883,0.9820965459469236,False
+since,Borders General Hospital,Royal Hospital for Children,False,104.6,-0.1155,64.4,0.3630697836518064,0.9344137531175645,False
+since,Borders General Hospital,Belford Hospital,False,201.5,0.1135,57.1,0.4018086181905742,0.9344137531175645,False
+since,Borders General Hospital,Caithness General Hospital,False,320.5,0.2484,54.1,0.06961240805202393,0.6021484175509592,False
+since,Borders General Hospital,Lorn & Islands Hospital,False,192.8,0.0258,60.0,0.8453448725317088,0.9820965459469236,False
+since,Borders General Hospital,Raigmore Hospital,False,230.0,0.0663,59.3,0.6186195849137744,0.9522540784758514,False
+since,Borders General Hospital,University Hospital Hairmyres,False,94.0,-0.2673,63.2,0.03346263538174503,0.4852082130353029,False
+since,Borders General Hospital,University Hospital Monklands,False,84.5,-0.1147,60.6,0.38220594154872584,0.9344137531175645,False
+since,Borders General Hospital,University Hospital Wishaw,False,77.9,-0.2143,69.7,0.07538231647113638,0.6021484175509592,False
+since,Borders General Hospital,Royal Hospital for Children and Young People,False,45.8,-0.2048,75.0,0.07798790489964288,0.6021484175509592,False
+since,Borders General Hospital,Royal Infirmary of Edinburgh at Little France,False,45.5,0.0966,65.7,0.4429046971687173,0.9344137531175645,False
+since,Borders General Hospital,St John's Hospital,False,59.8,-0.1218,59.7,0.3565954967668899,0.9344137531175645,False
+since,Borders General Hospital,Gilbert Bain Hospital,False,519.2,0.1605,56.9,0.23461317421407976,0.8779259765649734,False
+since,Borders General Hospital,Ninewells Hospital,False,100.6,-0.0739,59.8,0.5768018661608547,0.9522540784758514,False
+since,Borders General Hospital,Perth Royal Infirmary,False,102.0,0.0362,60.5,0.7835445240333163,0.9820965459469236,False
+since,Borders General Hospital,Western Isles Hospital,False,367.9,0.0798,61.0,0.542539600831138,0.9463525745261288,False
+since,Dumfries & Galloway Royal Infirmary,Galloway Community Hospital,True,89.0,0.1914,64.2,0.1294970749816532,0.6725228274474563,False
+since,Dumfries & Galloway Royal Infirmary,Victoria Hospital,False,124.0,-0.179,69.4,0.140261625623837,0.6779311905152122,False
+since,Dumfries & Galloway Royal Infirmary,Forth Valley Royal Hospital,False,110.3,-0.0304,72.4,0.7997393367892925,0.9820965459469236,False
+since,Dumfries & Galloway Royal Infirmary,Aberdeen Royal Infirmary,False,252.9,0.0955,65.9,0.4471474442268075,0.9344137531175645,False
+since,Dumfries & Galloway Royal Infirmary,Dr Gray's Hospital,False,290.3,0.1087,66.3,0.38529637666766103,0.9344137531175645,False
+since,Dumfries & Galloway Royal Infirmary,Royal Aberdeen Children's Hospital,False,252.9,-0.1614,67.4,0.19150253291630137,0.7933676363675343,False
+since,Dumfries & Galloway Royal Infirmary,Glasgow Royal Infirmary,False,97.8,0.01,67.9,0.9355343001200752,0.9820965459469236,False
+since,Dumfries & Galloway Royal Infirmary,Inverclyde Royal Hospital,False,123.3,-0.1452,62.9,0.25780701921268095,0.8857349306621276,False
+since,Dumfries & Galloway Royal Infirmary,Queen Elizabeth University Hospital,False,100.8,0.0688,70.1,0.5722123633942018,0.9522540784758514,False
+since,Dumfries & Galloway Royal Infirmary,Royal Alexandra Hospital,False,100.7,0.0039,65.9,0.9751260556949977,0.9820965459469236,False
+since,Dumfries & Galloway Royal Infirmary,Royal Hospital for Children,False,100.8,0.0058,69.3,0.9621346281412622,0.9820965459469236,False
+since,Dumfries & Galloway Royal Infirmary,Belford Hospital,False,217.1,-0.0259,65.1,0.8384924062285057,0.9820965459469236,False
+since,Dumfries & Galloway Royal Infirmary,Caithness General Hospital,False,379.1,-0.1052,63.4,0.4121310254958028,0.9344137531175645,False
+since,Dumfries & Galloway Royal Infirmary,Lorn & Islands Hospital,False,188.9,-0.0915,66.8,0.46382712658000264,0.9344137531175645,False
+since,Dumfries & Galloway Royal Infirmary,Raigmore Hospital,False,272.2,-0.1177,66.4,0.34661014658370354,0.9344137531175645,False
+since,Dumfries & Galloway Royal Infirmary,University Hospital Hairmyres,False,86.8,0.0225,68.7,0.8550692048278282,0.9820965459469236,False
+since,Dumfries & Galloway Royal Infirmary,University Hospital Monklands,False,93.6,0.0166,67.1,0.8944586478461385,0.9820965459469236,False
+since,Dumfries & Galloway Royal Infirmary,University Hospital Wishaw,False,83.0,0.1968,72.2,0.09714100047955997,0.626907316142981,False
+since,Dumfries & Galloway Royal Infirmary,Royal Hospital for Children and Young People,False,102.3,0.0544,75.0,0.6442702937196582,0.9687916268525231,False
+since,Dumfries & Galloway Royal Infirmary,Royal Infirmary of Edinburgh at Little France,False,102.8,0.1068,70.0,0.3801905283042269,0.9344137531175645,False
+since,Dumfries & Galloway Royal Infirmary,St John's Hospital,False,94.1,-0.252,66.6,0.039885895957287684,0.5060523049580875,False
+since,Dumfries & Galloway Royal Infirmary,Gilbert Bain Hospital,False,587.2,-0.0191,65.0,0.8804966119243159,0.9820965459469236,False
+since,Dumfries & Galloway Royal Infirmary,Ninewells Hospital,False,162.7,-0.147,66.7,0.23748977909300492,0.8779259765649734,False
+since,Dumfries & Galloway Royal Infirmary,Perth Royal Infirmary,False,150.5,-0.1627,67.1,0.188866351563568,0.7905127704619445,False
+since,Dumfries & Galloway Royal Infirmary,Western Isles Hospital,False,390.2,0.101,67.4,0.41616641585220265,0.9344137531175645,False
+since,Galloway Community Hospital,Victoria Hospital,False,180.7,-0.0711,62.6,0.5823867270311731,0.9522540784758514,False
+since,Galloway Community Hospital,Forth Valley Royal Hospital,False,146.7,-0.1111,69.1,0.3643105565713496,0.9344137531175645,False
+since,Galloway Community Hospital,Aberdeen Royal Infirmary,False,309.2,0.1775,55.4,0.19380312659078439,0.794788579756146,False
+since,Galloway Community Hospital,Dr Gray's Hospital,False,324.1,0.0235,56.1,0.8638134984485224,0.9820965459469236,False
+since,Galloway Community Hospital,Royal Aberdeen Children's Hospital,False,309.2,-0.1481,58.4,0.2669185385793911,0.8857349306621276,False
+since,Galloway Community Hospital,Glasgow Royal Infirmary,False,118.9,-0.002,59.4,0.9881311723137117,0.9881311723137117,False
+since,Galloway Community Hospital,Inverclyde Royal Hospital,False,117.6,0.0214,49.5,0.8838878050713846,0.9820965459469236,False
+since,Galloway Community Hospital,Queen Elizabeth University Hospital,False,116.2,-0.0432,64.1,0.7353795079464851,0.9820965459469236,False
+since,Galloway Community Hospital,Royal Alexandra Hospital,False,111.2,-0.1486,55.3,0.2788509244444646,0.894772865391296,False
+since,Galloway Community Hospital,Royal Hospital for Children,False,116.2,-0.0959,62.4,0.45871956824443155,0.9344137531175645,False
+since,Galloway Community Hospital,Belford Hospital,False,214.5,-0.2502,53.8,0.06846157770889873,0.6021484175509592,False
+since,Galloway Community Hospital,Caithness General Hospital,False,411.9,0.0738,50.5,0.6104655235098393,0.9522540784758514,False
+since,Galloway Community Hospital,Lorn & Islands Hospital,False,170.1,0.1863,57.2,0.1651673933720653,0.7534602439220056,False
+since,Galloway Community Hospital,Raigmore Hospital,False,291.9,-0.0275,56.4,0.840645041547412,0.9820965459469236,False
+since,Galloway Community Hospital,University Hospital Hairmyres,False,108.8,0.1291,61.0,0.3228084663415702,0.9344137531175645,False
+since,Galloway Community Hospital,University Hospital Monklands,False,126.0,-0.0256,57.9,0.8493149382895185,0.9820965459469236,False
+since,Galloway Community Hospital,University Hospital Wishaw,False,119.4,0.3074,68.7,0.010048682747993518,0.2885790555299085,False
+since,Galloway Community Hospital,Royal Hospital for Children and Young People,False,165.0,0.0459,75.0,0.6969084417607707,0.9820965459469236,False
+since,Galloway Community Hospital,Royal Infirmary of Edinburgh at Little France,False,165.7,0.0033,63.9,0.9796775889372021,0.9820965459469236,False
+since,Galloway Community Hospital,St John's Hospital,False,145.9,-0.0756,56.9,0.5782570744329709,0.9522540784758514,False
+since,Galloway Community Hospital,Gilbert Bain Hospital,False,629.0,-0.0395,53.6,0.7787788292949118,0.9820965459469236,False
+since,Galloway Community Hospital,Ninewells Hospital,False,216.1,-0.0305,56.9,0.8225067167715941,0.9820965459469236,False
+since,Galloway Community Hospital,Perth Royal Infirmary,False,193.8,-0.1554,57.8,0.2462077586330884,0.8779259765649734,False
+since,Galloway Community Hospital,Western Isles Hospital,False,379.4,-0.0695,58.3,0.604346655826203,0.9522540784758514,False
+since,Victoria Hospital,Forth Valley Royal Hospital,False,44.5,0.0458,72.0,0.7032226770568937,0.9820965459469236,False
+since,Victoria Hospital,Aberdeen Royal Infirmary,False,130.6,-0.0944,64.6,0.45756201230561294,0.9344137531175645,False
+since,Victoria Hospital,Dr Gray's Hospital,False,170.0,0.0687,65.0,0.5881345986176433,0.9522540784758514,False
+since,Victoria Hospital,Royal Aberdeen Children's Hospital,False,130.6,-0.0866,66.2,0.4902181581607866,0.9385258530439953,False
+since,Victoria Hospital,Glasgow Royal Infirmary,False,73.2,0.0938,66.8,0.4524152221278066,0.9344137531175645,False
+since,Victoria Hospital,Inverclyde Royal Hospital,False,104.7,-0.087,61.1,0.5062477043561767,0.9385258530439953,False
+since,Victoria Hospital,Queen Elizabeth University Hospital,False,79.6,-0.1253,69.3,0.3049382566633287,0.9344137531175645,False
+since,Victoria Hospital,Royal Alexandra Hospital,False,86.2,-0.0595,64.5,0.6406051332399061,0.9687916268525231,False
+since,Victoria Hospital,Royal Hospital for Children,False,79.6,0.052,68.4,0.673611373697349,0.9779735738642247,False
+since,Victoria Hospital,Belford Hospital,False,142.8,0.0775,63.6,0.545146699103674,0.9463525745261288,False
+since,Victoria Hospital,Caithness General Hospital,False,257.6,-0.1071,61.7,0.4102660736354331,0.9344137531175645,False
+since,Victoria Hospital,Lorn & Islands Hospital,False,146.7,-0.1358,65.6,0.279892004691366,0.894772865391296,False
+since,Victoria Hospital,Raigmore Hospital,False,163.0,0.3009,65.1,0.014420827631248504,0.34738438498908886,False
+since,Victoria Hospital,University Hospital Hairmyres,False,77.9,-0.1224,67.7,0.32249286540110844,0.9344137531175645,False
+since,Victoria Hospital,University Hospital Monklands,False,60.1,-0.1187,65.9,0.3440083555797859,0.9344137531175645,False
+since,Victoria Hospital,University Hospital Wishaw,False,62.9,-0.098,71.8,0.4149486279912309,0.9344137531175645,False
+since,Victoria Hospital,Royal Hospital for Children and Young People,False,23.0,0.0601,75.0,0.6098879241520572,0.9522540784758514,False
+since,Victoria Hospital,Royal Infirmary of Edinburgh at Little France,False,22.9,-0.0708,69.2,0.563957913470769,0.9522540784758514,False
+since,Victoria Hospital,St John's Hospital,False,34.8,-0.027,65.4,0.8311357093485232,0.9820965459469236,False
+since,Victoria Hospital,Gilbert Bain Hospital,False,463.2,0.1401,63.5,0.2727016412137092,0.8857349306621276,False
+since,Victoria Hospital,Ninewells Hospital,False,38.7,0.145,65.4,0.24867361405165503,0.8779259765649734,False
+since,Victoria Hospital,Perth Royal Infirmary,False,35.4,0.1431,65.9,0.25325998557452095,0.8857349306621276,False
+since,Victoria Hospital,Western Isles Hospital,False,303.2,-0.0907,66.2,0.46950838826596836,0.9344137531175645,False
+since,Forth Valley Royal Hospital,Aberdeen Royal Infirmary,False,163.5,-0.094,70.1,0.44026836764198196,0.9344137531175645,False
+since,Forth Valley Royal Hospital,Dr Gray's Hospital,False,182.8,0.0834,70.3,0.49298955880015327,0.9385258530439953,False
+since,Forth Valley Royal Hospital,Royal Aberdeen Children's Hospital,False,163.5,-0.0441,70.9,0.7161635444134156,0.9820965459469236,False
+since,Forth Valley Royal Hospital,Glasgow Royal Infirmary,False,30.4,0.0335,71.2,0.7820254249140768,0.9820965459469236,False
+since,Forth Valley Royal Hospital,Inverclyde Royal Hospital,False,60.3,-0.0152,68.4,0.9021336239195603,0.9820965459469236,False
+since,Forth Valley Royal Hospital,Queen Elizabeth University Hospital,False,36.0,0.0609,72.4,0.6116872781451985,0.9522540784758514,False
+since,Forth Valley Royal Hospital,Royal Alexandra Hospital,False,42.6,-0.0828,70.0,0.4966530890304822,0.9385258530439953,False
+since,Forth Valley Royal Hospital,Royal Hospital for Children,False,36.0,-0.0194,71.9,0.8722146565333023,0.9820965459469236,False
+since,Forth Valley Royal Hospital,Belford Hospital,False,116.9,-0.2388,69.6,0.046847956810555536,0.5283408462523763,False
+since,Forth Valley Royal Hospital,Caithness General Hospital,False,271.8,0.0608,68.6,0.6216240340764021,0.9522540784758514,False
+since,Forth Valley Royal Hospital,Lorn & Islands Hospital,False,108.5,-0.0656,70.6,0.5894509047744725,0.9522540784758514,False
+since,Forth Valley Royal Hospital,Raigmore Hospital,False,161.9,-0.119,70.3,0.3263813355062137,0.9344137531175645,False
+since,Forth Valley Royal Hospital,University Hospital Hairmyres,False,38.1,0.0037,71.6,0.975514640119362,0.9820965459469236,False
+since,Forth Valley Royal Hospital,University Hospital Monklands,False,20.7,-0.4152,70.7,0.000275757217207341,0.022391486037236088,False
+since,Forth Valley Royal Hospital,University Hospital Wishaw,False,29.3,-0.0069,73.5,0.9535148579732615,0.9820965459469236,False
+since,Forth Valley Royal Hospital,Royal Hospital for Children and Young People,False,46.3,-0.0857,75.0,0.4661721227222993,0.9344137531175645,False
+since,Forth Valley Royal Hospital,Royal Infirmary of Edinburgh at Little France,False,47.1,0.0433,72.3,0.7182653346630995,0.9820965459469236,False
+since,Forth Valley Royal Hospital,St John's Hospital,False,25.9,-0.0765,70.5,0.5289719057577235,0.9460907213111706,False
+since,Forth Valley Royal Hospital,Gilbert Bain Hospital,False,485.1,-0.08,69.6,0.5132002780498237,0.9385258530439953,False
+since,Forth Valley Royal Hospital,Ninewells Hospital,False,71.6,0.0183,70.5,0.8806355554213685,0.9820965459469236,False
+since,Forth Valley Royal Hospital,Perth Royal Infirmary,False,47.2,-0.0493,70.7,0.6849637425552482,0.9820965459469236,False
+since,Forth Valley Royal Hospital,Western Isles Hospital,False,287.1,0.0932,70.9,0.44149949172697056,0.9344137531175645,False
+since,Aberdeen Royal Infirmary,Dr Gray's Hospital,True,90.6,0.122,59.0,0.3589707890455028,0.9344137531175645,False
+since,Aberdeen Royal Infirmary,Royal Aberdeen Children's Hospital,True,0.0,0.0549,60.9,0.6758089867106325,0.9779735738642247,False
+since,Aberdeen Royal Infirmary,Glasgow Royal Infirmary,False,193.2,-0.2041,61.8,0.11239154380614548,0.6580000294942765,False
+since,Aberdeen Royal Infirmary,Inverclyde Royal Hospital,False,212.4,0.0696,53.2,0.6214896572755892,0.9522540784758514,False
+since,Aberdeen Royal Infirmary,Queen Elizabeth University Hospital,False,197.8,-0.2956,65.8,0.01573255141606347,0.3548564374956538,False
+since,Aberdeen Royal Infirmary,Royal Alexandra Hospital,False,204.0,0.0343,58.3,0.7983304262322536,0.9820965459469236,False
+since,Aberdeen Royal Infirmary,Royal Hospital for Children,False,197.8,-0.0376,64.3,0.768360191369972,0.9820965459469236,False
+since,Aberdeen Royal Infirmary,Belford Hospital,False,184.3,0.0361,57.0,0.7907992502994748,0.9820965459469236,False
+since,Aberdeen Royal Infirmary,Caithness General Hospital,False,154.0,0.2438,54.0,0.07555867795192633,0.6021484175509592,False
+since,Aberdeen Royal Infirmary,Lorn & Islands Hospital,False,220.6,0.1042,59.9,0.43018806075350197,0.9344137531175645,False
+since,Aberdeen Royal Infirmary,Raigmore Hospital,False,129.0,-0.048,59.2,0.7188313120217357,0.9820965459469236,False
+since,Aberdeen Royal Infirmary,University Hospital Hairmyres,False,201.6,-0.0271,63.2,0.8333773031780868,0.9820965459469236,False
+since,Aberdeen Royal Infirmary,University Hospital Monklands,False,183.8,-0.0262,60.5,0.8425817719383101,0.9820965459469236,False
+since,Aberdeen Royal Infirmary,University Hospital Wishaw,False,189.9,0.0134,69.7,0.9126555932757366,0.9820965459469236,False
+since,Aberdeen Royal Infirmary,Royal Hospital for Children and Young People,False,150.7,0.0032,75.0,0.9780279463279963,0.9820965459469236,False
+since,Aberdeen Royal Infirmary,Royal Infirmary of Edinburgh at Little France,False,150.2,-0.2708,65.6,0.027992484243896068,0.47415659812250943,False
+since,Aberdeen Royal Infirmary,St John's Hospital,False,164.6,-0.1252,59.6,0.3435858438028027,0.9344137531175645,False
+since,Aberdeen Royal Infirmary,Gilbert Bain Hospital,False,338.3,0.0699,56.8,0.6077659627086888,0.9522540784758514,False
+since,Aberdeen Royal Infirmary,Ninewells Hospital,False,93.3,-0.0529,59.7,0.6903122299471819,0.9820965459469236,False
+since,Aberdeen Royal Infirmary,Perth Royal Infirmary,False,117.0,-0.0329,60.4,0.8030517928745098,0.9820965459469236,False
+since,Aberdeen Royal Infirmary,Western Isles Hospital,False,278.7,0.0547,60.9,0.6768733356055349,0.9779735738642247,False
+since,Dr Gray's Hospital,Royal Aberdeen Children's Hospital,True,90.6,-0.2227,61.4,0.0833785202280559,0.6026865984838922,False
+since,Dr Gray's Hospital,Glasgow Royal Infirmary,False,206.4,0.097,62.3,0.45356730623673125,0.9344137531175645,False
+since,Dr Gray's Hospital,Inverclyde Royal Hospital,False,210.2,-0.05,54.0,0.7211251660285787,0.9820965459469236,False
+since,Dr Gray's Hospital,Queen Elizabeth University Hospital,False,208.2,0.0168,66.2,0.8936827051196823,0.9820965459469236,False
+since,Dr Gray's Hospital,Royal Alexandra Hospital,False,212.9,0.0195,58.9,0.8839986044989955,0.9820965459469236,False
+since,Dr Gray's Hospital,Royal Hospital for Children,False,208.2,-0.279,64.8,0.024285647418548235,0.47415659812250943,False
+since,Dr Gray's Hospital,Belford Hospital,False,141.4,-0.0047,57.6,0.9725125350196104,0.9820965459469236,False
+since,Dr Gray's Hospital,Caithness General Hospital,False,89.1,-0.0891,54.8,0.5201190072288151,0.9385258530439953,False
+since,Dr Gray's Hospital,Lorn & Islands Hospital,False,190.4,0.0315,60.5,0.8110616737357214,0.9820965459469236,False
+since,Dr Gray's Hospital,Raigmore Hospital,False,55.1,-0.1282,59.8,0.33135464147417426,0.9344137531175645,False
+since,Dr Gray's Hospital,University Hospital Hairmyres,False,217.4,-0.0946,63.6,0.4600893287571333,0.9344137531175645,False
+since,Dr Gray's Hospital,University Hospital Monklands,False,202.7,-0.041,61.0,0.7548774532136644,0.9820965459469236,False
+since,Dr Gray's Hospital,University Hospital Wishaw,False,212.0,-0.0321,69.9,0.7925952462867981,0.9820965459469236,False
+since,Dr Gray's Hospital,Royal Hospital for Children and Young People,False,193.0,-0.1396,75.0,0.2331433889403686,0.8779259765649734,False
+since,Dr Gray's Hospital,Royal Infirmary of Edinburgh at Little France,False,192.9,-0.1503,66.0,0.22939520542497627,0.8779259765649734,False
+since,Dr Gray's Hospital,St John's Hospital,False,196.2,-0.0681,60.2,0.6061997438247191,0.9522540784758514,False
+since,Dr Gray's Hospital,Gilbert Bain Hospital,False,305.3,0.0363,57.5,0.78872960756118,0.9820965459469236,False
+since,Dr Gray's Hospital,Ninewells Hospital,False,134.0,-0.0677,60.3,0.6077817255312634,0.9522540784758514,False
+since,Dr Gray's Hospital,Perth Royal Infirmary,False,139.9,-0.1757,60.9,0.17649633471493306,0.7632912857045328,False
+since,Dr Gray's Hospital,Western Isles Hospital,False,190.6,0.2159,61.4,0.09353404746591679,0.626907316142981,False
+since,Royal Aberdeen Children's Hospital,Glasgow Royal Infirmary,False,193.2,-0.0405,63.8,0.7518742718062167,0.9820965459469236,False
+since,Royal Aberdeen Children's Hospital,Inverclyde Royal Hospital,False,212.4,-0.0357,56.4,0.7943300235838221,0.9820965459469236,False
+since,Royal Aberdeen Children's Hospital,Queen Elizabeth University Hospital,False,197.8,-0.4076,67.3,0.0005228945844210756,0.030327885896422387,False
+since,Royal Aberdeen Children's Hospital,Royal Alexandra Hospital,False,204.0,-0.1293,60.8,0.3226564919844322,0.9344137531175645,False
+since,Royal Aberdeen Children's Hospital,Royal Hospital for Children,False,197.8,0.4149,66.0,0.0004556453909419956,0.030327885896422387,True
+since,Royal Aberdeen Children's Hospital,Belford Hospital,False,184.3,-0.088,59.7,0.5065262508726439,0.9385258530439953,False
+since,Royal Aberdeen Children's Hospital,Caithness General Hospital,False,154.0,-0.2063,57.1,0.12358261043844694,0.6689938645067928,False
+since,Royal Aberdeen Children's Hospital,Lorn & Islands Hospital,False,220.6,-0.0165,62.2,0.8992372489717378,0.9820965459469236,False
+since,Royal Aberdeen Children's Hospital,Raigmore Hospital,False,129.0,-0.2019,61.6,0.11707457528206437,0.6689938645067928,False
+since,Royal Aberdeen Children's Hospital,University Hospital Hairmyres,False,201.6,-0.0113,65.0,0.9292953420687196,0.9820965459469236,False
+since,Royal Aberdeen Children's Hospital,University Hospital Monklands,False,183.8,0.0113,62.7,0.9303832549636301,0.9820965459469236,False
+since,Royal Aberdeen Children's Hospital,University Hospital Wishaw,False,189.9,0.0717,70.6,0.5552117076930392,0.951122165921409,False
+since,Royal Aberdeen Children's Hospital,Royal Hospital for Children and Young People,False,150.7,0.4419,75.0,5.648611354727242e-05,0.011466681050096302,True
+since,Royal Aberdeen Children's Hospital,Royal Infirmary of Edinburgh at Little France,False,150.2,0.0139,67.1,0.9111101558483804,0.9820965459469236,False
+since,Royal Aberdeen Children's Hospital,St John's Hospital,False,164.6,0.2394,62.0,0.060795262944494645,0.5876875417967815,False
+since,Royal Aberdeen Children's Hospital,Gilbert Bain Hospital,False,338.3,-0.0383,59.5,0.7733870315087626,0.9820965459469236,False
+since,Royal Aberdeen Children's Hospital,Ninewells Hospital,False,93.3,0.3944,62.0,0.00135599739561207,0.06881686782731256,False
+since,Royal Aberdeen Children's Hospital,Perth Royal Infirmary,False,117.0,0.3062,62.6,0.014545651588213079,0.34738438498908886,False
+since,Royal Aberdeen Children's Hospital,Western Isles Hospital,False,278.7,-0.2703,63.1,0.03169863353661713,0.4766535265135761,False
+since,Glasgow Royal Infirmary,Inverclyde Royal Hospital,True,36.8,-0.012,57.5,0.9294815521088978,0.9820965459469236,False
+since,Glasgow Royal Infirmary,Queen Elizabeth University Hospital,True,7.0,0.1507,67.8,0.22172724204109723,0.8655890410450527,False
+since,Glasgow Royal Infirmary,Royal Alexandra Hospital,True,13.1,-0.0979,61.7,0.45164439836268117,0.9344137531175645,False
+since,Glasgow Royal Infirmary,Royal Hospital for Children,True,7.0,0.0527,66.6,0.6736899884252112,0.9779735738642247,False
+since,Glasgow Royal Infirmary,Belford Hospital,False,119.4,-0.3242,60.6,0.01066178776588332,0.2885790555299085,False
+since,Glasgow Royal Infirmary,Caithness General Hospital,False,295.0,-0.2044,58.2,0.12332955004640737,0.6689938645067928,False
+since,Glasgow Royal Infirmary,Lorn & Islands Hospital,False,97.5,-0.1485,63.0,0.2463299917931063,0.8779259765649734,False
+since,Glasgow Royal Infirmary,Raigmore Hospital,False,179.4,0.018,62.4,0.8894323674970405,0.9820965459469236,False
+since,Glasgow Royal Infirmary,University Hospital Hairmyres,False,11.7,-0.0112,65.7,0.9295554794519068,0.9820965459469236,False
+since,Glasgow Royal Infirmary,University Hospital Monklands,False,14.6,-0.1122,63.5,0.3807322089571524,0.9344137531175645,False
+since,Glasgow Royal Infirmary,University Hospital Wishaw,False,20.4,-0.087,70.9,0.47265826067221917,0.9360939211361999,False
+since,Glasgow Royal Infirmary,Royal Hospital for Children and Young People,False,68.8,0.0967,75.0,0.41039999965728047,0.9344137531175645,False
+since,Glasgow Royal Infirmary,Royal Infirmary of Edinburgh at Little France,False,69.6,-0.0296,67.6,0.8119573526350539,0.9820965459469236,False
+since,Glasgow Royal Infirmary,St John's Hospital,False,44.5,0.1425,62.8,0.26720712271810854,0.8857349306621276,False
+since,Glasgow Royal Infirmary,Gilbert Bain Hospital,False,510.6,-0.0688,60.5,0.6013806010466495,0.9522540784758514,False
+since,Glasgow Royal Infirmary,Ninewells Hospital,False,101.9,-0.0132,62.9,0.9186849984242789,0.9820965459469236,False
+since,Glasgow Royal Infirmary,Perth Royal Infirmary,False,76.3,-0.0099,63.4,0.9383841103945384,0.9820965459469236,False
+since,Glasgow Royal Infirmary,Western Isles Hospital,False,292.5,-0.0126,63.8,0.9218099464789578,0.9820965459469236,False
+since,Inverclyde Royal Hospital,Queen Elizabeth University Hospital,True,30.1,0.1089,62.7,0.39814634846285984,0.9344137531175645,False
+since,Inverclyde Royal Hospital,Royal Alexandra Hospital,True,25.9,-0.0251,53.1,0.859048145481479,0.9820965459469236,False
+since,Inverclyde Royal Hospital,Royal Hospital for Children,True,30.1,0.0075,60.8,0.9545612880939629,0.9820965459469236,False
+since,Inverclyde Royal Hospital,Belford Hospital,False,99.4,-0.1198,51.4,0.4023293082898184,0.9344137531175645,False
+since,Inverclyde Royal Hospital,Caithness General Hospital,False,296.5,-0.075,47.8,0.6148185081820081,0.9522540784758514,False
+since,Inverclyde Royal Hospital,Lorn & Islands Hospital,False,65.6,-0.1873,55.2,0.17102162396151854,0.7598409473920734,False
+since,Inverclyde Royal Hospital,Raigmore Hospital,False,174.6,-0.0906,54.2,0.515419036137697,0.9385258530439953,False
+since,Inverclyde Royal Hospital,University Hospital Hairmyres,False,42.0,-0.2145,59.3,0.10191104154048458,0.626907316142981,False
+since,Inverclyde Royal Hospital,University Hospital Monklands,False,51.0,0.1157,55.9,0.39803949998094357,0.9344137531175645,False
+since,Inverclyde Royal Hospital,University Hospital Wishaw,False,56.9,-0.1288,67.9,0.2967891128089362,0.927458789315609,False
+since,Inverclyde Royal Hospital,Royal Hospital for Children and Young People,False,104.2,-0.0889,75.0,0.4493718733074863,0.9344137531175645,False
+since,Inverclyde Royal Hospital,Royal Infirmary of Edinburgh at Little France,False,105.0,-0.13,62.5,0.3131829246612798,0.9344137531175645,False
+since,Inverclyde Royal Hospital,St John's Hospital,False,80.3,-0.0611,54.8,0.659659434436485,0.9779735738642247,False
+since,Inverclyde Royal Hospital,Gilbert Bain Hospital,False,515.4,-0.206,51.2,0.146779305507307,0.7010870357172546,False
+since,Inverclyde Royal Hospital,Ninewells Hospital,False,126.5,0.0377,54.9,0.7861749224977298,0.9820965459469236,False
+since,Inverclyde Royal Hospital,Perth Royal Infirmary,False,97.5,0.0993,55.8,0.469171732929439,0.9344137531175645,False
+since,Inverclyde Royal Hospital,Western Isles Hospital,False,270.5,-0.0849,56.4,0.5340804212321602,0.9463525745261288,False
+since,Queen Elizabeth University Hospital,Royal Alexandra Hospital,True,6.6,0.1204,65.8,0.33792700748786086,0.9344137531175645,False
+since,Queen Elizabeth University Hospital,Royal Hospital for Children,True,0.0,-0.152,69.2,0.21239422406851305,0.8372044172020999,False
+since,Queen Elizabeth University Hospital,Belford Hospital,False,116.3,-0.1909,65.0,0.12812745705547143,0.6725228274474563,False
+since,Queen Elizabeth University Hospital,Caithness General Hospital,False,296.5,-0.0188,63.2,0.8841395060489792,0.9820965459469236,False
+since,Queen Elizabeth University Hospital,Lorn & Islands Hospital,False,92.0,-0.3256,66.7,0.006993550237759064,0.2581255815027436,False
+since,Queen Elizabeth University Hospital,Raigmore Hospital,False,179.6,-0.0453,66.3,0.7184640766723379,0.9820965459469236,False
+since,Queen Elizabeth University Hospital,University Hospital Hairmyres,False,14.1,-0.0271,68.6,0.8263684828905471,0.9820965459469236,False
+since,Queen Elizabeth University Hospital,University Hospital Monklands,False,21.5,-0.0884,67.0,0.47815538854229195,0.9385258530439953,False
+since,Queen Elizabeth University Hospital,University Hospital Wishaw,False,26.8,-0.1073,72.2,0.370349046260759,0.9344137531175645,False
+since,Queen Elizabeth University Hospital,Royal Hospital for Children and Young People,False,75.7,-0.0343,75.0,0.7706908392172821,0.9820965459469236,False
+since,Queen Elizabeth University Hospital,Royal Infirmary of Edinburgh at Little France,False,76.5,0.2077,69.9,0.08461363574773856,0.6026865984838922,False
+since,Queen Elizabeth University Hospital,St John's Hospital,False,51.4,-0.2045,66.5,0.0983175716688476,0.626907316142981,False
+since,Queen Elizabeth University Hospital,Gilbert Bain Hospital,False,512.9,-0.1158,64.9,0.3602678778168263,0.9344137531175645,False
+since,Queen Elizabeth University Hospital,Ninewells Hospital,False,107.2,-0.1921,66.6,0.12100119620370745,0.6689938645067928,False
+since,Queen Elizabeth University Hospital,Perth Royal Infirmary,False,80.7,-0.437,67.0,0.0001783304742600885,0.022391486037236088,False
+since,Queen Elizabeth University Hospital,Western Isles Hospital,False,289.4,-0.0147,67.3,0.9062007038601315,0.9820965459469236,False
+since,Royal Alexandra Hospital,Royal Hospital for Children,True,6.6,-0.2711,64.3,0.02952258534225828,0.47415659812250943,False
+since,Royal Alexandra Hospital,Belford Hospital,False,117.0,0.233,56.9,0.0815429556593267,0.6021484175509592,False
+since,Royal Alexandra Hospital,Caithness General Hospital,False,300.9,0.0845,53.9,0.5454347350717097,0.9463525745261288,False
+since,Royal Alexandra Hospital,Lorn & Islands Hospital,False,89.9,-0.2089,59.8,0.10990787438851689,0.6562146617902627,False
+since,Royal Alexandra Hospital,Raigmore Hospital,False,183.0,0.0121,59.1,0.9279455670481462,0.9820965459469236,False
+since,Royal Alexandra Hospital,University Hospital Hairmyres,False,16.2,0.0863,63.1,0.5022991421833942,0.9385258530439953,False
+since,Royal Alexandra Hospital,University Hospital Monklands,False,27.5,0.0422,60.4,0.7492492477204099,0.9820965459469236,False
+since,Royal Alexandra Hospital,University Hospital Wishaw,False,31.5,0.0041,69.7,0.9731991964348797,0.9820965459469236,False
+since,Royal Alexandra Hospital,Royal Hospital for Children and Young People,False,81.8,-0.2335,75.0,0.04352673572643445,0.5133345502440885,False
+since,Royal Alexandra Hospital,Royal Infirmary of Edinburgh at Little France,False,82.6,-0.2004,65.6,0.10813724541610165,0.6552794274468249,False
+since,Royal Alexandra Hospital,St John's Hospital,False,57.5,0.0631,59.5,0.6345852364205591,0.9649498351563557,False
+since,Royal Alexandra Hospital,Gilbert Bain Hospital,False,517.8,0.102,56.7,0.4533556750653257,0.9344137531175645,False
+since,Royal Alexandra Hospital,Ninewells Hospital,False,113.6,-0.2723,59.6,0.035547809504112356,0.4883766951650624,False
+since,Royal Alexandra Hospital,Perth Royal Infirmary,False,87.0,-0.0064,60.3,0.9611599928347735,0.9820965459469236,False
+since,Royal Alexandra Hospital,Western Isles Hospital,False,290.0,0.119,60.8,0.36322257998537777,0.9344137531175645,False
+since,Royal Hospital for Children,Belford Hospital,False,116.3,-0.0764,63.4,0.5519664637270729,0.9495694248864052,False
+since,Royal Hospital for Children,Caithness General Hospital,False,296.5,-0.2262,61.4,0.07852398007582331,0.6021484175509592,False
+since,Royal Hospital for Children,Lorn & Islands Hospital,False,92.0,-0.0939,65.4,0.45687911474502185,0.9344137531175645,False
+since,Royal Hospital for Children,Raigmore Hospital,False,179.6,-0.0069,64.9,0.9563967784001531,0.9820965459469236,False
+since,Royal Hospital for Children,University Hospital Hairmyres,False,14.1,-0.2632,67.5,0.030364708254150847,0.47415659812250943,False
+since,Royal Hospital for Children,University Hospital Monklands,False,21.5,-0.0476,65.7,0.7057954283874378,0.9820965459469236,False
+since,Royal Hospital for Children,University Hospital Wishaw,False,26.8,-0.1089,71.7,0.36460754722636163,0.9344137531175645,False
+since,Royal Hospital for Children,Royal Hospital for Children and Young People,False,75.7,0.5865,75.0,1.1605644136244611e-08,4.711891519315312e-06,True
+since,Royal Hospital for Children,Royal Infirmary of Edinburgh at Little France,False,76.5,-0.0634,69.1,0.6055432451206436,0.9522540784758514,False
+since,Royal Hospital for Children,St John's Hospital,False,51.4,-0.213,65.2,0.08806183690948025,0.6164328583663616,False
+since,Royal Hospital for Children,Gilbert Bain Hospital,False,512.9,-0.1778,63.3,0.16294927877499982,0.7517887179846582,False
+since,Royal Hospital for Children,Ninewells Hospital,False,107.2,0.3662,65.2,0.002451180481592964,0.1024292859850103,False
+since,Royal Hospital for Children,Perth Royal Infirmary,False,80.7,0.364,65.7,0.002522888817364786,0.1024292859850103,False
+since,Royal Hospital for Children,Western Isles Hospital,False,289.4,-0.0272,66.0,0.8287230260429778,0.9820965459469236,False
+since,Belford Hospital,Caithness General Hospital,True,216.6,-0.1386,52.3,0.32718033740574637,0.9344137531175645,False
+since,Belford Hospital,Lorn & Islands Hospital,True,52.0,0.0409,58.6,0.7604774648621097,0.9820965459469236,False
+since,Belford Hospital,Raigmore Hospital,True,91.5,0.2543,57.8,0.05423334851295161,0.5763748163630145,False
+since,Belford Hospital,University Hospital Hairmyres,False,130.3,-0.0842,62.1,0.5165260324197976,0.9385258530439953,False
+since,Belford Hospital,University Hospital Monklands,False,126.3,0.0495,59.2,0.710085809105873,0.9820965459469236,False
+since,Belford Hospital,University Hospital Wishaw,False,136.6,-0.1862,69.2,0.12528252165494197,0.6692724183145584,False
+since,Belford Hospital,Royal Hospital for Children and Young People,False,157.6,-0.1141,75.0,0.3309426582390198,0.9344137531175645,False
+since,Belford Hospital,Royal Infirmary of Edinburgh at Little France,False,158.1,0.1398,64.8,0.2687880666876453,0.8857349306621276,False
+since,Belford Hospital,St John's Hospital,False,142.3,-0.0124,58.3,0.9267857946983948,0.9820965459469236,False
+since,Belford Hospital,Gilbert Bain Hospital,False,436.3,0.2713,55.3,0.04425297846931798,0.5133345502440885,False
+since,Belford Hospital,Ninewells Hospital,False,135.8,-0.2643,58.4,0.04398672405840797,0.5133345502440885,False
+since,Belford Hospital,Perth Royal Infirmary,False,111.6,0.0561,59.1,0.6737798672087503,0.9779735738642247,False
+since,Belford Hospital,Western Isles Hospital,False,173.1,0.204,59.7,0.1194122798479639,0.6689938645067928,False
+since,Caithness General Hospital,Lorn & Islands Hospital,True,268.3,0.2955,55.9,0.026726080454583304,0.47415659812250943,False
+since,Caithness General Hospital,Raigmore Hospital,True,125.5,-0.1043,55.0,0.4502012393755621,0.9344137531175645,False
+since,Caithness General Hospital,University Hospital Hairmyres,False,306.1,0.0059,60.0,0.9643848993809637,0.9820965459469236,False
+since,Caithness General Hospital,University Hospital Monklands,False,291.7,0.0265,56.6,0.84629699617307,0.9820965459469236,False
+since,Caithness General Hospital,University Hospital Wishaw,False,301.1,-0.0303,68.2,0.8067478218959234,0.9820965459469236,False
+since,Caithness General Hospital,Royal Hospital for Children and Young People,False,280.6,-0.2238,75.0,0.053374691317262156,0.5763748163630145,False
+since,Caithness General Hospital,Royal Infirmary of Edinburgh at Little France,False,280.4,-0.2826,63.0,0.024453980936876247,0.47415659812250943,False
+since,Caithness General Hospital,St John's Hospital,False,285.0,-0.004,55.6,0.97683923054535,0.9820965459469236,False
+since,Caithness General Hospital,Gilbert Bain Hospital,False,220.2,0.0187,52.1,0.8957210606300242,0.9820965459469236,False
+since,Caithness General Hospital,Ninewells Hospital,False,220.4,-0.1326,55.6,0.33316770636106036,0.9344137531175645,False
+since,Caithness General Hospital,Perth Royal Infirmary,False,228.6,-0.1026,56.5,0.4512377212484495,0.9344137531175645,False
+since,Caithness General Hospital,Western Isles Hospital,False,193.2,0.0505,57.1,0.7098147427350014,0.9820965459469236,False
+since,Lorn & Islands Hospital,Raigmore Hospital,True,142.9,-0.0801,60.7,0.5421907564055591,0.9463525745261288,False
+since,Lorn & Islands Hospital,University Hospital Hairmyres,False,105.7,0.0931,64.3,0.4646200224693552,0.9344137531175645,False
+since,Lorn & Islands Hospital,University Hospital Monklands,False,109.1,0.0749,61.8,0.5648601485543057,0.9522540784758514,False
+since,Lorn & Islands Hospital,University Hospital Wishaw,False,117.7,0.1021,70.2,0.4006752580970739,0.9344137531175645,False
+since,Lorn & Islands Hospital,Royal Hospital for Children and Young People,False,154.6,-0.1174,75.0,0.31679549396451273,0.9344137531175645,False
+since,Lorn & Islands Hospital,Royal Infirmary of Edinburgh at Little France,False,155.3,-0.1791,66.5,0.14906393650096636,0.7037204444115389,False
+since,Lorn & Islands Hospital,St John's Hospital,False,133.7,-0.0586,61.1,0.6551032069583621,0.977837875092261,False
+since,Lorn & Islands Hospital,Gilbert Bain Hospital,False,488.2,0.1794,58.5,0.17672261294636968,0.7632912857045328,False
+since,Lorn & Islands Hospital,Ninewells Hospital,False,153.3,0.0329,61.1,0.8017123050437234,0.9820965459469236,False
+since,Lorn & Islands Hospital,Perth Royal Infirmary,False,124.3,-0.0158,61.8,0.9038712549163281,0.9820965459469236,False
+since,Lorn & Islands Hospital,Western Isles Hospital,False,209.6,0.0719,62.2,0.5796171788226677,0.9522540784758514,False
+since,Raigmore Hospital,University Hospital Hairmyres,False,191.1,-0.2625,63.8,0.03608694791860067,0.4883766951650624,False
+since,Raigmore Hospital,University Hospital Monklands,False,179.5,-0.1566,61.2,0.22840393928834585,0.8779259765649734,False
+since,Raigmore Hospital,University Hospital Wishaw,False,189.8,-0.0087,70.0,0.9434111844569233,0.9820965459469236,False
+since,Raigmore Hospital,Royal Hospital for Children and Young People,False,184.9,0.111,75.0,0.34421191660211053,0.9344137531175645,False
+since,Raigmore Hospital,Royal Infirmary of Edinburgh at Little France,False,185.0,0.0583,66.1,0.6429727065933906,0.9687916268525231,False
+since,Raigmore Hospital,St John's Hospital,False,181.1,-0.117,60.4,0.37324542182597387,0.9344137531175645,False
+since,Raigmore Hospital,Gilbert Bain Hospital,False,345.6,-0.1036,57.7,0.44190147466442753,0.9344137531175645,False
+since,Raigmore Hospital,Ninewells Hospital,False,134.5,0.0836,60.4,0.5253795755571578,0.9438234852929471,False
+since,Raigmore Hospital,Perth Royal Infirmary,False,128.2,0.1716,61.1,0.18634590208989468,0.7905127704619445,False
+since,Raigmore Hospital,Western Isles Hospital,False,153.3,0.0043,61.6,0.9735522393149031,0.9820965459469236,False
+since,University Hospital Hairmyres,University Hospital Monklands,True,18.2,0.1028,64.7,0.41764773735625477,0.9344137531175645,False
+since,University Hospital Hairmyres,University Hospital Wishaw,True,17.2,0.3087,71.3,0.008342050804848863,0.2822393855640532,False
+since,University Hospital Hairmyres,Royal Hospital for Children and Young People,False,70.0,-0.2967,75.0,0.009444293245480115,0.2885790555299085,False
+since,University Hospital Hairmyres,Royal Infirmary of Edinburgh at Little France,False,70.9,0.0241,68.4,0.8451931473882024,0.9820965459469236,False
+since,University Hospital Hairmyres,St John's Hospital,False,45.9,0.2137,64.1,0.08978503345957509,0.6178427726201269,False
+since,University Hospital Hairmyres,Gilbert Bain Hospital,False,521.3,0.0468,62.0,0.7187832326623536,0.9820965459469236,False
+since,University Hospital Hairmyres,Ninewells Hospital,False,109.3,-0.1867,64.1,0.13967240723565308,0.6779311905152122,False
+since,University Hospital Hairmyres,Perth Royal Infirmary,False,85.2,-0.149,64.7,0.2384789649172971,0.8779259765649734,False
+since,University Hospital Hairmyres,Western Isles Hospital,False,303.4,0.1011,65.0,0.4243153539780189,0.9344137531175645,False
+since,University Hospital Monklands,University Hospital Wishaw,True,10.6,0.0728,70.4,0.5492636905765622,0.9489406739322734,False
+since,University Hospital Monklands,Royal Hospital for Children and Young People,False,54.3,-0.0204,75.0,0.862316757670746,0.9820965459469236,False
+since,University Hospital Monklands,Royal Infirmary of Edinburgh at Little France,False,55.1,-0.2343,66.9,0.05637868449837931,0.5763748163630145,False
+since,University Hospital Monklands,St John's Hospital,False,29.9,0.2288,61.6,0.07455388931846661,0.6021484175509592,False
+since,University Hospital Monklands,Gilbert Bain Hospital,False,505.7,0.0405,59.1,0.7614986555510104,0.9820965459469236,False
+since,University Hospital Monklands,Ninewells Hospital,False,91.2,-0.0446,61.6,0.7325200218815924,0.9820965459469236,False
+since,University Hospital Monklands,Perth Royal Infirmary,False,67.9,0.0276,62.3,0.8319222915659554,0.9820965459469236,False
+since,University Hospital Monklands,Western Isles Hospital,False,298.7,-0.2392,62.7,0.059413892164283666,0.5876875417967815,False
+since,University Hospital Wishaw,Royal Hospital for Children and Young People,False,53.2,-0.0733,75.0,0.5330290686310086,0.9463525745261288,False
+since,University Hospital Wishaw,Royal Infirmary of Edinburgh at Little France,False,54.0,-0.1072,72.1,0.3710767739877795,0.9344137531175645,False
+since,University Hospital Wishaw,St John's Hospital,False,29.5,-0.0093,70.1,0.939425269990988,0.9820965459469236,False
+since,University Hospital Wishaw,Gilbert Bain Hospital,False,514.2,-0.1005,69.2,0.41219998954059484,0.9344137531175645,False
+since,University Hospital Wishaw,Ninewells Hospital,False,96.8,-0.0141,70.2,0.9079476938173597,0.9820965459469236,False
+since,University Hospital Wishaw,Perth Royal Infirmary,False,75.4,-0.045,70.4,0.7118534706213518,0.9820965459469236,False
+since,University Hospital Wishaw,Western Isles Hospital,False,309.2,-0.1262,70.6,0.29696956308135264,0.927458789315609,False
+since,Royal Hospital for Children and Young People,Royal Infirmary of Edinburgh at Little France,True,0.8,0.0802,75.0,0.4954365913266001,0.9385258530439953,False
+since,Royal Hospital for Children and Young People,St John's Hospital,True,24.4,-0.0767,75.0,0.5143882890370717,0.9385258530439953,False
+since,Royal Hospital for Children and Young People,Gilbert Bain Hospital,False,485.3,-0.0788,75.0,0.5027428120555812,0.9385258530439953,False
+since,Royal Hospital for Children and Young People,Ninewells Hospital,False,61.0,0.1461,75.0,0.21188856196732933,0.8372044172020999,False
+since,Royal Hospital for Children and Young People,Perth Royal Infirmary,False,56.6,0.0409,75.0,0.728520637390849,0.9820965459469236,False
+since,Royal Hospital for Children and Young People,Western Isles Hospital,False,322.3,-0.21,75.0,0.07045352721793678,0.6021484175509592,False
+since,Royal Infirmary of Edinburgh at Little France,St John's Hospital,True,25.2,0.053,66.4,0.6727984686590173,0.9779735738642247,False
+since,Royal Infirmary of Edinburgh at Little France,Gilbert Bain Hospital,False,485.0,-0.1885,64.7,0.13415002772417584,0.6725228274474563,False
+since,Royal Infirmary of Edinburgh at Little France,Ninewells Hospital,False,60.7,-0.0552,66.4,0.6602175648012372,0.9779735738642247,False
+since,Royal Infirmary of Edinburgh at Little France,Perth Royal Infirmary,False,56.7,-0.2271,66.8,0.06480036550628995,0.5979306453534936,False
+since,Royal Infirmary of Edinburgh at Little France,Western Isles Hospital,False,322.6,-0.0627,67.1,0.6150736873818701,0.9522540784758514,False
+since,St John's Hospital,Gilbert Bain Hospital,False,494.4,0.1164,58.2,0.3852640789395976,0.9344137531175645,False
+since,St John's Hospital,Ninewells Hospital,False,71.6,-0.1001,60.9,0.4448442415133085,0.9344137531175645,False
+since,St John's Hospital,Perth Royal Infirmary,False,56.3,-0.0079,61.5,0.9517292436660636,0.9820965459469236,False
+since,St John's Hospital,Western Isles Hospital,False,311.3,-0.1259,62.0,0.3309961487594389,0.9344137531175645,False
+since,Gilbert Bain Hospital,Ninewells Hospital,False,424.6,-0.2441,58.2,0.06418887991617965,0.5979306453534936,False
+since,Gilbert Bain Hospital,Perth Royal Infirmary,False,439.3,-0.1227,59.0,0.356085597588541,0.9344137531175645,False
+since,Gilbert Bain Hospital,Western Isles Hospital,False,367.2,-0.0213,59.5,0.8728649235994836,0.9820965459469236,False
+since,Ninewells Hospital,Perth Royal Infirmary,True,29.8,0.4425,61.6,0.00027486760695283254,0.022391486037236088,True
+since,Ninewells Hospital,Western Isles Hospital,False,282.1,-0.1917,62.0,0.13582973362239265,0.6725228274474563,False
+since,Perth Royal Infirmary,Western Isles Hospital,False,268.1,-0.0839,62.6,0.5158114999161426,0.9385258530439953,False

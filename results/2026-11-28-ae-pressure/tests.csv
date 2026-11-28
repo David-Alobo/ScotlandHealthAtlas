@@ -1,0 +1,34 @@
+period,test,value,p,pairs,note
+all,board: mean r same board minus different boards,0.0856,0.0011,28,10000 label permutations
+all,distance: Spearman r against km,-0.0202,0.28587,406,"Mantel, 10000 permutations"
+all,"pairs under 50 km: mean r, same board",0.0672,,19,descriptive
+all,"pairs under 50 km: mean r, different boards",-0.0349,,46,descriptive
+all,"links (q < 0.05, r > 0)",9,,406,Benjamini-Hochberg over all pairs
+all,median lag-1 autocorrelation of local changes,-0.322,,,
+all,"children's departments: mean r among them (exploratory, seen after the first run)",0.4388,0.0003,3,"mean r over all other pairs -0.0322; random sets of 3, 10000 draws"
+all,Royal Aberdeen Children's Hospital: extra share explained by the other children's departments,0.1748,,,national share 0.0949
+all,Royal Hospital for Children: extra share explained by the other children's departments,0.2901,,,national share 0.0799
+all,Royal Hospital for Children and Young People: extra share explained by the other children's departments,0.3242,,,national share 0.0362
+all,Louvain communities (modal partition),2,,,partitions_seen 1; modal_frequency 1.0; modularity 0.1616; communities 2; ari_with_boards 0.0662
+before,board: mean r same board minus different boards,0.076,0.0034,28,10000 label permutations
+before,distance: Spearman r against km,-0.0054,0.42226,406,"Mantel, 10000 permutations"
+before,"pairs under 50 km: mean r, same board",0.0823,,19,descriptive
+before,"pairs under 50 km: mean r, different boards",-0.0514,,46,descriptive
+before,"links (q < 0.05, r > 0)",2,,406,Benjamini-Hochberg over all pairs
+before,median lag-1 autocorrelation of local changes,-0.349,,,
+before,"children's departments: mean r among them (exploratory, seen after the first run)",0.1578,0.017,3,"mean r over all other pairs -0.0282; random sets of 3, 10000 draws"
+before,Royal Aberdeen Children's Hospital: extra share explained by the other children's departments,0.0,,,national share 0.0306
+before,Royal Hospital for Children: extra share explained by the other children's departments,0.1561,,,national share 0.0387
+before,Royal Hospital for Children and Young People: extra share explained by the other children's departments,0.1933,,,national share 0.0270
+before,Louvain communities (modal partition),1,,,partitions_seen 1; modal_frequency 1.0; modularity 0.0; communities 1; ari_with_boards 0.0519
+since,board: mean r same board minus different boards,0.0907,0.0025,28,10000 label permutations
+since,distance: Spearman r against km,-0.03,0.19728,406,"Mantel, 10000 permutations"
+since,"pairs under 50 km: mean r, same board",0.0623,,19,descriptive
+since,"pairs under 50 km: mean r, different boards",-0.0211,,46,descriptive
+since,"links (q < 0.05, r > 0)",4,,406,Benjamini-Hochberg over all pairs
+since,median lag-1 autocorrelation of local changes,-0.304,,,
+since,"children's departments: mean r among them (exploratory, seen after the first run)",0.4811,0.0008,3,"mean r over all other pairs -0.0331; random sets of 3, 10000 draws"
+since,Royal Aberdeen Children's Hospital: extra share explained by the other children's departments,0.1969,,,national share 0.1378
+since,Royal Hospital for Children: extra share explained by the other children's departments,0.2951,,,national share 0.1118
+since,Royal Hospital for Children and Young People: extra share explained by the other children's departments,0.3873,,,national share 0.0390
+since,Louvain communities (modal partition),2,,,partitions_seen 1; modal_frequency 1.0; modularity 0.3592; communities 2; ari_with_boards 0.0461

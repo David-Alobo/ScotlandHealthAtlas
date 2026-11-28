@@ -1,0 +1,10 @@
+period,scale,variant,national,board,own
+all,changes,median national,0.161,0.032,0.753
+all,changes,attendance-weighted national,0.187,0.012,0.734
+all,changes,logit scale,0.175,0.021,0.782
+before,changes,median national,0.14,0.037,0.807
+before,changes,attendance-weighted national,0.174,0.03,0.798
+before,changes,logit scale,0.164,0.021,0.812
+since,changes,median national,0.15,0.039,0.785
+since,changes,attendance-weighted national,0.163,0.013,0.782
+since,changes,logit scale,0.251,0.019,0.7

@@ -1,0 +1,175 @@
+period,scale,hospital,national,board,own,chance
+all,levels,University Hospital Ayr,0.9031,0.01,0.0869,
+all,levels,University Hospital Crosshouse,0.93,0.0064,0.0636,
+all,levels,Borders General Hospital,0.9406,,0.0594,
+all,levels,Dumfries & Galloway Royal Infirmary,0.933,0.0027,0.0643,
+all,levels,Galloway Community Hospital,0.8121,0.0082,0.1797,
+all,levels,Victoria Hospital,0.9538,,0.0462,
+all,levels,Forth Valley Royal Hospital,0.9454,,0.0546,
+all,levels,Aberdeen Royal Infirmary,0.9788,0.0035,0.0176,
+all,levels,Dr Gray's Hospital,0.9417,0.013,0.0453,
+all,levels,Royal Aberdeen Children's Hospital,0.8581,0.0272,0.1146,
+all,levels,Glasgow Royal Infirmary,0.9304,0.0031,0.0666,
+all,levels,Inverclyde Royal Hospital,0.8734,0.0128,0.1138,
+all,levels,Queen Elizabeth University Hospital,0.9326,0.0064,0.061,
+all,levels,Royal Alexandra Hospital,0.9122,0.015,0.0727,
+all,levels,Royal Hospital for Children,0.3802,0.0011,0.6188,
+all,levels,Belford Hospital,0.843,0.0094,0.1476,
+all,levels,Caithness General Hospital,0.8138,0.0308,0.1554,
+all,levels,Lorn & Islands Hospital,0.7644,0.0012,0.2344,
+all,levels,Raigmore Hospital,0.945,0.0044,0.0506,
+all,levels,University Hospital Hairmyres,0.9625,0.0023,0.0352,
+all,levels,University Hospital Monklands,0.9456,0.0011,0.0534,
+all,levels,University Hospital Wishaw,0.9411,0.0016,0.0572,
+all,levels,Royal Hospital for Children and Young People,0.7948,0.0018,0.2034,
+all,levels,Royal Infirmary of Edinburgh at Little France,0.8619,0.0255,0.1126,
+all,levels,St John's Hospital,0.9564,0.0082,0.0354,
+all,levels,Gilbert Bain Hospital,0.6951,,0.3049,
+all,levels,Ninewells Hospital,0.8681,0.035,0.0969,
+all,levels,Perth Royal Infirmary,0.7952,0.0548,0.15,
+all,levels,Western Isles Hospital,0.4059,,0.5941,
+all,changes,University Hospital Ayr,0.1652,0.0981,0.7367,0.0571
+all,changes,University Hospital Crosshouse,0.1869,0.0907,0.7224,0.0407
+all,changes,Borders General Hospital,0.1559,,0.8441,0.0972
+all,changes,Dumfries & Galloway Royal Infirmary,0.2487,0.0247,0.7266,0.1044
+all,changes,Galloway Community Hospital,0.0188,0.0374,0.9438,0.5028
+all,changes,Victoria Hospital,0.288,,0.712,0.0463
+all,changes,Forth Valley Royal Hospital,0.2698,,0.7302,0.0286
+all,changes,Aberdeen Royal Infirmary,0.2412,0.0042,0.7547,0.0689
+all,changes,Dr Gray's Hospital,0.1071,0.0025,0.8904,0.1406
+all,changes,Royal Aberdeen Children's Hospital,0.0949,0.0048,0.9003,0.1189
+all,changes,Glasgow Royal Infirmary,0.3108,0.0236,0.6656,0.0197
+all,changes,Inverclyde Royal Hospital,0.2355,0.0122,0.7522,0.0652
+all,changes,Queen Elizabeth University Hospital,0.2445,0.0237,0.7318,0.0205
+all,changes,Royal Alexandra Hospital,0.4523,0.0003,0.5474,0.0335
+all,changes,Royal Hospital for Children,0.0799,0.0049,0.9152,0.0098
+all,changes,Belford Hospital,0.0362,0.0059,0.9579,0.3103
+all,changes,Caithness General Hospital,0.0068,0.0016,0.9916,0.2301
+all,changes,Lorn & Islands Hospital,0.0319,0.0054,0.9627,0.4033
+all,changes,Raigmore Hospital,0.0673,0.0001,0.9327,0.1213
+all,changes,University Hospital Hairmyres,0.3708,0.0416,0.5876,0.0284
+all,changes,University Hospital Monklands,0.3641,0.021,0.6149,0.0322
+all,changes,University Hospital Wishaw,0.2579,0.0449,0.6972,0.0429
+all,changes,Royal Hospital for Children and Young People,0.0362,0.0202,0.9436,0.113
+all,changes,Royal Infirmary of Edinburgh at Little France,0.1996,0.0678,0.7326,0.0146
+all,changes,St John's Hospital,0.4067,0.0152,0.5781,0.046
+all,changes,Gilbert Bain Hospital,0.0227,,0.9773,0.3105
+all,changes,Ninewells Hospital,0.2288,0.147,0.6242,0.0431
+all,changes,Perth Royal Infirmary,0.1618,0.1624,0.6758,0.0979
+all,changes,Western Isles Hospital,0.0052,,0.9948,0.4133
+before,levels,University Hospital Ayr,0.435,0.089,0.476,
+before,levels,University Hospital Crosshouse,0.4867,0.0702,0.443,
+before,levels,Borders General Hospital,0.6445,,0.3555,
+before,levels,Dumfries & Galloway Royal Infirmary,0.4857,0.0921,0.4222,
+before,levels,Galloway Community Hospital,0.5227,0.0823,0.395,
+before,levels,Victoria Hospital,0.3617,,0.6383,
+before,levels,Forth Valley Royal Hospital,0.3729,,0.6271,
+before,levels,Aberdeen Royal Infirmary,0.7401,0.0077,0.2522,
+before,levels,Dr Gray's Hospital,0.1998,0.0225,0.7777,
+before,levels,Royal Aberdeen Children's Hospital,0.0353,0.0259,0.9387,
+before,levels,Glasgow Royal Infirmary,0.5863,0.0723,0.3414,
+before,levels,Inverclyde Royal Hospital,0.6066,0.0216,0.3718,
+before,levels,Queen Elizabeth University Hospital,0.754,0.0075,0.2385,
+before,levels,Royal Alexandra Hospital,0.6951,0.0262,0.2788,
+before,levels,Royal Hospital for Children,0.1623,0.1993,0.6384,
+before,levels,Belford Hospital,0.2447,0.012,0.7432,
+before,levels,Caithness General Hospital,0.0654,0.021,0.9136,
+before,levels,Lorn & Islands Hospital,0.3242,0.0376,0.6383,
+before,levels,Raigmore Hospital,0.5473,0.0006,0.4521,
+before,levels,University Hospital Hairmyres,0.6692,0.0803,0.2505,
+before,levels,University Hospital Monklands,0.2582,0.1492,0.5926,
+before,levels,University Hospital Wishaw,0.5054,0.0675,0.4271,
+before,levels,Royal Hospital for Children and Young People,0.4622,0.0669,0.4709,
+before,levels,Royal Infirmary of Edinburgh at Little France,0.4493,0.1813,0.3694,
+before,levels,St John's Hospital,0.6148,0.1149,0.2703,
+before,levels,Gilbert Bain Hospital,0.1846,,0.8154,
+before,levels,Ninewells Hospital,0.3964,0.2065,0.3971,
+before,levels,Perth Royal Infirmary,0.3409,0.2266,0.4325,
+before,levels,Western Isles Hospital,0.017,,0.983,
+before,changes,University Hospital Ayr,0.0862,0.1139,0.7999,0.0345
+before,changes,University Hospital Crosshouse,0.2242,0.0817,0.6941,0.0256
+before,changes,Borders General Hospital,0.1994,,0.8006,0.0772
+before,changes,Dumfries & Galloway Royal Infirmary,0.309,0.0158,0.6752,0.0963
+before,changes,Galloway Community Hospital,0.0808,0.0237,0.8956,0.4761
+before,changes,Victoria Hospital,0.2478,,0.7522,0.0325
+before,changes,Forth Valley Royal Hospital,0.2705,,0.7295,0.0161
+before,changes,Aberdeen Royal Infirmary,0.2994,0.0054,0.6952,0.046
+before,changes,Dr Gray's Hospital,0.1016,0.0126,0.8858,0.1438
+before,changes,Royal Aberdeen Children's Hospital,0.0306,0.0025,0.9669,0.3624
+before,changes,Glasgow Royal Infirmary,0.2753,0.0268,0.6979,0.0178
+before,changes,Inverclyde Royal Hospital,0.1222,0.0137,0.8642,0.0757
+before,changes,Queen Elizabeth University Hospital,0.4765,0.0193,0.5043,0.0237
+before,changes,Royal Alexandra Hospital,0.4443,0.0191,0.5366,0.0285
+before,changes,Royal Hospital for Children,0.0387,0.0269,0.9344,0.0302
+before,changes,Belford Hospital,0.0,0.0179,0.9821,0.3245
+before,changes,Caithness General Hospital,0.0096,0.0059,0.9846,0.3236
+before,changes,Lorn & Islands Hospital,0.0254,0.0577,0.917,0.556
+before,changes,Raigmore Hospital,0.1328,0.0008,0.8663,0.0996
+before,changes,University Hospital Hairmyres,0.3616,0.0308,0.6076,0.0192
+before,changes,University Hospital Monklands,0.2798,0.0418,0.6784,0.033
+before,changes,University Hospital Wishaw,0.1644,0.034,0.8016,0.0289
+before,changes,Royal Hospital for Children and Young People,0.027,0.1142,0.8589,0.1539
+before,changes,Royal Infirmary of Edinburgh at Little France,0.2999,0.1413,0.5588,0.0113
+before,changes,St John's Hospital,0.4104,0.0499,0.5397,0.035
+before,changes,Gilbert Bain Hospital,0.0033,,0.9967,0.3085
+before,changes,Ninewells Hospital,0.1641,0.0596,0.7763,0.097
+before,changes,Perth Royal Infirmary,0.0955,0.0679,0.8367,0.1069
+before,changes,Western Isles Hospital,0.0865,,0.9135,0.5154
+since,levels,University Hospital Ayr,0.913,0.0067,0.0803,
+since,levels,University Hospital Crosshouse,0.8547,0.0125,0.1328,
+since,levels,Borders General Hospital,0.8657,,0.1343,
+since,levels,Dumfries & Galloway Royal Infirmary,0.8762,0.0001,0.1236,
+since,levels,Galloway Community Hospital,0.6189,0.0005,0.3807,
+since,levels,Victoria Hospital,0.9356,,0.0644,
+since,levels,Forth Valley Royal Hospital,0.928,,0.072,
+since,levels,Aberdeen Royal Infirmary,0.9561,0.0062,0.0377,
+since,levels,Dr Gray's Hospital,0.8974,0.0157,0.0869,
+since,levels,Royal Aberdeen Children's Hospital,0.76,0.0252,0.2148,
+since,levels,Glasgow Royal Infirmary,0.9278,0.0011,0.071,
+since,levels,Inverclyde Royal Hospital,0.7404,0.0235,0.2361,
+since,levels,Queen Elizabeth University Hospital,0.8785,0.0073,0.1142,
+since,levels,Royal Alexandra Hospital,0.8478,0.0141,0.1381,
+since,levels,Royal Hospital for Children,0.3097,0.0008,0.6895,
+since,levels,Belford Hospital,0.7297,0.0232,0.2471,
+since,levels,Caithness General Hospital,0.6537,0.0798,0.2664,
+since,levels,Lorn & Islands Hospital,0.449,0.0006,0.5503,
+since,levels,Raigmore Hospital,0.8678,0.0168,0.1154,
+since,levels,University Hospital Hairmyres,0.9455,0.0036,0.0509,
+since,levels,University Hospital Monklands,0.9048,0.0015,0.0937,
+since,levels,University Hospital Wishaw,0.8661,0.0005,0.1334,
+since,levels,Royal Hospital for Children and Young People,0.6975,0.0013,0.3012,
+since,levels,Royal Infirmary of Edinburgh at Little France,0.712,0.0316,0.2564,
+since,levels,St John's Hospital,0.9334,0.0065,0.0601,
+since,levels,Gilbert Bain Hospital,0.5957,,0.4043,
+since,levels,Ninewells Hospital,0.6999,0.073,0.2271,
+since,levels,Perth Royal Infirmary,0.5714,0.1052,0.3234,
+since,levels,Western Isles Hospital,0.1642,,0.8358,
+since,changes,University Hospital Ayr,0.256,0.0638,0.6802,0.0869
+since,changes,University Hospital Crosshouse,0.1572,0.0756,0.7672,0.0589
+since,changes,Borders General Hospital,0.1366,,0.8634,0.1066
+since,changes,Dumfries & Galloway Royal Infirmary,0.2164,0.0294,0.7542,0.1082
+since,changes,Galloway Community Hospital,0.0021,0.0443,0.9536,0.5122
+since,changes,Victoria Hospital,0.3201,,0.6799,0.0588
+since,changes,Forth Valley Royal Hospital,0.3109,,0.6891,0.0496
+since,changes,Aberdeen Royal Infirmary,0.2123,0.0246,0.7631,0.0876
+since,changes,Dr Gray's Hospital,0.1086,0.0014,0.89,0.1397
+since,changes,Royal Aberdeen Children's Hospital,0.1378,0.0059,0.8563,0.105
+since,changes,Glasgow Royal Infirmary,0.33,0.0222,0.6479,0.0211
+since,changes,Inverclyde Royal Hospital,0.3277,0.0136,0.6586,0.0607
+since,changes,Queen Elizabeth University Hospital,0.1336,0.0471,0.8192,0.0187
+since,changes,Royal Alexandra Hospital,0.4547,0.0022,0.5431,0.0374
+since,changes,Royal Hospital for Children,0.1118,0.0015,0.8867,0.0064
+since,changes,Belford Hospital,0.0843,0.0035,0.9121,0.3021
+since,changes,Caithness General Hospital,0.0061,0.0006,0.9933,0.1981
+since,changes,Lorn & Islands Hospital,0.0386,0.0405,0.9209,0.3511
+since,changes,Raigmore Hospital,0.0356,0.0017,0.9628,0.1343
+since,changes,University Hospital Hairmyres,0.4053,0.0655,0.5292,0.0395
+since,changes,University Hospital Monklands,0.4196,0.0197,0.5608,0.0319
+since,changes,University Hospital Wishaw,0.373,0.0611,0.5659,0.061
+since,changes,Royal Hospital for Children and Young People,0.039,0.0027,0.9583,0.0994
+since,changes,Royal Infirmary of Edinburgh at Little France,0.1376,0.0236,0.8388,0.0178
+since,changes,St John's Hospital,0.4011,0.0013,0.5976,0.0546
+since,changes,Gilbert Bain Hospital,0.0446,,0.9554,0.3074
+since,changes,Ninewells Hospital,0.2846,0.1547,0.5607,0.0349
+since,changes,Perth Royal Infirmary,0.2171,0.1708,0.612,0.095
+since,changes,Western Isles Hospital,0.001,,0.999,0.3743
